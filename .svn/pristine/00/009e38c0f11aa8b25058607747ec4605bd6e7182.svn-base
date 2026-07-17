@@ -1,0 +1,84 @@
+server.port=9090
+security.basic.enabled=false
+logging.level.com.vaadin=info
+logging.level.org.springframework=info
+logging.level.org.hibernate.orm=error
+
+spring.autoconfigure.exclude=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+
+#spring.jndi.ignore=false
+spring.liquibase.enabled=false
+
+server.compression.enabled=true
+server.compression.mime-types=application/json,application/xml,text/html,text/xml,text/plain,application/javascript,text/css
+server.tomcat.uri-encoding=UTF-8
+spring.jackson.serialization.write_dates_as_timestamps=false
+
+spring.banner.location=classpath:/ua-banner.txt
+spring.jmx.enabled=false
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+
+vaadin.productionMode=false
+vaadin.compatibilityMode = false
+vaadin.blacklisted-packages=com/eviware/,org/apache/,sun/,com/lowagie/,org/openxmlformats/\
+,com/microsoft/,com/querydsl/,org/w3/,org/opensaml/,net/sf/,io/netty/,org/codehaus/,org/flowable/\
+,jdk/,fr/,org/h2/,org/etsi/,de/cosiro/,org/eclipse/,liquibase/,com/mchange/,org/terracotta/\
+,com/hazelcast/,org/jfree/,org/codehaus/,org/infinispan/,io/reactivex/,groovy/,reactor/,ch/qos/,javax/\
+,org/jvnet/,/au/com/bytecode/,org/threeten/,de/jollyday/,com/itextpdf/,com/jamonapi/,groovyjarjarantlr/\
+,groovyjarjarasm/,com/fdsapi/,org/jdom/,org/w3c/,org/xml/,org/castor/,org/exolab/,com/license4j/\
+,org/jgroups/,com/github/,org/checkerframework/,org/reactivestreams/,org/antlr/,org/krysalis/\
+,com/jgoodies/,javassist/,io/micrometer/,joda/time/,oracle/,groovyjarjarpicocli/,org/synchronoss/\
+,com/ctc/,com/terracotta/,org/objectweb/,com/codahale/,org/cryptacular/,net/shibboleth/,org/jasypt/\
+,com/opencsv/,com/ibm/,org/syntax/,com/zaxxer/,com/graphbuilder/
+
+
+
+# database configuration
+db=ooredoo_test
+nep_useradmin.jdbc.dbname=ooredoo_test
+nep_useradmin.jdbc.testdbname=ooredoo_test
+
+jdbc.username=DEV_OOREDOO
+jdbc.password=1oore8Doo@
+jdbc.driver=com.mysql.cj.jdbc.Driver
+hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+
+jdbc.defaulturl=jdbc:mysql://10.172.20.88:3306/ooredoo_test?useSSL=false&serverTimezone=UTC
+nep_useradmin.jdbc.url=jdbc:mysql://10.172.20.88:3306/ooredoo_test?useSSL=false&serverTimezone=UTC
+nep_useradmin.jdbc.testUrl=jdbc:mysql://10.172.20.88:3306/ooredoo_test?useSSL=false&serverTimezone=UTC
+
+dbConfigPathRoot=db_MySQL
+
+
+
+#useradmin-general
+nep.authentication.keepalive_timeout=180000
+resourceFolder=/profile_pictures/
+
+#Supported Permissions
+nep.permissions.supported=true
+wf.permissions.supported=true
+fm.permissions.supported=false
+
+# REST API Base URLs
+ua.rest.base-url=http://localhost:9080/NEP_USER_ADMINISTRATION/api
+nep.permissions.api.rest.base-url=http://localhost:8089/NEP_SERVER/
+nep.wf.permissions.api.rest.base-url=http://localhost:8070/workflow
+nep.bi.permissions.api.rest.base-url=http://localhost:8081/NEP_BI_CLIENT
+nep.fm.permissions.api.rest.base-url=http://localhost:8050/NEP_FM_GUI
+
+# LDAP configuration
+ua.ldap.enabled=false
+ua.ldap.server=ldap://10.172.20.27:389
+ua.ldap.userSearchBase=OU=Mobinets Users,DC=mobinets,DC=local
+ua.ldap.userSearchFilter=(objectClass=user)
+ua.ldap.groupSearchBase=DC=mobinets,DC=local
+ua.ldap.managerDN=CN=Hani Zeidan,OU=Mobinets Users,DC=mobinets,DC=local
+ua.ldap.managerPassword=zeid@n2013
+
+
+server.servlet.session.cookie.name=USERADMINSESSIONID
+
+
+

@@ -1,0 +1,1959 @@
+# Contains all texts for nep windows 
+# must start with window.<window purpose>.
+splash.loading.please.wait=Chargement en cours... S'il vous plaît patienter
+
+login.dialog.username=Nom d'utilisateur
+login.dialog.password=Mot de passe
+login.dialog.login=Identifiez-vous
+login.dialog.submit=Validez
+login.dialog.bottom.title=prochaine génération OSS
+
+window.siteConfigurationPanel.siteProperties=Propriétés du site
+window.siteConfigurationPanel.siteId=ID du site
+window.siteConfigurationPanel.siteName=Nom du site
+window.siteConfigurationPanel.locationFormat=Format Localisation
+window.siteConfigurationPanel.coordinateSystem=système de coordonnées
+window.siteConfigurationPanel.geoWgs84=geo_wgs84
+window.siteConfigurationPanel.dd=DD
+window.siteConfigurationPanel.sec=sec
+window.siteConfigurationPanel.min=min
+window.siteConfigurationPanel.deg=deg
+window.siteConfigurationPanel.Longitude=Longitude
+window.siteConfigurationPanel.address=adresse
+window.siteConfigurationPanel.editSite=éditer Site
+window.siteConfigurationPanel.dms=DMS
+window.siteConfigurationPanel.longitude=Longitude
+window.siteConfigurationPanel.latitude=Latitude
+window.siteConfigurationPanel.holeType=trou Type
+window.siteConfigurationPanel.newDemarcationPoint=nouveau démarcation Point
+window.siteConfigurationPanel.demarcationPointType=démarcation Point Type
+window.siteConfigurationPanel.none=NONE
+window.siteConfigurationPanel.capability=capacité
+window.siteConfigurationPanel.zone=Zone
+window.siteConfigurationPanel.selectTheDate=sélectionner la Date
+window.siteConfigurationPanel.provisionedDate=date de provisionner
+window.siteConfigurationPanel.isHubSite=est le site Hub
+window.siteConfigurationPanel.ok=Ok
+window.siteConfigurationPanel.cancel=annuler
+window.siteConfigurationPanel.newSite=nouveau site
+
+window.btsConfigurationPanel.newBts=New BTS
+window.btsConfigurationPanel.newBtsCreationConfiguration=Configuration Création d'un nouveau BTS
+window.btsConfigurationPanel.bts =BTS 
+window.btsConfigurationPanel.configuration= configuration
+window.btsConfigurationPanel.save=Sauvegarder
+window.btsConfigurationPanel.provisionedDate=date de provisionner
+window.btsConfigurationPanel.status=statut
+window.btsConfigurationPanel.cancel=annuler
+window.btsConfigurationPanel.onSite = sur place 
+window.btsConfigurationPanel.selectTheDate=Sélectionnez la date
+window.btsConfigurationPanel.BtsId=BTS ID
+window.btsConfigurationPanel.name=nom
+window.btsConfigurationPanel.type=Type
+window.btsConfigurationPanel.none=NONE
+window.btsConfigurationPanel.parentBSC=Parent BSC
+window.btsConfigurationPanel.btsProperties=BTS propriétés
+window.btsConfigurationPanel.operator=opérateur
+window.btsConfigurationPanel.trafficConfiguration=Configuration de la circulation
+window.btsConfigurationPanel.allowEmulationThroughMPLS=Laissez Emulation par MPLS
+window.btsConfigurationPanel.newPieceId=Piece nouvelle Id
+
+window.bscConfigurationPanel.configure=configurer 
+window.bscConfigurationPanel.psTrafficTs=PS trafic (TS)
+window.bscConfigurationPanel.csTrafficConfiguration=CS Configuration de la circulation
+window.bscConfigurationPanel.psTrafficConfiguration=PS Configuration de la circulation
+window.bscConfigurationPanel.trauBoardConfiguration=TRAU Conseil de configuration
+window.bscConfigurationPanel.jTableCS=jTableCS
+window.bscConfigurationPanel.jTablePS=jTablePS
+window.bscConfigurationPanel.saveClose=Enregistrer et fermer
+window.bscConfigurationPanel.saveButton=bouton Enregistrer
+window.bscConfigurationPanel.psTaffic=PS Traffic
+window.bscConfigurationPanel.addCsPiece=Ajouter pièce CS
+window.bscConfigurationPanel.addPsPiece=Ajouter Piece PS
+window.bscConfigurationPanel.delete=effacer
+window.bscConfigurationPanel.addNewTraffic=Ajouter un nouveau trafic
+window.bscConfigurationPanel.startAutomaticRouting=Lancer le routage automatique
+window.bscConfigurationPanel.trauBoardFor =TRAU Conseil d'administration pour
+
+window.nodeBConfigurationPanel.properties=propriétés
+window.nodeBConfigurationPanel.demands=demandes
+window.nodeBConfigurationPanel.ipSettings=IP réglages
+window.nodeBConfigurationPanel.configurationPanel= Panneau de configuration
+
+window.nodeBDemandsPanel.nodeBRelease99AtmModeOnly=NodeB de presse 99 / ATM seul mode
+window.nodeBDemandsPanel.nodeBRelease5EthernetModeOnly=NodeB de presse 5 / Ethernet seul mode
+window.nodeBDemandsPanel.nodeBRelease4AtmEthernetMode=NodeB version 4 / Atm & mode Ethernet
+window.nodeBDemandsPanel.saveClose=Enregistrer et fermer
+window.nodeBDemandsPanel.allowEmulationThroughMpls=Permettre l'émulation à travers MPLS
+window.nodeBDemandsPanel.nonVoiceTrafficThroughEthernet=Non-Voice trafic via Ethernet
+window.nodeBDemandsPanel.voiceTrafficThroughAtm=Le trafic vocal via ATM
+window.nodeBDemandsPanel.advancedSettings=Paramètres avancés
+window.nodeBDemandsPanel.save=Sauvegarder
+window.nodeBDemandsPanel.nodeBVlanId=NodeB VLAN ID
+window.nodeBDemandsPanel.configure=configurer
+window.nodeBDemandsPanel.startAutomaticRouting=Lancer le routage automatique
+
+window.nodeConfigurationPanel.ts=TS
+window.nodeConfigurationPanel.mbps=Mbps
+window.nodeConfigurationPanel.selectTheDate=Sélectionnez la date
+window.nodeConfigurationPanel.provisionedDate=date de provisionner
+window.nodeConfigurationPanel.ok=Ok
+window.nodeConfigurationPanel.status=statut
+window.nodeConfigurationPanel.applyModifications=appliquer les modifications
+window.nodeConfigurationPanel.cancel=annuler
+window.nodeConfigurationPanel.new =nouveau 
+window.nodeConfigurationPanel.newDemarcationPoint=Point de démarcation de nouveau
+window.nodeConfigurationPanel.select=s\u00E9lectionner 
+window.nodeConfigurationPanel.edit =Edit 
+
+window.ipSettingsPerInterface.ipConfiguration=configuration IP
+window.ipSettingsPerInterface.selectInterface=Sélectionnez l'interface
+window.ipSettingsPerInterface.save=Sauvegarder
+window.ipSettingsPerInterface.configure=configurer
+window.ipSettingsPerInterface.close=fermer
+
+window.routerConfigurationPanel.multiplexingRatio=Ratio multiplexage
+window.routerConfigurationPanel.qoSProfile=QoS profil
+window.routerConfigurationPanel.ipSettings=Paramètres IP
+window.routerConfigurationPanel.rsvp=RSVP
+window.routerConfigurationPanel.iGP=IGP
+window.routerConfigurationPanel.vpn=VPN
+window.routerConfigurationPanel.configurationPanel= panneau de configuration
+window.routerConfigurationPanel.lFibTable = lFIB table
+window.routerConfigurationPanel.staticRouting = routage statique
+window.routerConfigurationPanel.routing = routage
+
+window.areaConfigurationPanel.miscellaneous=divers
+window.areaConfigurationPanel.name=nom:
+window.areaConfigurationPanel.zones=Zones
+window.areaConfigurationPanel.freeZones=gratuit Zones
+window.areaConfigurationPanel.zonesAssociatedTo=Zones associé à
+window.areaConfigurationPanel.save=Sauvegarder
+window.areaConfigurationPanel.add=ajouter >>
+window.areaConfigurationPanel.removeAll=Supprimer tout <<
+window.areaConfigurationPanel.addAll=Ajouter tout >>
+window.areaConfigurationPanel.remove=enlever <<
+
+window.bscPieceConfiguration.configure=configurer 
+window.bscPieceConfiguration.choosePsDemandsTS=Choisissez Exige PS (TS)
+window.bscPieceConfiguration.ok=OK
+window.bscPieceConfiguration.cancel=annuler
+
+window.bscTrafficPanel.configure=configurer 
+window.bscTrafficPanel.psTrafficTs=PS trafic (TS)
+window.bscTrafficPanel.trauBoard=TRAU bord
+window.bscTrafficPanel.ok=OK
+window.bscTrafficPanel.cancel=annuler
+window.bscTrafficPanel.selected=sélectionné
+window.bscTrafficPanel.notSelected=pas sélectionné
+
+window.editMfsForBscPiecePanel.mfsFor=MFS pour 
+window.editMfsForBscPiecePanel.ok=OK
+window.editMfsForBscPiecePanel.none=NONE
+
+window.editSgsnForMfsPiece.none=<NONE>
+window.editSgsnForMfsPiece.editSGSN=éditer SGSN
+window.editSgsnForMfsPiece.chooseSgsnFor =Choisissez SGSN pour 
+
+window.editTrauBoardsForBscPiecePanel.trauBoards=TRAU conseils
+window.editTrauBoardsForBscPiecePanel.cancel=annuler
+window.editTrauBoardsForBscPiecePanel.selected=sélectionné
+window.editTrauBoardsForBscPiecePanel.notSelected=pas sélectionné
+window.editTrauBoardsForBscPiecePanel.save=Sauvegarder
+window.editTrauBoardsForBscPiecePanel.trauBoardsFor =Conseils pour TRAU 
+
+window.rncConfigurationPanel.configure=configurer 
+window.rncConfigurationPanel.psTrafficMbps=PS trafic (Mbps)
+window.rncConfigurationPanel.csTrafficMbps=CS trafic (Mbps)
+window.rncConfigurationPanel.csTrafficConfiguration=CS Configuration de la circulation
+window.rncConfigurationPanel.psTrafficConfiguration=PS Configuration de la circulation
+window.rncConfigurationPanel.jTableCS=jTableCS
+window.rncConfigurationPanel.jTablePS=jTablePS
+window.rncConfigurationPanel.allocatedPoolMbps=Allocated Pool(Mbps)
+window.rncConfigurationPanel.csPiece=CS Piece
+window.rncConfigurationPanel.psPiece=PS Piece
+window.rncConfigurationPanel.delete=Delete
+window.rncConfigurationPanel.csTraffic=CS Traffic
+window.rncConfigurationPanel.psTaffic=PS Traffic
+window.rncConfigurationPanel.csTaffic=CS Traffic
+window.rncConfigurationPanel.addPsPiece=Add PS Piece
+window.rncConfigurationPanel.addCsPiece=Add CS piece
+window.rncConfigurationPanel.save=Save
+window.rncConfigurationPanel.cancel=Cancel
+
+
+window.TrLinksAutoLinkSelectionPanel.configure=Configure
+window.TrLinksAutoLinkSelectionPanel.e1Capacity=E1 Capacity
+window.TrLinksAutoLinkSelectionPanel.ethCapacity= Eth Capacity (Mbps)
+window.TrLinksAutoLinkSelectionPanel.oldTransLinkType= Old Transmission Link Type
+window.TrLinksAutoLinkSelectionPanel.newTransLinkType= New Transmission Link Type
+window.TrLinksAutoLinkSelectionPanel.jTableOldTr= jTableOldTr
+window.TrLinksAutoLinkSelectionPanel.jTableNewTr= jTableNewTr
+window.TrLinksAutoLinkSelectionPanel.cost= Consolidate cost per year
+window.TrLinksAutoLinkSelectionPanel.type= Transmission Link Type
+window.TrLinksAutoLinkSelectionPanel.cancel= Cancel
+window.TrLinksAutoLinkSelectionPanel.save=Save
+
+window.rncTrafficPanel.configure=Configure 
+window.rncTrafficPanel.csTrafficMbps=CS traffic (Mbps)
+window.rncTrafficPanel.psTrafficMbps=PS traffic (Mbps)
+window.rncTrafficPanel.ok=OK
+window.rncTrafficPanel.cancel=Cancel
+
+window.statusConfigurationPanel.planned=Planned
+window.statusConfigurationPanel.toBeExecuted=To be executed
+window.statusConfigurationPanel.add=Add >>
+window.statusConfigurationPanel.save=Save
+window.statusConfigurationPanel.removeAll=Remove All <<
+window.statusConfigurationPanel.remove=Remove <<
+window.statusConfigurationPanel.addAll=Add All >>
+
+window.automaticRoutingOptionsPanel.manual=Manual
+window.automaticRoutingOptionsPanel.showPossible=Show possible
+window.automaticRoutingOptionsPanel.automatic=Automatic
+window.automaticRoutingOptionsPanel.routingOptions=Routing options
+window.automaticRoutingOptionsPanel.maximumNumberOfHops=Maximum number of hops
+
+window.automaticRouteFrame.trafficRouting=Traffic routing
+window.automaticRouteFrame.trafficRoutingFor=Traffic routing for
+window.automaticRouteFrame.run=Run
+window.automaticRouteFrame.cancel=Cancel
+window.automaticRouteFrame.hasRouteClickToShow=Has route,Click to show
+
+window.addFoCableForDwdmNetworkPanel.newFoCable=New FO Cable
+window.addFoCableForDwdmNetworkPanel.editFoCable=Edit FO Cable
+window.addFoCableForDwdmNetworkPanel.foCableProperties=FO Cable properties
+window.addFoCableForDwdmNetworkPanel.installDate=Install Date
+window.addFoCableForDwdmNetworkPanel.selectTheDate=Select The Date
+window.addFoCableForDwdmNetworkPanel.foCableName=FO Cable Name
+window.addFoCableForDwdmNetworkPanel.operator=Operator
+window.addFoCableForDwdmNetworkPanel.workOrder=Work Order
+window.addFoCableForDwdmNetworkPanel.foDeploy=FoDeploy
+window.addFoCableForDwdmNetworkPanel.ospPathway=OspPathway
+window.addFoCableForDwdmNetworkPanel.innerDuct=InnerDuct
+window.addFoCableForDwdmNetworkPanel.type=Type
+window.addFoCableForDwdmNetworkPanel.save=Save
+window.addFoCableForDwdmNetworkPanel.cancel=Cancel
+window.addFoCableForDwdmNetworkPanel.provisionedDate=Provisioned Date
+window.addFoCableForDwdmNetworkPanel.status=Status
+
+window.addFoDeployForDwdmNetworkPanel.foDeployProperties=OSP Pathways properties
+window.addFoDeployForDwdmNetworkPanel.foDeployName=OSP Pathways Name
+window.addFoDeployForDwdmNetworkPanel.newFoDeploy=New OSP Pathways
+window.addFoDeployForDwdmNetworkPanel.editFoDeploy=Edit OSP Pathways
+window.addFoDeployForDwdmNetworkPanel.installDate=Install Date
+window.addFoDeployForDwdmNetworkPanel.operator=Operator
+window.addFoDeployForDwdmNetworkPanel.selectTheDate=Select The Date
+window.addFoDeployForDwdmNetworkPanel.logicalFoDeploy=Logical OSP Pathways
+window.addFoDeployForDwdmNetworkPanel.workOrder=Work Order
+window.addFoDeployForDwdmNetworkPanel.type=Type
+window.addFoDeployForDwdmNetworkPanel.save=Save
+window.addFoDeployForDwdmNetworkPanel.provisionedDate=Provisioned Date
+window.addFoDeployForDwdmNetworkPanel.cancel=Cancel
+window.addFoDeployForDwdmNetworkPanel.status=status
+window.addospPathwayForDwdmNetworkPanel.ospPathwayProperties=OSP Pathways properties
+window.addOspPathwayForDwdmNetworkPanel.ospPathwayName=OSP Pathways Name
+window.addOspPathwayForDwdmNetworkPanel.newOspPathway=New OSP Pathways
+window.addOspPathwayForDwdmNetworkPanel.editOspPathway=Edit OSP Pathways
+window.addOspPathwayForDwdmNetworkPanel.installDate=Install Date
+window.addOspPathwayForDwdmNetworkPanel.operator=Operator
+window.addOspPathwayForDwdmNetworkPanel.selectTheDate=Select The Date
+window.addOspPathwayForDwdmNetworkPanel.logicalOspPathway=Logical OSP Pathways
+window.addOspPathwayForDwdmNetworkPanel.workOrder=Work Order
+window.addOspPathwayForDwdmNetworkPanel.type=Type
+window.addOspPathwayForDwdmNetworkPanel.save=Save
+window.addOspPathwayForDwdmNetworkPanel.provisionedDate=Provisioned Date
+window.addOspPathwayForDwdmNetworkPanel.cancel=Cancel
+window.addOspPathwayForDwdmNetworkPanel.status=status
+
+window.addLinkToNetworkPanel.newTransmissionLink=New Transmission Link
+window.addLinkToNetworkPanel.editTransmissionLink=Edit Transmission Link
+window.addLinkToNetworkPanel.chooseLinkProperties=Choose Link properties
+window.addLinkToNetworkPanel.linkId=Link Id
+window.addLinkToNetworkPanel.type=Type
+window.addLinkToNetworkPanel.none=NONE
+window.addLinkToNetworkPanel.autoDeduce=Generate
+window.addLinkToNetworkPanel.routingMetric=Routing metric
+window.addLinkToNetworkPanel.node1=Node1
+window.addLinkToNetworkPanel.node2=Node2
+window.addLinkToNetworkPanel.linkType=Link Type
+window.addLinkToNetworkPanel.configuration=Configuration
+window.addLinkToNetworkPanel.save=Save
+window.addLinkToNetworkPanel.cancel=Cancel
+window.addLinkToNetworkPanel.selectTheDate=Select The Date
+window.addLinkToNetworkPanel.status=Status
+window.addLinkToNetworkPanel.provisionedDate=Provisioned Date
+window.addLinkToNetworkPanel.externalCode=External Code
+window.addLinkToNetworkPanel.sitesConnectionProperties=Sites Connection Properties
+window.addLinkToNetworkPanel.currentStatus=Current Status
+window.addLinkToNetworkPanel.nodes=Nodes:
+window.addLinkToNetworkPanel.nodeBoards=Node Boards:
+window.addLinkToNetworkPanel.boardInterfaces=Board Interfaces:
+window.addLinkToNetworkPanel.nodeBoardsProtection = Board Protection:
+window.addLinkToNetworkPanel.capacity = Capacity
+window.addLinkToNetworkPanel.capacityMbps = Capacity (Mbps)
+window.addLinkToNetworkPanel.capacityE1 = Capacity (E1)
+window.addLinkToNetworkPanel.capacityStm1 = Capacity (STM1)
+window.addLinkToNetworkPanel.maxE1CapacityText = Max E1 Capacity
+window.addLinkToNetworkPanel.enabled_rlag =RLAG N+0/1+1
+
+window.addODFCabinetForDwdmNetworkPanel.newFiberInterconnectionModule=NewSplice Module
+window.addODFCabinetForDwdmNetworkPanel.editFiberInterconnectionModule=Edit Splice Module
+window.addODFCabinetForDwdmNetworkPanel.fiberInterconnectionModuleProperties=Splice Module properties
+window.addODFCabinetForDwdmNetworkPanel.cancel=Cancel
+window.addODFCabinetForDwdmNetworkPanel.save=Save
+window.addODFCabinetForDwdmNetworkPanel.fiberInterconnectionModuleName=Splice Module Name
+window.addODFCabinetForDwdmNetworkPanel.status=Status
+window.addODFCabinetForDwdmNetworkPanel.type=Type
+window.addODFCabinetForDwdmNetworkPanel.site=Site
+window.addODFCabinetForDwdmNetworkPanel.provisionedDate=Provisioned Date
+window.addODFCabinetForDwdmNetworkPanel.selectTheDate=Select The Date
+window.addSpliceModulewdmNetworkPanel.newSpliceModule=New Splice Module
+window.addSpliceModulewdmNetworkPanel.editSpliceModule=Edit Splice Module
+window.addSpliceModulewdmNetworkPanel.spliceModuleProperties=Splice Module properties
+window.addSpliceModulewdmNetworkPanel.cancel=Cancel
+window.addSpliceModulewdmNetworkPanel.save=Save
+window.addSpliceModulewdmNetworkPanel.spliceModuleName=Splice Module Name
+window.addSpliceModulewdmNetworkPanel.status=Status
+window.addSpliceModulewdmNetworkPanel.type=Type
+window.addSpliceModulewdmNetworkPanel.site=Site
+window.addSpliceModulewdmNetworkPanel.provisionedDate=Provisioned Date
+window.addSpliceModulewdmNetworkPanel.selectTheDate=Select The Date
+
+window.addOtdrforDwdmNetworkPanel.editOtdr=Edit OTDR
+window.addOtdrforDwdmNetworkPanel.newOtdr=New OTDR
+window.addOtdrforDwdmNetworkPanel.otdrProperties=OTDR properties
+window.addOtdrforDwdmNetworkPanel.otdrName=OTDR Name
+window.addOtdrforDwdmNetworkPanel.referenceFromFieldMeasurement=Reference From Field Measurement:
+window.addOtdrforDwdmNetworkPanel.nbOfPorts=Nb of Ports
+window.addOtdrforDwdmNetworkPanel.foCable=FoCable
+window.addOtdrforDwdmNetworkPanel.save=Save
+window.addOtdrforDwdmNetworkPanel.cableLength=Cable Length
+window.addOtdrforDwdmNetworkPanel.cableBendings=Cable Bendings
+window.addOtdrforDwdmNetworkPanel.site=Site
+window.addOtdrforDwdmNetworkPanel.provisionedDate=Provisioned Date
+window.addOtdrforDwdmNetworkPanel.status=Status
+window.addOtdrforDwdmNetworkPanel.selectTheDate=Select The Date
+window.addOtdrforDwdmNetworkPanel.cancel=Cancel
+
+window.cellConfiguration.new=New
+window.cellConfiguration.enterCellId=Enter Cell Id
+window.cellConfiguration.status=Status
+window.cellConfiguration.provisionedDate=Provisioned Date
+window.cellConfiguration.selectTheDate=Select The Date
+window.cellConfiguration.ok=Ok
+window.cellConfiguration.cancel=Cancel
+window.cellConfiguration.addCell=Add Cell
+
+window.datePicker.next=Next >>
+window.datePicker.previous=<< Previous
+window.datePicker.popup=popup
+window.datePicker.selectedDate=Selected Date:
+
+window.sitePopupForLambdaProvision.adm=Adm
+window.sitePopupForLambdaProvision.router=Router
+window.sitePopupForLambdaProvision.fiberInterconnectionModule=Fiber Interconnection Module
+window.sitePopupForLambdaProvision.finishProvisioningHere=Finish provisioning here.
+window.sitePopupForLambdaProvision.selectWavelengthValue=Select Wavelength Value
+window.sitePopupForLambdaProvision.chooseTrLink = Choose Transmission Link
+window.sitePopupForLambdaProvision.finishProvisionningHere=Finish provisionning here?
+
+window.trxConfiguration.new=New
+window.trxConfiguration.enterTrxId=Enter Trx Id
+window.trxConfiguration.enterTrxName=Enter Trx Name
+window.trxConfiguration.provisionedDate=Provisioned Date
+window.trxConfiguration.status=Status
+window.trxConfiguration.selectTheDate=Select The Date
+window.trxConfiguration.ok=Ok
+window.trxConfiguration.cancel=Cancel
+window.trxConfiguration.trxConfiguration=trxConfiguration
+
+window.graphicalPortDemandsForRouterPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForRouterPanel.save=Save
+window.graphicalPortDemandsForRouterPanel.export=Export
+window.graphicalPortDemandsForRouterPanel.displayTraffic=Display  Traffic
+window.graphicalPortDemandsForRouterPanel.interconnections=Interconnections
+window.graphicalPortDemandsForRouterPanel.connectedToInterfaces=Connected to interfaces
+window.graphicalPortDemandsForRouterPanel.cancel=Cancel
+window.graphicalPortDemandsForRouterPanel.saveChanges=Save changes
+window.graphicalPortDemandsForRouterPanel.replace=Replace?
+
+window.nodeInterfaceInformationPanel.slotIndex=Slot Index\: 
+window.nodeInterfaceInformationPanel.board=Board\: 
+window.nodeInterfaceInformationPanel.interface=Interface 
+window.nodeInterfaceInformationPanel.physicalAddress=Physical address
+window.nodeInterfaceInformationPanel.ipAddress=IP address
+window.nodeInterfaceInformationPanel.subnetMask=Subnet mask
+window.nodeInterfaceInformationPanel.vlanId=VLAN Id
+window.nodeInterfaceInformationPanel.state=State
+window.nodeInterfaceInformationPanel.externalStateDescription=External state description\: 
+window.nodeInterfaceInformationPanel.subInterfaced=SubInterfaced
+window.nodeInterfaceInformationPanel.trunk=Trunk
+window.nodeInterfaceInformationPanel.ok=Ok
+window.nodeInterfaceInformationPanel.cancel=Cancel
+window.nodePhysicalConfigurationPanel.configureMatrix=Configurer Matrice
+window.nodePhysicalConfigurationPanel.forBoard= pour le panneau de distribution {0}
+
+window.portButtonActionListener.mappedTo=Mapped to:
+window.portButtonActionListener.ipAddress=IP Address:
+window.portButtonActionListener.ipAddressPressCTRLOrEnterToSave=IPAddress: press CTRL+s or Enter to save
+
+window.routerDemandsPanel.interfaceManagement=Interface management
+window.routerDemandsPanel.selectMapping=Select Mapping
+window.routerDemandsPanel.connectTo=Connect To
+window.routerDemandsPanel.switchState=Switch state
+
+window.routerInterfacesManagementConfiguration.configuration=configuration :
+
+window.routerPortButton.mappedTo = mapped to 
+window.routerPortButton.connectionTo= connection to 
+
+window.subInterfaceInformationPanel.newSubInterface=New SubInterface
+window.subInterfaceInformationPanel.remove=Remove
+
+window.editGrpPanel.editGroup=Edit Group
+window.editGrpPanel.edit=Edit
+window.editGrpPanel.group=Group
+window.editGrpPanel.clickToChange=Click to change
+window.editGrpPanel.color=Color
+window.editGrpPanel.ok=OK
+window.editGrpPanel.cancel=Cancel
+
+window.editOperatorPanel.editOperator=Edit Operator
+window.editOperatorPanel.edit=Edit
+window.editOperatorPanel.operator=Operator
+window.editOperatorPanel.color=Color
+window.editOperatorPanel.clickToChange=Click to change
+window.editOperatorPanel.label=Label
+window.editOperatorPanel.ok=OK
+window.editOperatorPanel.cancel=Cancel
+
+window.grpDeletePanel.cancel=Cancel
+window.grpDeletePanel.delete=Delete
+window.grpDeletePanel.deleteGroup=Delete Group
+window.grpDeletePanel.group=Group
+
+window.grpDescFramePanel.groups=Groups
+window.grpDescFramePanel.groupsLegend=Groups Legend
+window.grpDescFramePanel.export=Export
+window.grpDescFramePanel.cancel=Cancel
+
+window.grpSelectPanel.selectGroup=Select Group
+window.grpSelectPanel.group=Group
+window.grpSelectPanel.ok=OK
+window.grpSelectPanel.cancel=Cancel
+
+window.newGrpPanel.newGroup=New Group
+window.newGrpPanel.cancel=Cancel
+window.newGrpPanel.new=New
+window.newGrpPanel.color=Color
+window.newGrpPanel.clickToChange=Click to change
+window.newGrpPanel.label=Label
+window.newGrpPanel.groupLabel=Group Label
+window.newGrpPanel.ok=OK
+
+window.operatorDeletePanel.deleteOperator=Delete Operator
+window.operatorDeletePanel.operator=Operator
+window.operatorDeletePanel.cancel=Cancel
+window.operatorDeletePanel.delete=Delete
+window.operatorDeletePanel.saveChanges=Save changes
+
+window.removeFromGroupPane.removeFromGroup=Remove from Group
+
+window.passThroughMatrixClass.tributary=Tributary
+window.passThroughMatrixClass.trafficName=TrafficName
+window.passThroughMatrixClass.passThroughTraffic=Pass Through traffic
+
+window.trLinkDemandPortButton.mappedTo=mapped to 
+
+window.trLinkDemandPortButtonActionListener.mappedTo=Mapped to:
+
+window.trLinkGraphicalPortDemandsPanel.demandsFor=Demands for 
+window.trLinkGraphicalPortDemandsPanel.exportToolbar=Export Toolbar
+window.trLinkGraphicalPortDemandsPanel.save=Save
+window.trLinkGraphicalPortDemandsPanel.export=Export
+window.trLinkGraphicalPortDemandsPanel.saveChanges=Save changes
+window.trLinkGraphicalPortDemandsPanel.replace=Replace?
+
+window.graphicalPortDemandsForIduPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForIduPanel.save=Save
+window.graphicalPortDemandsForIduPanel.export=Export
+window.graphicalPortDemandsForIduPanel.crossConnectionMatrix=CrossConnection Matrix
+window.graphicalPortDemandsForIduPanel.displayTraffic=Display  Traffic
+window.graphicalPortDemandsForIduPanel.interconnections=Interconnections
+window.graphicalPortDemandsForIduPanel.connectedToInterfaces=Connected to interfaces
+window.graphicalPortDemandsForIduPanel.cancel=Cancel
+window.graphicalPortDemandsForIduPanel.showLogicalMapping=Show Logical Mapping
+window.graphicalPortDemandsForIduPanel.replace=Replace?
+window.graphicalPortDemandsForIduPanel.logicalMapping=Logical Mapping
+window.graphicalPortDemandsForIduPanel.ccInformation= CC Information
+
+window.IduDemandPortButton.mappedTo = mapped to 
+
+window.iduDemandsPanel.selectMapping=Select Mapping
+window.iduDemandsPanel.connectTo=Connect To
+window.iduDemandsPanel.switchState=Switch state
+
+window.iduEricssonAmm20pDemandsPanel.configureBoardOnSlot =configure board on slot 
+window.iduEricssonAmm20pDemandsPanel.removeBoard=Remove Board
+window.iduEricssonAmm20pDemandsPanel.addBoard=Add Board
+
+window.iduEricssonAmm2pDemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduEricssonAmm2pDemandsPanel.removeBoard=Remove Board 
+window.iduEricssonAmm2pDemandsPanel.addBoard=Add Board
+
+window.iduEricssonAmm6pCDemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduEricssonAmm6pCDemandsPanel.configureBoardOnSlot7a=configure board on slot 7a
+window.iduEricssonAmm6pCDemandsPanel.removeBoard=Remove Board
+window.iduEricssonAmm6pCDemandsPanel.addBoard=Add Board
+
+window.iduEricssonAmm6pDDemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduEricssonAmm6pDDemandsPanel.configureBoardOnSlot7a=configure board on slot 7a
+window.iduEricssonAmm6pDDemandsPanel.removeBoard=Remove Board
+window.iduEricssonAmm6pDDemandsPanel.addBoard=Add Board
+window.iduEricssonAmm6pDDemandsPanel.configureBoardOnSlot6a=configure board on slot 6a
+
+window.iduHuaweiOptiXRTN610DemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduHuaweiOptiXRTN610DemandsPanel.removeBoard=Remove Board
+window.iduHuaweiOptiXRTN610DemandsPanel.addBoard=Add Board
+
+window.iduHuaweiOptiXRTN620DemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduHuaweiOptiXRTN620DemandsPanel.removeBoard=Remove Board
+window.iduHuaweiOptiXRTN620DemandsPanel.addBoard=Add Board
+
+window.iduHuaweiOptiXRTN910DemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduHuaweiOptiXRTN910DemandsPanel.removeBoard=Remove Board
+window.iduHuaweiOptiXRTN910DemandsPanel.addBoard=Add Board
+
+window.iduHuaweiOptiXRTN950DemandsPanel.configureBoardOnSlot=configure board on slot
+window.iduHuaweiOptiXRTN950DemandsPanel.removeBoard=Remove Board
+window.iduHuaweiOptiXRTN950DemandsPanel.addBoard=Add Board
+
+window.aLU7450_ESS6DemandsPanel.configureSlot =configure slot 
+window.aLU7450_ESS6DemandsPanel.board=board
+
+window.ethernetSwitchDemandsPanel.fETH=FETH
+window.ethernetSwitchDemandsPanel.gETH=GETH
+window.ethernetSwitchDemandsPanel.eLC=ELC
+window.ethernetSwitchDemandsPanel.111111=111111
+
+window.ethernetSwitchPortButtonActionListener.mappedTo=Mapped to:
+
+window.graphicalPortDemandsForEthernetSwitchPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForEthernetSwitchPanel.save=Save
+window.graphicalPortDemandsForEthernetSwitchPanel.export=Export
+window.graphicalPortDemandsForEthernetSwitchPanel.displayTraffic=Display  Traffic
+window.graphicalPortDemandsForEthernetSwitchPanel.connectedToInterfaces=Connected to interfaces
+window.graphicalPortDemandsForEthernetSwitchPanel.interconnections=Interconnections
+window.graphicalPortDemandsForEthernetSwitchPanel.cancel=Cancel
+window.graphicalPortDemandsForEthernetSwitchPanel.selectMapping=Select Mapping
+window.graphicalPortDemandsForEthernetSwitchPanel.connectTo=Connect To
+window.graphicalPortDemandsForEthernetSwitchPanel.switchState=Switch state
+
+window.btsPortButton.mappedToTrx= Mapped to Trx 
+window.btsPortButton.notMapped= Not Mapped
+
+window.btsPortButtonActionListener.mappedToTrx=Mapped to TRX \: 
+
+window.graphicalPortDemandsForBtsPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForBtsPanel.save=Save
+window.graphicalPortDemandsForBtsPanel.export=Export
+window.graphicalPortDemandsForBtsPanel.cancel=Cancel
+
+window.rBSBtsDemandsPanel.configureBoardOn=configure board on 
+window.rBSBtsDemandsPanel.removeBoard=Remove Board
+window.rBSBtsDemandsPanel.addBoard=Add Board
+
+window.atmDemandsPanel.e1=E1
+window.atmDemandsPanel.fETH=FETH
+window.atmDemandsPanel.sTM=STM
+
+window.atmPortButtonActionListener.mappedTo=Mapped to:
+
+window.graphicalPortDemandsForAtmSwitchPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForAtmSwitchPanel.save=Save
+window.graphicalPortDemandsForAtmSwitchPanel.export=Export
+window.graphicalPortDemandsForAtmSwitchPanel.interconnections=Interconnections
+window.graphicalPortDemandsForAtmSwitchPanel.connectedToInterfaces=Connected to interfaces
+window.graphicalPortDemandsForAtmSwitchPanel.cancel=Cancel
+window.graphicalPortDemandsForAtmSwitchPanel.selectMapping=Select Mapping
+window.graphicalPortDemandsForAtmSwitchPanel.connectTo=Connect To
+window.graphicalPortDemandsForAtmSwitchPanel.switchState=Switch state
+window.graphicalPortDemandsForAtmSwitchPanel.showTrLinkDetails=Show TrLink Details
+
+window.vCTrLinkCOnfigurationPanel.vCs= VCs
+window.vCTrLinkCOnfigurationPanel.configure=configure
+window.vCTrLinkCOnfigurationPanel.reAssignAutomatically=re-assign automatically
+window.vCTrLinkCOnfigurationPanel.expand=Expand
+window.vCTrLinkCOnfigurationPanel.collapse=Collapse
+window.vCTrLinkCOnfigurationPanel.search=Search
+
+window.admPortButtonActionListener.mappedTo=Mapped to \: 
+
+window.alcatelLucent1830PSS32DemandsPanel.groomedTraffic=Groomed Traffic
+window.alcatelLucent1830PSS32DemandsPanel.addNewUniversalShelf=Add new Universal Shelf
+window.alcatelLucent1830PSS32DemandsPanel.configureBoardOnFlexShelf=configure board on Flex Shelf
+window.alcatelLucent1830PSS32DemandsPanel.configure=configure 
+
+window.alcatel1660SM.configureBoardOn =configure board on 
+
+window.admBoardBtnMouseListener.removeBoard=Remove Board
+window.admBoardBtnMouseListener.addBoard=Add Board
+
+window.cCMatrixPanel.export=Export
+window.cCMatrixPanel.exportBtn=exportBtn
+window.cCMatrixPanel.saveAs=Save As
+window.cCMatrixPanel.leftList=leftList
+window.cCMatrixPanel.cCMatrix=CC Matrix
+window.cCMatrixPanel.crossConnectionMatrix=Cross Connection Matrix
+window.cCMatrixPanel.firstTransmissionLink=1st Transmission Link
+
+window.ciscoAdmDemandsPanel.configureBoardOn =configure board on 
+
+window.ciscoCCMatrixPanel.export=Export
+window.ciscoCCMatrixPanel.exportBtn=exportBtn
+window.ciscoCCMatrixPanel.saveAs=Save As
+window.ciscoCCMatrixPanel.import=Import
+window.ciscoCCMatrixPanel.importBtn=importBtn
+window.ciscoCCMatrixPanel.crossConnectionMatrix=Cross Connection Matrix
+window.ciscoCCMatrixPanel.circuitName=Circuit name
+window.ciscoCCMatrixPanel.source=Source
+window.ciscoCCMatrixPanel.destination=Destination
+window.ciscoCCMatrixPanel.secondTransmssionLink=2nd Transmssion Link
+window.ciscoCCMatrixPanel.firstTransmssionLink=1st Transmssion Link
+window.ciscoCCMatrixPanel.ccMatrix=CC Matrix
+
+window.emilo_X16_DemandPanel.configureBoardOn =configure board on 
+
+window.graphicalPortDemandsForAdmPanel.noTypeDefined=No Type Defined
+window.graphicalPortDemandsForAdmPanel.demandsFor=Demands for 
+window.graphicalPortDemandsForAdmPanel.save=Save
+window.graphicalPortDemandsForAdmPanel.export=Export
+window.graphicalPortDemandsForAdmPanel.crossConnectionMatrix=CrossConnection Matrix
+window.graphicalPortDemandsForAdmPanel.displayTraffic=Display  Traffic
+window.graphicalPortDemandsForAdmPanel.interconnections=Interconnections
+window.graphicalPortDemandsForAdmPanel.connectedToInterfaces=Connected to interfaces
+window.graphicalPortDemandsForAdmPanel.cancel=Cancel
+
+window.huaweiOptiXMetro2500DemandsPanel.configure=configure 
+
+window.huaweiOptiXMetro6100GeneralViewDemandsPanel.enter=Enter
+window.huaweiOptiXMetro6100GeneralViewDemandsPanel.upperSubrack=Upper Subrack
+window.huaweiOptiXMetro6100GeneralViewDemandsPanel.middleSubrack=Middle Subrack
+window.huaweiOptiXMetro6100GeneralViewDemandsPanel.lowerSubrack=Lower Subrack
+window.huaweiOptiXMetro6100GeneralViewDemandsPanel.focusOn =Focus on 
+
+window.huaweiOptiXMetro6100OLADemandsPanel.configure=Configure 
+ 
+window.huaweiOptiXMetro6100OTMDemandsPanel.configure=Configure 
+
+window.huaweiOptiXOSN500DemandsPanel.configure=Configure 
+
+window.sagemAdmDemandsPanel.configureBoardOn=configure board on 
+
+window.sagemAdmWithProtectionDemandsPanel.configureBoardOn=configure board on 
+
+window.siemensSurpassHiT7035.configureBoardOn=configure board on
+
+window.applyFilterPanel.applyCustomFilter=Apply custom Filter
+window.applyFilterPanel.apply=Apply
+window.applyFilterPanel.cancel=Cancel
+window.applyFilterPanel.delete=Delete
+window.applyFilterPanel.selectAll=Select All
+
+window.filteringPanel.filtering=Filtering
+window.filteringPanel.filterName=Filter Name
+window.filteringPanel.filterOn=Filter On
+window.filteringPanel.add=Add
+window.filteringPanel.clear=Clear
+window.filteringPanel.or=Or
+window.filteringPanel.save=Save
+window.filteringPanel.cancel=Cancel
+window.filteringPanel.filterProperties=Filter Properties
+window.filteringPanel.filter=Filter
+
+window.allCalculationsPanel.oSNR=OSNR
+window.allCalculationsPanel.spanLoss=Span Loss
+window.allCalculationsPanel.nonLinearPhaseShift=Non Linear Phase Shift
+window.allCalculationsPanel.pMDDelay=PMD delay
+window.allCalculationsPanel.linkBudgetMargin=Link Budget & Margin
+window.allCalculationsPanel.modulationFormat=Modulation Format
+window.allCalculationsPanel.dispersion=Dispersion
+window.allCalculationsPanel.cancel=Cancel
+window.allCalculationsPanel.allCalculationsFor =All Calculations for 
+
+window.compareCalcsWithMesurmentsCsvHandler.foCablesLengthMeasurmentsToCalculatedValues=FoCables: Length Measurments to Calculated Values
+window.compareCalcsWithMesurmentsCsvHandler.foCablesFOLossMeasurmentsToCalculatedValues=FoCables: FO Loss Measurments to Calculated Values
+window.compareCalcsWithMesurmentsCsvHandler.foCablesPMDMeasurmentsToCalculatedValues=FoCables: PMD Measurments to Calculated Values
+window.compareCalcsWithMesurmentsCsvHandler.foCablesDispersionMeasurmentsToCalculated Values=FoCables: Dispersion Measurments to Calculated Values
+
+window.dWDMDrawingLayerPanel.layerDisplayed=Layer displayed:
+window.dWDMDrawingLayerPanel.showLogicalDeploy=Show Logical Deploy
+window.dWDMDrawingLayerPanel.showFODeploy=Show FO Deploy
+window.dWDMDrawingLayerPanel.showLogicalOspPathway=Show Logical Osp Pathway
+window.dWDMDrawingLayerPanel.showOspPathway=Show Osp Pathway
+window.dWDMDrawingLayerPanel.showFOCable=Show FO Cable
+window.dWDMDrawingLayerPanel.showTrLinks=Show TrLinks
+window.dWDMDrawingLayerPanel.nodesWithOpticalCapabilityShown=Nodes With Optical Capability shown:
+window.dWDMDrawingLayerPanel.adm=ADM
+window.dWDMDrawingLayerPanel.router=Router
+window.dWDMDrawingLayerPanel.ethernetSwitch=EthernetSwitch
+window.dWDMDrawingLayerPanel.fiberInterconnectionModule=Splice Module
+window.dWDMDrawingLayerPanel.otdr=OTDR
+window.dWDMDrawingLayerPanel.dwdmLayers=DWDM Layers
+
+window.dWDMDrawingOptionsPanel.options=Options:
+window.dWDMDrawingOptionsPanel.showSitesLabels=Show Sites Labels
+window.dWDMDrawingOptionsPanel.showSitesLocations=Show Sites Locations
+window.dWDMDrawingOptionsPanel.showConnectionLabels=Show Connection Labels
+window.dWDMDrawingOptionsPanel.visualizeLinkCapacity=Visualize Link Capacity
+window.dWDMDrawingOptionsPanel.condenseLinks=Condense Links
+window.dWDMDrawingOptionsPanel.lineThicknessDependantOnCapacity=Line Thickness Dependant On Capacity
+window.dWDMDrawingOptionsPanel.lineColoringDependantOnCapacityLeft=Line Coloring dependant on capacity left
+window.dWDMDrawingOptionsPanel.showADMLabels=Show ADM Labels
+window.dWDMDrawingOptionsPanel.showRouterLabels=Show Router Labels
+window.dWDMDrawingOptionsPanel.showEthernetSwitchLabels=Show EthernetSwitch Labels
+window.dWDMDrawingOptionsPanel.showFiberInterconnectionModuleLabels=Show Splice Module Labels
+window.dWDMDrawingOptionsPanel.showOTDRLabels=Show OTDR Labels
+
+window.dwdmReportTableFrame.properties= properties
+window.dwdmReportTableFrame.print=Print
+window.dwdmReportTableFrame.printReport=print report
+window.dwdmReportTableFrame.export=Export
+window.dwdmReportTableFrame.cSVSeparator=  CSV Separator:
+window.dwdmReportTableFrame.cancel=Cancel
+window.dwdmReportTableFrame.propertiesFor=Properties For 
+window.dwdmReportTableFrame.saveAs=Save As
+
+window.dwdmTreePanel.dWDMNetwork=OSP Manager
+window.dwdmTreePanel.showReport=Show Report
+window.dwdmTreePanel.jetFOCable=Jet FO Cable
+
+window.foCableDispersionCalculationPanel.dispersionCalculationOn=Dispersion Calculation on 
+window.foCableDispersionCalculationPanel.fiberOpticLengthKm=Fiber Optic Length(Km)
+window.foCableDispersionCalculationPanel.cableRollLengthKm=Cable Roll Length(Km)
+window.foCableDispersionCalculationPanel.lambda=Lambda
+window.foCableDispersionCalculationPanel.dispersionCalculationFor=Dispersion Calculation for 
+window.foCableDispersionCalculationPanel.reCalculate=ReCalculate
+
+window.foCableLambdaReport.lambdasOn=Lambdas On 
+
+window.foCablesCompleteMappingForOdfCabinetPanel.cablesMappingFor =Cables Mapping for 
+
+window.foCablesMappingForOdfCabinetPanel.portsMappingFor=Ports Mapping for
+window.foCablesMappingForOdfCabinetPanel.incomingFOCable=Incoming FO Cable\: 
+window.foCablesMappingForOdfCabinetPanel.outgoingFOCable: Outgoing FO Cable: 
+window.foCablesMappingForOdfCabinetPanel.buffer=Buffer\: 
+window.foCablesMappingForOdfCabinetPanel.strand =Strand\: 
+window.foCablesMappingForOdfCabinetPanel.sameCable=Same Cable
+
+window.focableSubsetOfUsableLambdasPanel.usableLambdas=Usable Lambdas 
+window.focableSubsetOfUsableLambdasPanel.export=Export
+window.focableSubsetOfUsableLambdasPanel.selectAll=Select All
+window.focableSubsetOfUsableLambdasPanel.apply=Apply
+window.focableSubsetOfUsableLambdasPanel.cancel=Cancel
+
+window.foDeployDispersionCalculationPanel.dispersionCalculationOn =Dispersion Calculation on 
+window.foDeployDispersionCalculationPanel.selectTheCableStartingFrom =Select the cable starting from 
+window.foDeployDispersionCalculationPanel.lambda=Lambda
+window.foDeployDispersionCalculationPanel.dispersionCalculationFor=Dispersion Calculation for
+window.foDeployDispersionCalculationPanel.total=Total
+window.foDeployDispersionCalculationPanel.reCalculate=ReCalculate
+window.ospPathwayDispersionCalculationPanel.dispersionCalculationOn =Dispersion Calculation on 
+window.ospPathwayDispersionCalculationPanel.selectTheCableStartingFrom =Select the cable starting from 
+window.ospPathwayDispersionCalculationPanel.lambda=Lambda
+window.ospPathwayDispersionCalculationPanel.dispersionCalculationFor=Dispersion Calculation for
+window.ospPathwayDispersionCalculationPanel.total=Total
+window.ospPathwayDispersionCalculationPanel.reCalculate=ReCalculate
+
+window.foStrandLambdaReport.lambdasOn=Lambdas On
+
+window.lambdaRouteDetails.routeFor=Route for 
+window.lambdaRouteDetails.lambdaName=LambdaName
+window.lambdaRouteDetails.traffic=Traffic
+window.lambdaRouteDetails.fOStrandBufferTubeAndCables=FO Strand,BufferTube, and Cable(s)
+window.lambdaRouteDetails.routesFor =Routes for 
+
+window.linkBudgetAndMarginCalculationPanel.linkBudgetMarginCalculationFor =Link Budget & Margin Calculation for 
+window.linkBudgetAndMarginCalculationPanel.transceiverTypeTransmitting=Transceiver type (Transmitting)
+window.linkBudgetAndMarginCalculationPanel.transceiverTypeRecieving=Transceiver type (Recieving)
+window.linkBudgetAndMarginCalculationPanel.userDesignMargin=User Design Margin
+window.linkBudgetAndMarginCalculationPanel.oADMType=WDM Type
+window.linkBudgetAndMarginCalculationPanel.WDMType=WDM Type
+window.linkBudgetAndMarginCalculationPanel.inToDrop=In to Drop
+window.linkBudgetAndMarginCalculationPanel.addToOut=Add To Out
+window.linkBudgetAndMarginCalculationPanel.oADMInsertionLoss=WDM Insertion Loss
+window.linkBudgetAndMarginCalculationPanel.WDMInsertionLoss=WDM Insertion Loss
+window.linkBudgetAndMarginCalculationPanel.opticalBudget=Optical Budget
+window.linkBudgetAndMarginCalculationPanel.spanLoss=Span Loss
+window.linkBudgetAndMarginCalculationPanel.cableRollLengthKm=Cable Roll Length(Km)
+window.linkBudgetAndMarginCalculationPanel.rxLevel=Rx Level
+window.linkBudgetAndMarginCalculationPanel.margin=Margin
+window.linkBudgetAndMarginCalculationPanel.reCalculate=ReCalculate
+window.linkBudgetAndMarginCalculationPanel.totalAmplifierGain=Total Amplifier Gain
+
+window.modulationFormatCalculationsPanel.modulationFormatCalculationsFor=Modulation Format calculations for
+window.modulationFormatCalculationsPanel.currentOfThe1bit: I1=Current of the 1-bit: I1
+window.modulationFormatCalculationsPanel.currentOfThe0bit: I0=Current of the 0-bit: I0
+window.modulationFormatCalculationsPanel.standardDeviationOfThe1bitu03C31=Standard deviation of the 1-bit\: \u03C31
+window.modulationFormatCalculationsPanel.standardDeviationOfThe2bit: \u03C32=Standard deviation of the 2-bit: \u03C32
+window.modulationFormatCalculationsPanel.qFactor=Q factor:
+window.modulationFormatCalculationsPanel.bER=BER
+window.modulationFormatCalculationsPanel.calculate=Calculate
+
+window.nonLinearPhaseShiftCalcPanel.nonLinearPhaseShiftCalculationFor=Non Linear Phase Shift calculation for
+window.nonLinearPhaseShiftCalcPanel.selectStartingSite=Select Starting Site
+window.nonLinearPhaseShiftCalcPanel.startingSite=starting site
+window.nonLinearPhaseShiftCalcPanel.transcieverTypeTransmitting=Transciever type (Transmitting)
+window.nonLinearPhaseShiftCalcPanel.lambda=Lambda
+window.nonLinearPhaseShiftCalcPanel.fiberOpticLengthKm=Fiber Optic Length(Km)
+window.nonLinearPhaseShiftCalcPanel.linearAttenuationCoefficient=Linear Attenuation Coefficient
+window.nonLinearPhaseShiftCalcPanel.nonLinearRefractiveIndex=Non Linear refractive Index
+window.nonLinearPhaseShiftCalcPanel.effectiveCoreArea=Effective Core Area
+window.nonLinearPhaseShiftCalcPanel.gammau02E0=Gamma (\u02E0)
+window.nonLinearPhaseShiftCalcPanel.u03D5NLCalculation=\u03D5NL calculation
+window.nonLinearPhaseShiftCalcPanel.reCalculate=ReCalculate
+
+window.oAdmConfigurationPanel.westWorking=West: Working
+window.oAdmConfigurationPanel.westLines=West Line(s)
+window.oAdmConfigurationPanel.fOStrand=FO Strand
+window.oAdmConfigurationPanel.mbps=Mbps
+window.oAdmConfigurationPanel.lambda=Lambda
+window.oAdmConfigurationPanel.total=Total:
+window.oAdmConfigurationPanel.eastLines=East Line(s)
+window.oAdmConfigurationPanel.eastProtection=East: Protection
+window.oAdmConfigurationPanel.ring=Ring
+window.oAdmConfigurationPanel.addDrop =Add / Drop 
+window.oAdmConfigurationPanel.traffic=Traffic
+window.oAdmConfigurationPanel.displayDetailedTraffic=display detailed traffic
+window.oAdmConfigurationPanel.flashOnMap=flash on map
+window.oAdmConfigurationPanel.clickToDisplayDetailedTraffic=Click to display detailed traffic
+window.WdmConfigurationPanel.westWorking=West: Working
+window.WdmConfigurationPanel.westLines=West Line(s)
+window.WdmConfigurationPanel.fOStrand=FO Strand
+window.WdmConfigurationPanel.mbps=Mbps
+window.WdmConfigurationPanel.lambda=Lambda
+window.WdmConfigurationPanel.total=Total:
+window.WdmConfigurationPanel.eastLines=East Line(s)
+window.WdmConfigurationPanel.eastProtection=East: Protection
+window.WdmConfigurationPanel.ring=Ring
+window.WdmConfigurationPanel.addDrop =Add / Drop 
+window.WdmConfigurationPanel.traffic=Traffic
+window.WdmConfigurationPanel.displayDetailedTraffic=display detailed traffic
+window.WdmConfigurationPanel.flashOnMap=flash on map
+window.WdmConfigurationPanel.clickToDisplayDetailedTraffic=Click to display detailed traffic
+
+window.oDFCabinetShelvesPanel.shelvesViewForODFCabinetsOn=Shelves view for ODF Cabinets on
+window.oDFCabinetShelvesPanel.export=Export
+window.oDFCabinetShelvesPanel.cancel=Cancel
+window.oDFCabinetShelvesPanel.moveToOtherFiberInterConnectionModule=Move to other Splice Module
+window.oDFCabinetShelvesPanel.selectFiberInterConnectionModuleToMoveTo=Select Splice Module to move to
+window.oDFCabinetShelvesPanel.pressCTRLsToSaveName=press CTRL+s to save Name
+window.oDFCabinetShelvesPanel.mappingView=Mapping View
+window.oDFCabinetShelvesPanel.shelvesView=Shelves View
+window.oDFCabinetShelvesPanel.patchPanel =Patch Panel @ 
+window.oDFCabinetShelvesPanel.spliceTray=Splice Tray
+window.oDFCabinetShelvesPanel.spliceModule=Splice Module
+
+window.opticalAmplifierAddingForFoCablePanel.addInlineOpticalAmplifiersOn =Add Inline Optical Amplifiers on 
+window.opticalAmplifierAddingForFoCablePanel.addAmplifierAfterEach=Add Amplifier after each (Km)
+window.opticalAmplifierAddingForFoCablePanel.startingFromSite=starting from site
+
+window.opticalConfigurationPanelForNode.export=Export
+window.opticalConfigurationPanelForNode.hideConnections=Hide Connections
+window.opticalConfigurationPanelForNode.protectLambda=Protect Lambda
+window.opticalConfigurationPanelForNode.opticalProperties= Optical Properties
+window.opticalConfigurationPanelForNode.protectionForTrLink=protection for TrLink <
+window.opticalConfigurationPanelForNode.notMapped=Not Mapped
+
+window.oSNRCalculationPanel.oSNRCalculationFor =OSNR calculation for 
+window.oSNRCalculationPanel.selectStartingSite=Select Starting Site
+window.oSNRCalculationPanel.fiberOpticLengthKm=Fiber Optic Length(Km)
+window.oSNRCalculationPanel.reCalculate=ReCalculate
+window.oSNRCalculationPanel.startingSite=starting site
+window.oSNRCalculationPanel.oSNRcalculation=OSNR calculation
+
+window.oTDRCalculationPanel.oTDRResultFor =OTDR result for 
+window.oTDRCalculationPanel.selectTheFOStrandToInspectWithOTDR=Select the FO Strand to inspect With OTDR
+window.oTDRCalculationPanel.fiberOpticLengthKm=Fiber Optic Length(Km)
+window.oTDRCalculationPanel.identifyReflectionPointAtDistanceKm=Identify reflection point at distance(Km)
+window.oTDRCalculationPanel.fOBendingInformation=FO Bending information
+window.oTDRCalculationPanel.reflectionPointAt =Reflection point at 
+window.oTDRCalculationPanel.saveOTDR=Save OTDR
+window.oTDRCalculationPanel.bendingChart=Bending Chart
+window.oTDRCalculationPanel.distanceKm=Distance(Km)
+window.oTDRCalculationPanel.kmFrom =(Km) from 
+
+window.otdrPortsTablePanel.save=Save
+window.otdrPortsTablePanel.showOnlyUnusedStrands=Show only unused Strands
+window.otdrPortsTablePanel.port=Port
+window.otdrPortsTablePanel.strand=Strand
+window.otdrPortsTablePanel.ports=Ports
+
+window.pMDCalculationPanel.polarisationModeDispersionCalculationFor =Polarisation Mode Dispersion calculation for 
+window.pMDCalculationPanel.fiberOpticLengthKm=Fiber Optic Length(Km)
+window.pMDCalculationPanel.cableRollLengthKm=Cable Roll Length(Km)
+window.pMDCalculationPanel.pMDDelayPs=PMD delay (ps)
+window.pMDCalculationPanel.recalculate=Recalculate
+
+window.spanLossCalculationForFoCablePanel.spanLossCalculationFor=Span Loss Calculation for
+window.spanLossCalculationForFoCablePanel.dispersionMargin=Dispersion Margin
+window.spanLossCalculationForFoCablePanel.opticalSafetyAndRepairMargin=Optical Safety And Repair Margin
+
+window.spanLossCalculationForFoDeployPanel.spanLossCalculationFor =Span Loss Calculation for 
+window.spanLossCalculationForFoDeployPanel.dispersion=Dispersion
+window.spanLossCalculationForFoDeployPanel.dispersionMargin=Dispersion Margin
+window.spanLossCalculationForFoDeployPanel.safetyAndRepair=Safety And Repair
+window.spanLossCalculationForFoDeployPanel.opticalSafetyAndRepairMargin=Optical Safety And Repair Margin
+window.spanLossCalculationForFoDeployPanel.total=Total
+window.spanLossCalculationForOspPathwayPanel.spanLossCalculationFor =Span Loss Calculation for 
+window.spanLossCalculationForOspPathwayPanel.dispersion=Dispersion
+window.spanLossCalculationForOspPathwayPanel.dispersionMargin=Dispersion Margin
+window.spanLossCalculationForOspPathwayPanel.safetyAndRepair=Safety And Repair
+window.spanLossCalculationForOspPathwayPanel.opticalSafetyAndRepairMargin=Optical Safety And Repair Margin
+window.spanLossCalculationForOspPathwayPanel.total=Total
+
+window.spliceTrayFusionManagingPanel.add=Add
+window.spliceTrayFusionManagingPanel.delete=Delete
+window.spliceTrayFusionManagingPanel.originStrand=Origin Strand
+window.spliceTrayFusionManagingPanel.destinationStrand=Destination Strand
+window.spliceTrayFusionManagingPanel.fusionManagingPanelFor =Fusion Managing Panel for 
+window.spliceModuleFusionManagingPanel.add=Add
+window.spliceModuleFusionManagingPanel.delete=Delete
+window.spliceModuleFusionManagingPanel.originStrand=Origin Strand
+window.spliceModuleFusionManagingPanel.destinationStrand=Destination Strand
+window.spliceModuleFusionManagingPanel.fusionManagingPanelFor =Fusion Managing Panel for 
+
+window.subsetForUsableLambdasPanel.usableLambdaFor =Usable Lambdas for 
+window.subsetForUsableLambdasPanel.export=Export
+window.subsetForUsableLambdasPanel.selectAll=Select All
+window.subsetForUsableLambdasPanel.apply=Apply
+
+window.transmissionLinkLambdaReport.lambdasOn =Lambdas On 
+
+window.tubesDisplayPanel.cableLayoutFor =Cable Layout for 
+window.tubesDisplayPanel.export=Export
+window.tubesDisplayPanel.cancel=Cancel
+
+window.btsProtocolStacks.protocolStacksLogicalRouteInformationFor =Protocol stacks & logical route information for 
+
+window.demandsForTrLinkPanelWithTS.demandsFor =Demands For 
+window.demandsForTrLinkPanelWithTS.cancel=Cancel
+window.demandsForTrLinkPanelWithTS.export=Export
+window.demandsForTrLinkPanelWithTS.save=Save
+window.demandsForTrLinkPanelWithTS.print=Print
+window.demandsForTrLinkPanelWithTS.printReport=Print Report
+window.demandsForTrLinkPanelWithTS.cSVSeparator:=  CSV Separator:
+window.demandsForTrLinkPanelWithTS.operator =Operator 
+window.demandsForTrLinkPanelWithTS.legend=Legend:
+window.demandsForTrLinkPanelWithTS.sharedOperator =Shared Operator 
+window.demandsForTrLinkPanelWithTS.operatorDemands=Operator Demands
+window.demandsForTrLinkPanelWithTS.twoGDemands=2G demands :
+window.demandsForTrLinkPanelWithTS.threeGDemands=3G demands :
+window.demandsForTrLinkPanelWithTS.spare=# Spare :
+window.demandsForTrLinkPanelWithTS.main=# Main :
+window.demandsForTrLinkPanelWithTS.trafficDetails=Traffic Details
+window.demandsForTrLinkPanelWithTS.protectedNonProtected=Protected/Non Protected
+window.demandsForTrLinkPanelWithTS.virtualChannels=Virtual Channels
+window.demandsForTrLinkPanelWithTS.e1EthernetDemands=E1/Ethernet Demands
+window.demandsForTrLinkPanelWithTS.twoG3GDemands=2G/3G demands
+window.demandsForTrLinkPanelWithTS.timeSlotConfiguration=Time Slot Configuration
+window.demandsForTrLinkPanelWithTS.timeSlot=Time Slot
+window.demandsForTrLinkPanelWithTS.trafficSource=Traffic Source
+window.demandsForTrLinkPanelWithTS.tributary=Tributary
+window.demandsForTrLinkPanelWithTS.trafficName=Traffic Name
+window.demandsForTrLinkPanelWithTS.protection=Protection
+window.demandsForTrLinkPanelWithTS.group=Group
+window.demandsForTrLinkPanelWithTS.capacity=Capacity
+window.demandsForTrLinkPanelWithTS.tribStatus=Trib Status
+window.demandsForTrLinkPanelWithTS.siteLocation=Site Location
+window.demandsForTrLinkPanelWithTS.nbCells=# Cells
+window.demandsForTrLinkPanelWithTS.parent=Parent
+window.demandsForTrLinkPanelWithTS.status=Status
+window.demandsForTrLinkPanelWithTS.circuit=Circuit
+window.graphicalRoutePanel.graphicalRouteFor =Graphical Route for 
+window.graphicalRoutePanel.print=Print
+window.graphicalRoutePanel.printReport=Print Report
+window.graphicalRoutePanel.export=Export
+window.graphicalRoutePanel.cSVSeparator=  CSV Separator:
+window.graphicalRoutePanel.cancel=Cancel
+window.graphicalRoutePanel.routeFor =Route for 
+
+window.logicalLayersRoutePanel.export=Export
+window.logicalLayersRoutePanel.panelOptions=Panel options
+window.logicalLayersRoutePanel.warningNotifications=Warning&Notifications
+window.logicalLayersRoutePanel.bandWidthVariation=BandWidth variation
+window.logicalLayersRoutePanel.transmissionLinks=TransmissionLinks
+window.logicalLayersRoutePanel.cloudsTunnels=Clouds&Tunnels
+window.logicalLayersRoutePanel.showVPLSCloud=Show VPLS Cloud
+window.logicalLayersRoutePanel.undefinedRoute=Undefined route
+window.logicalLayersRoutePanel.addRoute=Add route
+
+window.mapExplorerPanel.zeroE1Left=Zero E1 Left
+window.mapExplorerPanel.oneE1Left=One E1 Left
+window.mapExplorerPanel.twoOrMoreE1sLeft=Two or more E1s Left
+window.mapExplorerPanel.legend=Legend
+window.mapExplorerPanel.gISLayerManager=GIS Layer Manager
+window.mapExplorerPanel.foldersAndFilesMapInfoTABMIFFilesESRIShapeFilesGenaMapMapsTIFFGeoTIFFImages=Folders and files: MapInfo TAB, MIF Files, ESRI Shape Files, GenaMap Maps, TIFF & GeoTIFF Images
+window.mapExplorerPanel.initializingNetwork=Initializing Network
+
+window.multiplexingRatioConfigurationPanel.multiplexingRatio=Multiplexing ratio
+window.multiplexingRatioConfigurationPanel.cancel=Cancel
+window.multiplexingRatioConfigurationPanel.ethOverMLPPP=Eth Over MLPPP
+window.multiplexingRatioConfigurationPanel.save=Save
+window.multiplexingRatioConfigurationPanel.ethernetAggregation = Ethernet Aggregation
+window.multiplexingRatioConfigurationPanel.multiplexing = Multiplexing
+window.multiplexingRatioConfigurationPanel.convertE1ToETHForExceededMb=Convert E1 to ETH for exceeded Mb
+window.multiplexingRatioConfigurationPanel.convertAllE1ToETH=Convert All E1 to ETH
+window.multiplexingRatioConfigurationPanel.configuration= configuration
+
+window.changeNodeBTrafficCosPanel.parent = For the same parent 
+window.changeNodeBTrafficCosPanel.type = For the same type 
+window.changeNodeBTrafficCosPanel.all = All NodeBs 
+window.changeNodeBTrafficCosPanel.fromCombo = From traffic 
+window.changeNodeBTrafficCosPanel.toCombo = To traffic
+window.changeNodeBTrafficCosPanel.save = Save
+window.changeNodeBTrafficCosPanel.cancel = Cancel
+window.changeNodeBTrafficCosPanel.nodeBSeperator = NodeB Traffic Settings
+window.changeNodeBTrafficCosPanel.copySeperator = Copy Settings
+window.changeNodeBTrafficCosPanel.copyNodeBTraffic=Copy NodeB Traffic
+
+window.nodeBProtocolStacks.openConfigurationPanel=Open configuration panel
+window.nodeBProtocolStacks.cancel=Cancel
+window.nodeBProtocolStacks.protocolStacksLogicalRouteInformationFor =Protocol stacks & logical route information for
+ 
+window.portDemandsForBSCPanel.demandsFor =Demands for 
+window.portDemandsForBSCPanel.save=Save
+window.portDemandsForBSCPanel.print=Print
+window.portDemandsForBSCPanel.printReport=Print Report
+window.portDemandsForBSCPanel.export=Export
+window.portDemandsForBSCPanel.cSVSeparator=  CSV Separator:
+window.portDemandsForBSCPanel.cancel=Cancel
+window.portDemandsForBSCPanel.saveAs=Save As
+
+window.portDemandsForMscPanel.printReport=print report
+window.portDemandsForMscPanel.export=Export
+window.portDemandsForMscPanel.demandsFor =Demands for 
+window.portDemandsForMscPanel.cSVSeparator=  CSV Separator:
+window.portDemandsForMscPanel.saveAs=Save As
+
+window.portDemandsForMssPanel.printReport=print report
+window.portDemandsForMssPanel.export=Export
+window.portDemandsForMssPanel.demandsFor =Demands for 
+window.portDemandsForMssPanel.cSVSeparator=  CSV Separator:
+window.portDemandsForMssPanel.saveAs=Save As
+
+window.portDemandsForMgwPanel.printReport=print report
+window.portDemandsForMgwPanel.export=Export
+window.portDemandsForMgwPanel.demandsFor =Demands for 
+window.portDemandsForMgwPanel.cSVSeparator=  CSV Separator:
+window.portDemandsForMgwanel.saveAs=Save As
+
+window.portMappingPanel.export=Export
+window.portMappingPanel.portsMappingFor =Ports Mapping for 
+window.portMappingPanel.portDemandsPleaseWait=Port Demands... Please wait
+
+window.possibleRoutesTablePanel.possibleRoutesFor=Possible Routes for 
+window.possibleRoutesTablePanel.printReport=print report
+window.possibleRoutesTablePanel.export=Export
+window.possibleRoutesTablePanel.cSVSeparator=  CSV Separator:
+window.possibleRoutesTablePanel.saveAs=Save As
+
+window.printPreviewPanel.pageSetup=Page setup
+window.printPreviewPanel.xScale=X Scale:
+window.printPreviewPanel.yScale=Y Scale:
+window.printPreviewPanel.bestFit=Best fit
+window.printPreviewPanel.print=Print
+window.printPreviewPanel.export=Export
+window.printPreviewPanel.constraintProportions=Constraint proportions
+window.printPreviewPanel.printPreview=Print Preview
+
+window.qoSProfilePanel.maximumNbOfRemainingBw=Maximum % of remaining bw
+window.qoSProfilePanel.priorityTrafficAF11=Priority traffic (AF11)
+window.qoSProfilePanel.interactiveTrafficAF12=Interactive traffic (AF12)
+window.qoSProfilePanel.bestEffortTrafficBE=Best effort traffic (BE)
+
+window.routerIsisAttributPanel.netUsed=Net used
+window.routerIsisAttributPanel.anyIs=Any is
+window.routerIsisAttributPanel.save= Save  
+window.routerIsisAttributPanel.cancel= Cancel 
+window.routerIsisAttributPanel.attributes=Attributes
+window.routerIsisAttributPanel.interfaces=Interfaces
+
+window.routerOspfAttributPanel.save= Save  
+window.routerOspfAttributPanel.cancel= Cancel 
+window.routerOspfAttributPanel.attributes=Attributes
+window.routerOspfAttributPanel.processId=Process Id
+window.routerOspfAttributPanel.ASBR= ASBR
+window.routerOspfAttributPanel.networks= Networks
+window.routerOspfAttributPanel.addNetwork=Add Network
+window.routerOspfAttributPanel.deleteNetwork=Delete Network(s)
+
+window.routerNeighborPanel.cancel= Cancel 
+window.routerNeighborPanel.neighbors=Neighbors
+
+window.routerQoSProfilePanel.save=Save
+window.routerQoSProfilePanel.cancel=Cancel
+
+window.routerRoutingPanel.cancel = Cancel 
+window.routerRoutingPanel.filteringTable=Filtering table
+window.routerRoutingPanel.filteringBy= Filtering by
+window.routerRoutingPanel.routingTable=Routing table
+window.routerRoutingPanel.sameSubDomain=Same sub domain
+window.routerRoutingPanel.allSubDomain=All sub domain
+
+window.routerRsvpPanel.rsvp=Rsvp
+window.routerRsvpPanel.showRSVPs=Show RSVPs
+window.routerRsvpPanel.run = Run 
+window.routerRsvpPanel.cancel=Cancel 
+window.routerRsvpPanel.mainConfig=Main Config
+window.routerRsvpPanel.rsvpsInstance=  Rsvp instance
+window.routerRsvpPanel.destination=  Destination
+window.routerRsvpPanel.identifier=  Rsvp identifier
+window.routerRsvpPanel.flowLoad=  Flow load
+window.routerRsvpPanel.mbps=Mbps
+window.routerRsvpPanel.flowType=  Flow type
+window.routerRsvpPanel.allRsvpsFor =All Rsvps for 
+window.routerRsvpPanel.allRsvps=All rsvps
+
+window.routerVpnPanel.vRF=VRF
+window.routerVpnPanel.fIB=FIB
+window.routerVpnPanel.vRFTableFor=VRF table for
+window.routerVpnPanel.pleaseSelectAVpn=Please select a vpn
+window.routerVpnPanel.fIBTableFor=FIB table for 
+
+window.routerVpnTrafficPanel.pleaseSelectAVpn=Please select a vpn
+window.routerVpnTrafficPanel.pERouterVPNTraffic=: PE Router VPN traffic
+window.routerVpnTrafficPanel.vpnTraffic= Vpn traffic
+
+window.routingTablePanel.routeFor =Route for 
+window.routingTablePanel.printReport=Print Report
+window.routingTablePanel.export=Export
+window.routingTablePanel.print=Print
+window.routingTablePanel.cSVSeparator=  CSV Separator:
+window.routingTablePanel.cancel=Cancel
+window.routingTablePanel.routesFor =Routes for 
+window.routingTablePanel.saveAs=Save As
+
+window.siteComponentsPanel.componentsFor =Components for 
+window.siteComponentsPanel.nodesOn =Nodes on 
+window.siteComponentsPanel.print=Print
+window.siteComponentsPanel.printReport=print report
+window.siteComponentsPanel.export=Export
+window.siteComponentsPanel.cSVSeparator=  CSV Separator:
+window.siteComponentsPanel.saveAs=Save As
+
+window.statusBar.coordinateSystem=Coordinate System:
+window.statusBar.selectAVersionFromTheNetworkTree=Select a version from the network tree
+
+window.trLinkTrafficDistribution.noTDMTraffic=No TDM traffic
+window.trLinkTrafficDistribution.noATMTraffic=No ATM traffic
+window.trLinkTrafficDistribution.noRsvp=No Rsvp traffic
+window.trLinkTrafficDistribution.noEthernetTraffic No Ethernet traffic
+window.trLinkTrafficDistribution.noLspTraffic=No Lsp traffic
+window.trLinkTrafficDistribution.noVpn=No Vpn traffic
+
+window.transmissionLinkTypeConfiguration.maxBandwidthMbps=Max Bandwidth (Mbps)
+
+window.dfdCabinetTypeConfigurationForCtrlPanel.configure=Configure
+
+window.dFDCabinetTypesControlPanel.cabinetTypesControlPanel=Cabinet Types Control Panel
+window.dFDCabinetTypesControlPanel.cabinetTypes=CabinetTypes:
+window.dFDCabinetTypesControlPanel.configure=Configure
+window.dFDCabinetTypesControlPanel.delete=Delete
+window.dFDCabinetTypesControlPanel.createNew=create New
+
+window.dFDConfigurationPanel.configure =Configure 
+window.dFDConfigurationPanel.cabinets= Cabinets
+window.dFDConfigurationPanel.configureCabinet=Configure Cabinet
+window.dFDConfigurationPanel.deleteCabinet=Delete Cabinet
+window.dFDConfigurationPanel.createNewCabinet=Create New Cabinet
+window.dFDConfigurationPanel.configureMagazine=Configure Magazine
+window.dFDConfigurationPanel.deleteMagazine=Delete Magazine
+window.dFDConfigurationPanel.createNewMagazine=Create New Magazine
+
+window.dfdConnectionPanel.configuration= configuration:
+window.dfdConnectionPanel.save=Save
+window.dfdConnectionPanel.cancel=Cancel
+
+window.dfdMagazineConfigurationPanel.configureMagazine=Configure Magazine
+window.dfdMagazineConfigurationPanel.name=Name
+window.dfdMagazineConfigurationPanel.cabinet=Cabinet
+window.dfdMagazineConfigurationPanel.positionOnCabinetU2=Position on Cabinet (U/2)
+window.dfdMagazineConfigurationPanel.magazineSizeU=Magazine Size (U)
+window.dfdMagazineConfigurationPanel.additionalInfo=Additional Info
+window.dfdMagazineConfigurationPanel.type=Type
+window.dfdMagazineConfigurationPanel.numberOfRows=Number Of Rows
+window.dfdMagazineConfigurationPanel.numberOfColumns=Number Of Columns
+window.dfdMagazineConfigurationPanel.cancel=Cancel
+window.dfdMagazineConfigurationPanel.save=Save
+window.dfdMagazineConfigurationPanel.configure =Configure 
+
+window.internalPortMappingPanel.export=Export
+window.internalPortMappingPanel.exportToExcel=Export to Excel
+window.internalPortMappingPanel.searchForTraffic=Search for traffic
+window.internalPortMappingPanel.showLegend=Show Legend
+window.internalPortMappingPanel.save=Save
+window.internalPortMappingPanel.clearMagazine=Clear Magazine
+window.internalPortMappingPanel.internalPortMappingFor =Internal Port Mapping for 
+window.internalPortMappingPanel.connectTo=Connect To
+window.internalPortMappingPanel.goToDDFPort=Go To DDF Port
+window.internalPortMappingPanel.goToADMPort=Go To ADM Port
+window.internalPortMappingPanel.selectTrunk=Select Trunk
+window.internalPortMappingPanel.subRack1=Sub Rack 1
+window.internalPortMappingPanel.subRack2=Sub Rack 2
+window.internalPortMappingPanel.configure=Configure 
+window.internalPortMappingPanel.trLink=TrLink
+window.internalPortMappingPanel.trafficSource=Traffic Source
+window.internalPortMappingPanel.tributary=Tributary
+window.internalPortMappingPanel.dxxRelation=Dxx Relation
+window.internalPortMappingPanel.admRelation=Adm Relation
+window.internalPortMappingPanel.selectMapping=Select Mapping
+window.internalPortMappingPanel.goToDXXPort=Go To DXX Port
+window.internalPortMappingPanel.goToMappedDFDPort =Go TO mapped DDF Port\: 
+window.internalPortMappingPanel.goToNextDFDPort=Go TO next DDF Port\: 
+window.internalPortMappingPanel.nextPTNPort=Next PTN Port
+window.internalPortMappingPanel.previousETHPort=Previous ETH Port
+window.internalPortMappingPanel.ok=OK
+window.internalPortMappingPanel.pressCTRLsToSaveName=press CTRL+s to save Name
+window.internalPortMappingPanel.pressCTRLsToSaveInfo=press CTRL+s to save Info
+window.internalPortMappingPanel.namePressCTRLsToSave=Name: press CTRL+s to save
+window.internalPortMappingPanel.iPAddressPressCTRLsOrEnterToSave=IP Address: press CTRL+s or Enter to save
+
+window.trLinkE1StatusReportPanel.transmissionLinksE1StatusReport=Transmission links E1 Status Report
+window.trLinkE1StatusReportPanel.print=Print
+window.trLinkE1StatusReportPanel.printReport=print report
+window.trLinkE1StatusReportPanel.export=Export
+window.trLinkE1StatusReportPanel.cSVSeparator=  CSV Separator:
+window.trLinkE1StatusReportPanel.cancel=Cancel
+window.trLinkE1StatusReportPanel.saveAs=Save As
+
+window.workOrdersPanel.workOrdersFor =Work Orders for 
+window.workOrdersPanel.printReport=print report
+window.workOrdersPanel.export=Export
+window.workOrdersPanel.cSVSeparator=  CSV Separator:
+window.workOrdersPanel.exportAsImage=Export as Image
+window.workOrdersPanel.exportToExcel=Export to excel
+window.workOrdersPanel.exportAsLetter=Export as Letter
+window.workOrdersPanel.exportWorkOrderToFolderOfImages=Export work order to folder of Images
+window.workOrdersPanel.exportWorkOrderToFolderOfExcel=Export work order to folder of Excel
+
+window.btsAndTrLinksInspector.print=Print
+window.btsAndTrLinksInspector.printReport=Print Report
+window.btsAndTrLinksInspector.export=Export
+window.btsAndTrLinksInspector.saveAs=Save As
+window.btsAndTrLinksInspector.cSVSeparator=  CSV Separator:
+window.btsAndTrLinksInspector.cancel=Cancel
+window.btsAndTrLinksInspector.affectedTraffic=Affected Traffic
+window.btsAndTrLinksInspector.flashAffectedTrLinks=Flash Affected TrLinks
+window.btsAndTrLinksInspector.trafficAffectedBy =Traffic affected by 
+window.btsAndTrLinksInspector.failure= failure
+window.btsAndTrLinksInspector.showAlternativeRoutesFor =show alternative routes for 
+window.btsAndTrLinksInspector.theFollowingNodesHaveNoRoute=The following Nodes have No Route
+
+window.dfdCabinetConfigurationPanel.selectAPictureFor =Select a picture for 
+window.dfdCabinetConfigurationPanel.configure =Configure 
+window.dfdCabinetConfigurationPanel.dFDCabinet=DDF Cabinet
+window.dfdCabinetConfigurationPanel.configureCabinetTypes=Configure Cabinet Types
+window.dfdCabinetConfigurationPanel.cabinetType=Cabinet Type
+window.dfdCabinetConfigurationPanel.cabinetName=Cabinet Name
+window.dfdCabinetConfigurationPanel.cabinetImage=Cabinet Image
+window.dfdCabinetConfigurationPanel.setImage=Set Image
+window.dfdCabinetConfigurationPanel.removeImage=Remove Image
+window.dfdCabinetConfigurationPanel.cancel=Cancel
+window.dfdCabinetConfigurationPanel.save=Save
+window.dfdCabinetConfigurationPanel.select=select
+
+window.versionComboBoxPanel.version=Version\: 
+window.versionComboBoxPanel.refresh=Refresh
+window.versionComboBoxPanel.versionManagement=Version Management
+
+window.projectComboBoxPanel.project=Project\: 
+window.projectComboBoxPanel.refresh=Refresh
+window.projectComboBoxPanel.projectManagement=Project Management
+
+window.deleteVersionMenuItem.deleteVersion=Delete version
+
+window.emptyMenuItem.emptyVersion=Empty version
+
+window.importMenuItem.importVersion=Import to version
+
+window.newVersionPopup.newVersion=New version
+
+window.newVersionButton.newVersion=New version
+
+window.versionSummaryPanel.versionProperties=Version Properties
+
+window.versionManagementFrame.versionManagement=Version Management
+
+window.versionActionPanel.save=save
+
+window.versionActionPanel.cancel=Cancel
+
+
+
+
+window.deleteProjectMenuItem.deleteProject=Delete project
+
+window.emptyMenuItem.emptyProject=Empty project
+
+window.importMenuItem.importProject=Import project
+
+window.newProjectPopup.newProject=New project
+
+window.newProjectButton.newProject=New project
+
+window.projectSummaryPanel.projectProperties=Project Properties
+
+window.projectSummaryPanel.projectManagerProperties=Project Manager Properties
+
+window.projectManagementFrame.projectManagement=Project Management
+
+window.projectActionPanel.save=Save
+window.projectActionPanel.manageElements=Manage Elements
+window.projectActionPanel.showReport=Show Report
+window.projectActionPanel.cancel=Cancel
+
+window.nptReportingPanel.save=Save
+window.nptReportingPanel.print=Print
+window.nptReportingPanel.printReport=print report
+window.nptReportingPanel.export=Export
+window.nptReportingPanel.cancel=Cancel
+window.nptReportingPanel.cSVSeparator=  CSV Separator:
+window.nptReportingPanel.saveAs=Save As
+
+window.linkTypeEquipementMappingPanel.linkTypeEquipementMapping=Link Type / Equipement Mapping
+window.linkTypeEquipementMappingPanel.transmissionLinkTypeMapping=Transmission Link Type Mapping
+window.linkTypeEquipementMappingPanel.equipmentMapping=Equipment Mapping
+window.linkTypeEquipementMappingPanel.save=Save
+window.linkTypeEquipementMappingPanel.cancel=Cancel
+
+window.drawingLayerPanel.bts=BTS
+window.drawingLayerPanel.viewType=View Type
+window.drawingLayerPanel.layersDisplayed=Layers displayed
+window.drawingLayerPanel.bsc=BSC
+window.drawingLayerPanel.router=ROUTER
+window.drawingLayerPanel.ethernetSwitch=EthernetSwitch
+window.drawingLayerPanel.msc=MSC
+window.drawingLayerPanel.mss=MSS
+window.drawingLayerPanel.mgw=MGW
+window.drawingLayerPanel.ddf=DDF
+window.drawingLayerPanel.dxx=DXX
+window.drawingLayerPanel.adm=ADM
+window.drawingLayerPanel.idu=IDU
+window.drawingLayerPanel.smartExtension=SmartExtension
+window.drawingLayerPanel.odf=Fiber Distribution Frame
+window.drawingLayerPanel.itMisc=IT/Misc
+window.drawingLayerPanel.itMiscDestination=IT/Misc Destination
+window.drawingLayerPanel.syncTraffic=Sync Traffic
+window.drawingLayerPanel.trau=TRAU
+window.drawingLayerPanel.mfs=MFS
+window.drawingLayerPanel.atmSwitch=ATM Switch
+window.drawingLayerPanel.nodeB=NodeB
+window.drawingLayerPanel.rnc=RNC
+window.drawingLayerPanel.sgsn=SGSN
+window.drawingLayerPanel.ggsn=GGSN
+window.drawingLayerPanel.ran-bs=SRAN-BS
+window.drawingLayerPanel.mta=MTA
+
+window.drawingOptionsPanel.group=Group
+window.drawingOptionsPanel.groupsColors=Groups Colors
+window.drawingOptionsPanel.operatorColors=Operator Colors
+window.drawingOptionsPanel.sitesLabels=Sites Labels
+window.drawingOptionsPanel.sitesLocations=Sites Locations
+window.drawingOptionsPanel.btsLabels=BTS Labels
+window.drawingOptionsPanel.bscLabels=BSC Labels
+window.drawingOptionsPanel.mscLabels=MSC Labels
+window.drawingOptionsPanel.mssLabels=MSS Labels
+window.drawingOptionsPanel.mgwLabels=MGW Labels
+window.drawingOptionsPanel.ddfLabels=DDF Labels
+window.drawingOptionsPanel.dxxLabels=DXX Labels
+window.drawingOptionsPanel.admLabels=ADM Labels
+window.drawingOptionsPanel.iduLabels=Idu Labels
+window.drawingOptionsPanel.smartExtensionLabels=Smart Extension Labels
+window.drawingOptionsPanel.odfLabels=ODF Labels
+window.drawingOptionsPanel.iTMiscLabels=IT/Misc Labels
+window.drawingOptionsPanel.iTMiscDestinationLabels=IT/Misc Destination Labels
+window.drawingOptionsPanel.syncLabels=Sync Labels
+window.drawingOptionsPanel.trauLabels=TRAU Labels
+window.drawingOptionsPanel.mfsLabels=MFS Labels
+window.drawingOptionsPanel.atmSwitchLabels=ATM Switch Labels
+window.drawingOptionsPanel.routerLabels=Router Labels
+window.drawingOptionsPanel.ethernetSwitchLabels=Ethernet Switch Labels
+window.drawingOptionsPanel.nodeBLabels=NodeB Labels
+window.drawingOptionsPanel.rncLabels=RNC Labels
+window.drawingOptionsPanel.sgsnLabels=SGSN Labels
+window.drawingOptionsPanel.ggsnLabels=GGSN Labels
+window.drawingOptionsPanel.connectionLabels=Connection Labels
+window.drawingOptionsPanel.linkCapacity=Link Capacity
+window.drawingOptionsPanel.filterLinks=Filter Links
+window.drawingOptionsPanel.condenseLinks=Condense Links
+window.drawingOptionsPanel.capacityLineThickness=Capacity Line Thickness
+window.drawingOptionsPanel.capacityLineColoring=Capacity Line Coloring
+window.drawingOptionsPanel.lineColors=Line Colors
+window.drawingOptionsPanel.colorsOptions=Colors Options
+window.drawingOptionsPanel.zeroE1Left=Zero E1 Left
+window.drawingOptionsPanel.export=Export
+window.drawingOptionsPanel.clickToChange = Click to change 
+window.drawingOptionsPanel.oneE1Left=One E1 Left
+window.drawingOptionsPanel.twoMoreE1sLeft=Two & more E1s Left
+window.drawingOptionsPanel.routeLinkColorUponSelection=Route & Link color upon Selection
+window.drawingOptionsPanel.spareRouteColor=Spare Route color
+window.drawingOptionsPanel.linksColors=Links colors
+window.drawingOptionsPanel.cancel = Cancel 
+
+window.filterPanel.filter=Filter
+window.filterPanel.executed=Executed
+window.filterPanel.planned=Planned
+window.filterPanel.routed=Routed
+window.filterPanel.nofilter=No filter
+window.filterPanel.applyFilter=Apply filter
+window.filterPanel.createCustomFilter=Create custom Filter
+window.filterPanel.noFilter=No filter
+
+window.iPMPLSDrawingLayerPanel.bts=BTS
+window.iPMPLSDrawingLayerPanel.bsc=BSC
+window.iPMPLSDrawingLayerPanel.router=ROUTER
+window.iPMPLSDrawingLayerPanel.ethernetSwitch=EthernetSwitch
+window.iPMPLSDrawingLayerPanel.msc=MSC
+window.iPMPLSDrawingLayerPanel.mss=MSS
+window.iPMPLSDrawingLayerPanel.mgw=MGW
+window.iPMPLSDrawingLayerPanel.ddf=DDF
+window.iPMPLSDrawingLayerPanel.dxx=DXX
+window.iPMPLSDrawingLayerPanel.adm=ADM
+window.iPMPLSDrawingLayerPanel.atmSwitch=ATM Switch
+window.iPMPLSDrawingLayerPanel.nodeB=NodeB
+window.iPMPLSDrawingLayerPanel.rnc=RNC
+window.iPMPLSDrawingLayerPanel.sgsn=SGSN
+window.iPMPLSDrawingLayerPanel.ggsn=GGSN
+window.iPMPLSDrawingLayerPanel.layers=Layers
+
+window.summaryPanel.boQ=BoQ
+window.summaryPanel.fOCable=FO Cable:
+window.summaryPanel.fOBufferTube=FO Buffer Tube:
+window.summaryPanel.color =Color\: 
+window.summaryPanel.lambdas = Lambdas\: 
+window.summaryPanel.usedTotalFoStrands =Used/Total FoStrands\: 
+window.summaryPanel.numberOfSingleModeFOLinks =Number Of Single Mode FO Links\: 
+window.summaryPanel.numberOfMultiModeFOLinks =Number Of Multi Mode FO Links\: 
+window.summaryPanel.logicalDeploy=Logical Deploy\: 
+window.summaryPanel.foDeploy=FoDeploy\: 
+window.summaryPanel.logicalOspPathway=Logical Osp Pathway\: 
+window.summaryPanel.ospPathway=ospPathway\: 
+window.summaryPanel.conduit =Conduit\: 
+window.summaryPanel.innerDuct =InnerDuct\: 
+window.summaryPanel.numberOfBufferTubes =Number Of Buffer Tubes\: 
+window.summaryPanel.reservedFoStrands=Reserved FoStrands\: 
+window.summaryPanel.nbLambdas=\# Lambdas\:         
+window.summaryPanel.nbUsedLambdas=\# Used Lambdas\:         
+window.summaryPanel.nbReservedLambdas =\# Reserved Lambdas\:         
+window.summaryPanel.usedLambdas=Used Lambdas\: 
+window.summaryPanel.reservedLambdas=Reserved Lambdas\: 
+window.summaryPanel.foStrands= FoStrands\: 
+
+
+window.reconfigureMfsTrafficAction.configure=Configure
+window.reconfigureMfsTrafficAction.allocatedPoolFor =Allocated Pool for 
+window.reconfigureMfsTrafficAction.newNameFor =New Name for 
+window.reconfigureMfsTrafficAction.ok=OK
+window.reconfigureMfsTrafficAction.cancel=Cancel
+window.reconfigureMfsTrafficAction.chooseAllocatedPoolRename=Choose Allocated Pool & Rename
+
+window.renameAreaAction.renameRegion=Rename Region
+window.renameAreaAction.newNameFor =New Name for 
+window.renameAreaAction.save=Save
+window.renameAreaAction.cancel=Cancel
+
+window.renameBscPiecesAction.renamePieces=Rename Pieces
+window.renameBscPiecesAction.newNameFor =New Name for 
+window.renameBscPiecesAction.ok=OK
+window.renameBscPiecesAction.cancel=Cancel
+
+
+window.connectToPanel.sites=Sites :
+window.connectToPanel.components=Components :
+window.connectToPanel.nodeBoards=Node Boards :
+window.connectToPanel.nodeInterfaces=Node Interfaces :
+window.connectToPanel.save=Save
+window.connectToPanel.cancel=Cancel
+
+window.nodeConnectedToPanel.connectedInterfacesTo =Connected Interfaces To 
+window.nodeConnectedToPanel.close = Close 
+window.nodeConnectedToPanel.connectedInterfaces=Connected Interfaces
+
+window.routeConfigurationPanel.routeConfiguration=Route Configuration
+window.routeConfigurationPanel.cancel = Cancel 
+window.routeConfigurationPanel.saveChanges = Save Changes 
+window.routeConfigurationPanel.skipConfiguration=Skip configuration
+window.routeConfigurationPanel.configureRoute=Configure Route
+window.routeConfigurationPanel.detailsRoute=Details Route
+window.routeConfigurationPanel.detailsProtectRoute=Details Protect Route
+window.routeConfigurationPanel.configure = Configure 
+window.routeConfigurationPanel.validateAndSave = Validate
+
+window.chainsXMLExporter.pleaseSelectDestinationXmlFile=Please select destination Xml File
+ 
+window.chainsXMLExportUI.minimumNumberOfLinksIntoSite=Minimum Number of Links into Site >=
+window.chainsXMLExportUI.siteContainADM=Site contain ADM
+window.chainsXMLExportUI.siteContainRouter=Site contain Router
+window.chainsXMLExportUI.transmissionTechnologyChangesPDHSDH=Transmission technology changes PDH<-->SDH
+window.chainsXMLExportUI.transmissionTechnologyChangesPDHHybrid=Transmission technology changes PDH<-->Hybrid
+window.chainsXMLExportUI.transmissionTechnologyChangesHybridSDH=Transmission technology changes Hybrid<-->SDH
+window.chainsXMLExportUI.updateSiteHubCapabilityBasedOnTheAboveCriteria=Update Site Hub Capability based on the above criteria
+window.chainsXMLExportUI.or=Or
+window.chainsXMLExportUI.and=And
+
+window.routeExporter.routeForBTSsInVersion =Route for BTSs in version 
+window.routeExporter.routeForNodeBsInVersion =Route for NodeBs in version 
+window.routeExporter.routeForBSCsInVersion =Route for BSCs in version 
+window.routeExporter.routeForRncsInVersion =Route for Rncs in version 
+window.routeExporter.routeForMfssInVersion =Route for Mfss in version 
+window.routeExporter.routeForMiscsInVersion =Route for Miscs in version 
+window.routeExporter.routeForSyncsInVersion =Route for Syncs in version 
+window.routeExporter.routeForBTS =Route for BTS 
+window.routeExporter.routeForNodeB =Route for NodeB 
+window.routeExporter.routeForBSC =Route for BSC 
+window.routeExporter.routeForRnc =Route for Rnc 
+window.routeExporter.routeForMfs =Route for Mfs 
+window.routeExporter.routeForMisc =Route for Misc 
+window.routeExporter.routeForSync =Route for Sync 
+window.routeExporter.routeOnTransmissionLink =Route on Transmission Link 
+window.routeExporter.btsRoutes=BTS Routes
+window.routeExporter.nodeBRoutes=NodeB Routes
+window.routeExporter.bscRoutes=BSC Routes
+window.routeExporter.rncRoutes=RNC Routes
+window.routeExporter.mfsRoutes=MFS Routes
+window.routeExporter.miscRoutes=Misc Routes
+window.routeExporter.syncRoutes=Sync Routes
+window.routeExporter.circuitRoutes=Circuit Routes
+window.routeExporter.cancel=Cancel
+window.routeExporter.export=Export
+window.routeExporter.saveAs=Save As
+window.routeExporter.pleaseSelectADirectoryToWriteToOrWriteANameForTheDirectoryToCreate=Please select a directory to write to or write a name for the directory to create
+window.routeExporter.exportingRoutesPleaseWait=Exporting Routes ... Please wait
+window.routeExporter.exporting= Exporting 
+
+window.iMTGISFormatExporter.saveAs=Save As
+
+window.imtJxMapKit.export=Export 
+window.imtJxMapKit.streetMaps=Street Maps
+
+window.kmlExporter.saveAs=Save As
+
+window.abisConfigurationPanel.configure =Configure 
+window.abisConfigurationPanel.changeLoop=Change Loop?
+window.abisConfigurationPanel.connectOnly=Connect Only?
+window.abisConfigurationPanel.runOptimization=Run Optimization
+window.abisConfigurationPanel.close=Close
+window.abisConfigurationPanel.apply=Apply
+window.abisConfigurationPanel.trafficReport=Traffic Report
+window.abisConfigurationPanel.btsRouteReport=BTS Route Report
+window.abisConfigurationPanel.nodeBRouteReport=NodeB Route Report
+window.abisConfigurationPanel.itMiscRouteReport=IT/Misc Route Report
+window.abisConfigurationPanel.resultsOfAbisOptimization=Results of Abis Optimization
+
+window.abisReportPanel.printReport=Print Report
+window.abisReportPanel.cSVSeparator=CSV Separator
+window.abisReportPanel.saveAs=Save As
+window.abisReportPanel.export=Export
+window.abisReportPanel.beforeOptimization=Before Optimization
+window.abisReportPanel.afterOptimization=After Optimization
+
+window.nEPDiagramEditorMenuBar.search=Search 
+window.nEPDiagramEditorMenuBar.forCellContainingText=for Cell Containing text
+window.nEPDiagramEditorMenuBar.selectAResultToHilightIt=Select a result to Hilight it
+
+window.defineOperatorAction.operatorName=Operator name
+window.defineOperatorAction.define=Define
+window.defineOperatorAction.clickToChange=click to change
+window.defineOperatorAction.ok=Ok
+window.defineOperatorAction.cancel=Cancel
+window.defineOperatorAction.operatorColor=Operator color
+
+window.exportImporterErrorsAction.importerNetworkReports=Importer Network Reports
+window.exportImporterErrorsAction.print=Print
+window.exportImporterErrorsAction.printReport=Print report
+window.exportImporterErrorsAction.export=Export
+window.exportImporterErrorsAction.cSVSeparator=  CSV Separator:
+window.exportImporterErrorsAction.importNetworkReports=Import Network Reports
+window.exportImporterErrorsAction.cancel=Cancel
+window.exportImporterErrorsAction.errors=Errors
+window.exportImporterErrorsAction.informationAdded=Information Added
+window.exportImporterErrorsAction.saveAs=Save As
+
+window.exportProvisionedCircuitReport.provisionedCircuitsReport=Provisioned Circuits Report
+window.exportProvisionedCircuitReport.filter=Filter
+window.exportProvisionedCircuitReport.numberOfHops=Number of hops :
+window.exportProvisionedCircuitReport.provisionedCircuits=Provisioned Circuits
+window.exportProvisionedCircuitReport.details=Details
+window.exportProvisionedCircuitReport.print=Print
+window.exportProvisionedCircuitReport.printReport=Print report
+window.exportProvisionedCircuitReport.export=Export
+window.exportProvisionedCircuitReport.cSVSeparator=  CSV Separator:
+window.exportProvisionedCircuitReport.cancel=Cancel
+window.exportProvisionedCircuitReport.importNetworkReports=Import Network Reports
+window.exportProvisionedCircuitReport.saveAs=Save As
+
+window.exportRouteReportAction.withTributaries=with tributaries
+window.exportRouteReportAction.withPhysicalConfiguration=with Physical Configuration
+
+window.exportSpecificGroupAction.exportGroup=Export Group
+window.exportSpecificGroupAction.choose=Choose
+window.exportSpecificGroupAction.cancel=Cancel
+window.exportSpecificGroupAction.ok=Ok
+
+window.importAdmConfigFromCsvAction.admConfiguration=Adm configuration
+
+window.importAdmTrafficFromCsvAction.admTraffic=Adm traffic
+
+window.importBTSDemandsAction.btsDemands=Bts demands
+
+window.importGroupAction.pleaseSelectAFileToImport=Please select a file to import
+
+window.importNodeBDemandsAction.nodeBDemands=NodeB demands
+
+window.importRouterMultiplexingRatioAction.pleaseSelectTheRouterMuxRatioFile=Please Select the router mux ratio file.
+
+window.importTributariesConfigurationFromCsvAction.tributaries=Tributaries
+
+window.measuredFoCablesValuesImportAction.foCableMeasure=FO cable measure
+
+window.transmissionLinkSelectionPanel.selectTransmissionLinksWith=Select transmission links with
+window.transmissionLinkSelectionPanel.enterNumericValueHere=Enter Numeric Value here!
+window.transmissionLinkSelectionPanel.execute = execute 
+window.transmissionLinkSelectionPanel.cancel = Cancel 
+window.transmissionLinkSelectionPanel.transmissionLinkQuery=Transmission Link Query
+window.transmissionLinkSelectionPanel.flashOnMap=flash On Map
+window.transmissionLinkSelectionPanel.export=Export
+window.transmissionLinkSelectionPanel.saveAs=Save As
+
+window.catalogReportTableFrame.componentsOfType =Components of type 
+window.catalogReportTableFrame.export=Export
+window.catalogReportTableFrame.cSVSeparator=  CSV Separator:
+window.catalogReportTableFrame.printReport=print report
+window.catalogReportTableFrame.cancel=Cancel
+window.catalogReportTableFrame.propertiesForType =Properties For Type 
+window.catalogReportTableFrame.print=Print
+
+window.coordSysUserSelection.coordinate=Coordinate
+window.coordSysUserSelection.coordinateSystemFormat=Coordinate System & Format
+window.coordSysUserSelection.coordinateFormat=Coordinate Format
+window.coordSysUserSelection.coordinateSystem=Coordinate System
+window.coordSysUserSelection.apply=Apply
+window.coordSysUserSelection.cancel=Cancel
+
+window.costModelReportTableFrame.cancel=Cancel
+window.costModelReportTableFrame.print=Print
+window.costModelReportTableFrame.printReport=Print Report
+window.costModelReportTableFrame.export=Export
+window.costModelReportTableFrame.cSVSeparator=  CSV Separator:
+window.costModelReportTableFrame.saveAs=Save As
+window.costModelReportTableFrame.componentsOfType =Components Of Type 
+window.costModelReportTableFrame.propertiesForType =Properties For Type 
+
+window.ipMplsReportTableFrame.printReport=print report
+window.ipMplsReportTableFrame.ipScan=IP Scan
+window.ipMplsReportTableFrame.export=Export
+window.ipMplsReportTableFrame.cSVSeparator=  CSV Separator:
+window.ipMplsReportTableFrame.from=  From:
+window.ipMplsReportTableFrame.to=  To:
+window.ipMplsReportTableFrame.scan=Scan
+window.ipMplsReportTableFrame.pleaseSelectAFileToWriteToOrWriteANameForTheFileToCreate=Please select a file to write to or write a name for the file to create
+
+window.networkReportTableFrame.print=Print
+window.networkReportTableFrame.printReport=Print report
+window.networkReportTableFrame.export=Export
+window.networkReportTableFrame.cSVSeparator=  CSV Separator:
+window.networkReportTableFrame.cancel=Cancel
+window.networkReportTableFrame.saveAs=Save As
+
+window.networkSearchPanel.checkAll=Check all
+window.networkSearchPanel.site=Site
+window.networkSearchPanel.bts=BTS
+window.networkSearchPanel.router=Router
+window.networkSearchPanel.odf=Fiber Distribution Frame
+window.networkSearchPanel.msc=MSC
+window.networkSearchPanel.mss=MSS
+window.networkSearchPanel.mgw=MGW
+window.networkSearchPanel.atmSwitch=ATM Switch
+window.networkSearchPanel.dxx=DXX
+window.networkSearchPanel.trau=TRAU
+window.networkSearchPanel.itMiscDestination=IT/Misc Destination
+window.networkSearchPanel.adm=ADM
+window.networkSearchPanel.nodeB=NodeB
+window.networkSearchPanel.smartExtension=Smart Extension
+window.networkSearchPanel.sgsn=SGSN
+window.networkSearchPanel.ggsn=GGSN
+window.networkSearchPanel.bscAtermux=BSC Atermux
+window.networkSearchPanel.bsc=BSC
+window.networkSearchPanel.ddf=DDF
+window.networkSearchPanel.transmissionLink=Transmission Link
+window.networkSearchPanel.rnc=RNC
+window.networkSearchPanel.idu=IDU
+window.networkSearchPanel.itMisc=IT/Misc
+window.networkSearchPanel.mfs=MFS
+window.networkSearchPanel.sync=Sync
+window.networkSearchPanel.ethernetSwitch=Ethernet Switch
+window.networkSearchPanel.search=Search
+window.networkSearchPanel.results0=Results (0)
+window.networkSearchPanel.results=Results
+window.networkSearchPanel.ran-bs=RAN-Bs
+
+window.networkTreePanel.executeSites=Execute Sites
+window.networkTreePanel.executeTransmissionLinks=Execute Transmission Links
+
+
+window.ringRenamePanel.renameRing=Rename Ring
+window.ringRenamePanel.name=Name
+window.ringRenamePanel.cancel=Cancel
+window.ringRenamePanel.save=Save
+
+window.servedBscRncPanel.properties= properties
+window.servedBscRncPanel.print=Print
+window.servedBscRncPanel.printReport=Print Report
+window.servedBscRncPanel.export=Export
+window.servedBscRncPanel.cSVSeparator=  CSV Separator:
+window.servedBscRncPanel.cancel=Cancel
+window.servedBscRncPanel.saveAs=Save As
+window.servedBscRncPanel.servedBSCsFor =Served BSC(s) for 
+
+window.nodePossibleRouteForNewRoutePanel.existingRoutes =Existing Routes 
+window.nodePossibleRouteForNewRoutePanel.route=Route  
+window.nodePossibleRouteForNewRoutePanel.possibleRoutesWithProtection =Possible routes with protection 
+
+window.nodeTrafficProtectionPanel.trafficNode=Traffic node
+window.nodeTrafficProtectionPanel.nodeToProtect=Node to protect
+window.nodeTrafficProtectionPanel.add = Add >>  
+window.nodeTrafficProtectionPanel.addAll= Add All >>   
+window.nodeTrafficProtectionPanel.remove= Remove <<  
+window.nodeTrafficProtectionPanel.removeAll= Remove All <<
+
+window.trafficProtectionByRingPanel.commitRingDetection=Commit ring detection
+window.trafficProtectionByRingPanel.chooseNodeRingProtection=Choose node ring protection\: 
+window.trafficProtectionByRingPanel.noRingDetected=No ring detected    
+window.trafficProtectionByRingPanel.save=Save
+
+window.bscOrRncPossibleRoutesPanel.possibleRoute =Possible Route 
+window.bscOrRncPossibleRoutesPanel.chooseItAsRouteFor =Choose it as route for 
+window.bscOrRncPossibleRoutesPanel.splitRouteForThisBSC=Split route for this BSC
+window.bscOrRncPossibleRoutesPanel.splitRouteForThisRnc=Split route for this Rnc
+window.bscOrRncPossibleRoutesPanel.legend=Legend:
+window.bscOrRncPossibleRoutesPanel.simpleTrLinkRoute=simple TrLink route
+
+window.possibleRoutesFinder.checkPortTypes=Check Port Types.
+window.possibleRoutesFinder.possibleRouteOptions=Possible Route Options
+
+window.splitRoutePanel.splitBSC=Split BSC
+window.splitRoutePanel.chooseRoutesFor=Choose routes for \:  
+window.splitRoutePanel.possibleRoutes =Possible routes 
+window.splitRoutePanel.freeCapacity =Free capacity    
+window.splitRoutePanel.forThisBSC=for this BSC    
+window.splitRoutePanel.trafficName =Traffic name   
+window.splitRoutePanel.possibleRoute =Possible Route 
+window.splitRoutePanel.ok=Ok
+window.splitRoutePanel.cancel=Cancel
+window.splitRoutePanel.freeCapacityE1 =Free capacity(E1)    
+window.splitRoutePanel.forThisBSCE1=for this BSC (E1)  
+window.splitRoutePanel.splitRNC=Split RNC
+window.splitRoutePanel.freeCapacityKbps=Free capacity(Kbps)    
+window.splitRoutePanel.forThisRNCKbps=for this RNC(Kbps)    
+
+window.nodeBRouteManager.addRouteFor=Add Route for
+window.nodeBRouteManager.realTime=Real time
+window.nodeBRouteManager.addTheSameRouteOf =Add the same route of \: 
+window.nodeBRouteManager.createNewRoute=Create new route
+window.nodeBRouteManager.addRoute=Add route
+
+window.possibleRouteFrame.searchWithin=Search within
+window.possibleRouteFrame.routingPreferences=Routing Preferences
+window.possibleRouteFrame.showRoutes=Show Routes
+window.possibleRouteFrame.cancel=Cancel
+window.possibleRouteFrame.settings=Settings
+window.possibleRouteFrame.maximumNumberOfHops=Maximum number of hops
+window.possibleRouteFrame.enableDropInsert=Enable Drop Insert
+window.possibleRouteFrame.enableDxx=Enable Dxx
+window.possibleRouteFrame.checkPortType=Check Port Type
+window.possibleRouteFrame.trafficType=Traffic type
+window.possibleRouteFrame.pathsWithoutNodes=Paths without nodes
+
+window.possibleRouteResult.possibleRoutes=Possible Routes
+window.possibleRouteResult.groupByTrLinks=Group by Tr links
+window.possibleRouteResult.routeOverallNature=Route overall Nature
+window.possibleRouteResult.routeOverallType=Route overall Type
+window.possibleRouteResult.possibleSpareRoute=Possible spare route
+window.possibleRouteResult.bandwidth=Bandwidth
+window.possibleRouteResult.onlyDropInsertDxx=Only DropInsert / Dxx
+window.possibleRouteResult.backToPaths=Back to paths
+window.possibleRouteResult.showCommon=Show Common
+window.possibleRouteResult.exportRoute=Export route
+window.possibleRouteResult.exportSelectedRoutes=Export selected routes
+window.possibleRouteResult.tdmOption=TDM option
+window.possibleRouteResult.results=Results
+window.possibleRouteResult.details=Details
+window.possibleRouteResult.commonLinks=Common links
+window.possibleRouteResult.commonNodes=Common Nodes
+window.possibleRouteResult.legend=Legend:
+window.possibleRouteResult.dropInsert=DropInsert
+window.possibleRouteResult.dxxGrooming=Dxx grooming
+window.possibleRouteResult.possibleRoutesFor= Possible Routes for \: 
+window.possibleRouteResult.noCommonNodesBetweenTheSelected =No common nodes between the selected 
+window.possibleRouteResult.traffics=Traffics
+window.possibleRouteResult.cost=Cost
+
+window.switchCongestedRoutePanel.switchingRoute=Switching Route
+window.switchCongestedRoutePanel.cancel=Cancel
+window.switchCongestedRoutePanel.showCurrentRoute=Show current route
+window.switchCongestedRoutePanel.showProposedRoute=Show proposed route
+window.switchCongestedRoutePanel.switchTo=Switch to
+window.switchCongestedRoutePanel.currentRoute=Current route
+window.switchCongestedRoutePanel.proposedRoute=Proposed route
+
+window.trafficConjestedLinkpanel.congestedTraffics=Congested Traffics
+window.trafficConjestedLinkpanel.search = Search 
+window.trafficConjestedLinkpanel.cancel= Cancel 
+window.trafficConjestedLinkpanel.refresh = Refresh 
+window.trafficConjestedLinkpanel.trafficCongestedLinks=Traffic Congested Links
+window.trafficConjestedLinkpanel.sourceNodeOrTransmissionLinkName=Source node or Transmission link name
+window.trafficConjestedLinkpanel.results=Results
+
+window.clientCsvHandler.generateReport=Generate Report
+
+window.xmlImporterPanel.chooseAnXmlToImport =Choose an Xml to import 
+window.xmlImporterPanel.ignoreTransmissionLinkData=Ignore Transmission Link Data
+window.xmlImporterPanel.execute=Execute
+window.xmlImporterPanel.clear=Clear
+window.xmlImporterPanel.close=Close
+window.xmlImporterPanel.importXmlFile=Import Xml File
+
+window.router8660demandsPanel.configureBoard =configure board 
+
+window.iduDemandPortButtonActionListener.mappedTo=Mapped to:
+
+window.routerStaticRouting.cancel=Cancel
+window.routerStaticRouting.staticRoutingTable=Static Routing Table
+window.routerStaticRouting.addStaticRoute=Add Static Route
+window.routerStaticRouting.additionalInfo=Additional Info
+window.routerStaticRouting.saveRoutingTable=Save Routing Table
+window.routerStaticRouting.deleteRoutes=Delete Route(s)
+window.routerStaticRouting.vrf=VRF
+window.routerStaticRouting.vrfName=VRF Name
+window.routerStaticRouting.destNetworkIP= Destination IP
+window.routerStaticRouting.destSubnetMask=Subnet Mask
+window.routerStaticRouting.nextHopIP=Next Hop IP
+window.routerStaticRouting.interfaceName=Interface Name
+window.routerStaticRouting.nextHopName=Next Hop Name
+window.routerStaticRouting.destName=Destination Name
+window.routerStaticRouting.desciption=Description
+
+window.staticRoutingPanelAction.iPAddressLabel=IP Address
+window.staticRoutingPanelAction.subnetMask=Subnet Mask
+window.staticRoutingPanelAction.cancel=Cancel
+window.staticRoutingPanelAction.ipRoute=IP Route
+window.staticRoutingPanelAction.getRoute=Get Route
+
+window.vLANIdReportTableFrame.printReport=print report
+window.vLANIdReportTableFrame.vLanIdReport=VLAN ID Report
+window.vLANIdReportTableFrame.export=Export
+window.vLANIdReportTableFrame.cSVSeparator=  CSV Separator:
+window.vLANIdReportTableFrame.pleaseSelectAFileToWriteToOrWriteANameForTheFileToCreate=Please select a file to write to or write a name for the file to create
+window.vLANIdReportTableFrame.from = From
+window.vLANIdReportTableFrame.to = To
+window.vLANIdReportTableFrame.search =Search
+
+window.routerRoutingTablePanel.routingTable = Routing table
+window.routerRoutingTablePanel.cancel = Cancel
+
+window.autoconnecte1.title=Auto Connecter Interfaces E1
+window.autoconnecte1.selectNodeToAutoConnectTo=Selecter le noeud à connecter
+window.autoconnecte1.e1Interface=Interface
+window.autoconnecte1.connectToE1Interface=Connecter \u00E0 l'interface
+window.autoconnecte1.clearUnClearAll=Supprimer / Restaurer tous
+
+window.TranceiverConfiguration.name=Nom
+window.TranceiverConfiguration.realTypes=Types R\u00E9el
+
+message.chooseTranceiverAction.portHoldsTraffic=This port holds traffic.
+message.chooseTranceiverAction.notConfiguredUnlessFree=,it can not be configured unless it is free.
+message.chooseTranceiverAction.portConnectedToAnother=This port is connected to another port. Remove connection then re-try.
+
+window.routebuilder=Route Builder
+window.routebuilder.select_circuits=Select Provisioned Circuits
+window.routebuilder.build_route=Build Route
+window.routebuilder.apply_route=Apply Route
+window.routebuilder.flashcircuits=Flash Circuits
+window.routebuilder.update_existing_route=Update Existing Route
+window.routebuilder.replace_existing_route=Replace Existing Route
+window.routebuilder.node_details=Node Details
+window.routebuilder.route_type=Route Type
+window.routebuilder.source_node=Source Node
+window.routebuilder.parent_node=Parent Node
+window.routebuilder.new_misc_traffic=New misc traffic
+window.routebuilder.new_misc_name_should_filled=New Misc Name should be filled
+window.routebuilder.misc_with_same_name_exist=A misc with the same name already exist!
+window.routebuilder.node_should_filled=Node should be filled!
+window.routebuilder.node_should_have_parent=Selected Node should have a parent
+window.routebuilder.provisioned_circuit_details=Provisioned Circuit Details
+window.routebuilder.no_trlink_connected=no transmission link connected to {0}
+window.routebuilder.not_connected="Not Connected!
+window.routebuilder.connected_to=Connected to {0}
+window.routebuilder.node1=Node1
+window.routebuilder.node2=Node2
+window.routebuilder.interface1=Interface1
+window.routebuilder.interface2=Interface2
+window.routebuilder.link=Link
+window.routebuilder.tribDetails=Trib Details
+window.routebuilder.in_out_interface=Node2 IN/OUT Interface
+window.routebuilder.choose_link_for_hop=Choose the transmission link for new hop
+window.routebuilder.reverse_order=Reverse Order
+window.routebuilder.new_hop=New Hop
+window.routebuilder.one_circuit_must_be_selected=A least one circuit must be selected
+window.routebuilder.circuit_must_be_complementary=The selected circuits must be complementary
+window.routebuilder.no_right_to_run=You don't have the rights to run Route Builder\!
+
+window.addServicePanel.frameTitle = New Service
+window.addServicePanel.chooseServiceProperties = Choose Service Properties
+window.addServicePanel.lambda = Lambda Name
+window.addServicePanel.serviceName = Service Name
+window.addServicePanel.save = Save
+window.addServicePanel.cancel = Cancel
+window.addServicePanel.sitesConnectionProperties = Sites Connections
+window.addServicePanel.nodes = Nodes\: 
+window.addServicePanel.nodeBoards= Boards\: 
+window.addServicePanel.clientInterfaces = Client Interface
+window.addServicePanel.lineInterfaces = Line Interface
+
+window.boardMatrixPanel.client=Client
+window.boardMatrixPanel.line=Ligne 
+window.boardMatrixPanel.Capacity=Capacit\u00E9 (Mbps)
+
+window.demandsForTrLinkPanelWithTS.linkDemands = Demande du lien DWDM
+window.demandsForTrLinkPanelWithTS.trafficDemands = Demande de Traffic
+window.demandsForTrLinkPanelWithTS.otnDemands = Demande OTN 
+window.demandsForTrLinkPanelWithTS.close =Fermer
+
+
+window.neTreePanel.filterTreeElements=Type here to filter tree elements
+
+window.elementadditionalinfo.title=Informations Complémentaires
+window.elementadditionalinfo.header=Informations Compl\u00E9mentaires pour %s 
+window.elementmanagedocuments.title=Gestion des documents
+window.elementmanagedocuments.header=Gestion des documents pour %s
+window.copyconfiguration.title=Configuration de copie
+window.copyconfiguration.header=Configuration de copie de %s
+window.connectedtrlinks.title=Connectés liaisons de transmission
+window.connectedtrlinks.header=Connectés liaisons de transmission pour %s
+window.inventoryreport.title=Rapport d'inventaire
+window.inventoryreport.header=Rapport d'inventaire pour %s
+window.showproperties.title=Afficher les propriétés
+window.showproperties.header=Afficher les propri\u00E9t\u00E9s pour %s
+window.showcomponents.title=Voir les Composants
+window.showcomponents.header=Voir Composants pour %s
+window.showroute.title=Afficher l'itinéraire
+window.showroute.header=Afficher l'itin\u00E9raire pour %s
+window.lambdasreport.title=Rapport Lambdas
+window.lambdasreport.header=Lambdas Rapport sur s%
+window.demandsfor.header=Demandes de %s
+window.failureaffectednodes.title=N\u0153uds atteints d'insuffisance
+window.failureaffectednodes.header=N\u0153uds affect\u00E9s par %s d\u00E9faut
+window.configure.header=Configurer %s
+window.mdfConfigurationPanel.configure =Configure 

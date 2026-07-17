@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:context="http://www.springframework.org/schema/context" xmlns:tx="http://www.springframework.org/schema/tx"
+  xmlns:jee="http://www.springframework.org/schema/jee" xmlns:util="http://www.springframework.org/schema/util"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.1.xsd
+       http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-4.1.xsd
+       http://www.springframework.org/schema/tx http://www.springframework.org/schema/tx/spring-tx-4.1.xsd
+       http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee-4.1.xsd 
+       http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.5.xsd">
+
+	<bean name="nodeInterfaceMapping" class="com.mobinets.nep.web.api.iconmapping.NodeInterfaceIconMapping">
+		<property name="imageMap">
+			<map>	<!-- the key has to be the same as defined in nep model -->
+				<entry key="gisLayerManagerIcon" value="images/gis-24x24.png" />
+				<entry key="InvMngt" value="images/invMngtTool.GIF" />
+				<entry key="save" value="images/save-16x16.png" />
+				<entry key="mouse" value="images/mouse.GIF" />
+				<entry key="fitToWindow" value="images/fitToWindow.GIF" />
+				<entry key="fitToScreen" value="images/fit-to-screen-24x24.png" />
+				<entry key="print" value="images/printer.png" />
+				<entry key="export" value="images/export.png" />
+				<entry key="delete" value="images/delete-24x24.png" />
+				<entry key="add" value="images/add.jpg" />
+				<entry key="undo" value="images/undo.GIF" />
+				<entry key="redo" value="images/redo.GIF" />
+				<entry key="search" value="images/search-24x24.png" />
+				<entry key="binoculars" value="images/binoculars.png" />
+				<entry key="summary" value="images/summary-24x24.png" />
+				<entry key="layers" value="images/layers-24x24.png" />
+				<entry key="options" value="images/options-24x24.png" />
+				<entry key="optPort" value="images/OPTPort.GIF" />
+				<entry key="optPortVertical" value="images/OPTPortVert.GIF" />
+				<entry key="ethPort" value="images/ETHPort.GIF" />
+				<entry key="ethPortVertical" value="images/ETHPortVert.GIF" />
+				<entry key="e1Pin" value="images/E1Pin.GIF" />
+				<entry key="electStmPort" value="images/electStmPortVertical.GIF" />
+				<entry key="electStmPortMapped" value="images/elecStmPortMappedVertical.GIF" />
+				<entry key="optStmPort" value="images/optStm.GIF" />
+				<entry key="optStmPortMapped" value="images/optStmMapped.GIF" />
+				<entry key="electPort" value="images/electPort.GIF" />
+				<entry key="electPortMapped" value="images/electPortMapped.GIF" />
+				<entry key="electPortVertcial" value="images/electPortVertical.GIF" />
+				<entry key="electPortMappedVertcial" value="images/electPortMappedVertical.GIF" />
+				<entry key="e1TrLinkPort" value="images/E1TrLInk.GIF" />
+				<entry key="e1TrLinkPortMapped" value="images/E1TrLInkMapped.gif" />
+				<entry key="e1Port" value="images/E1Port.GIF" />
+				<entry key="e1PinMapped" value="images/E1PinMapped.GIF" />
+				<entry key="optPortMapped" value="images/OPTPortMapped.GIF" />
+				<entry key="optPortMappedVertical" value="images/OPTPortMappedVert.GIF" />
+				<entry key="ethPortMapped" value="images/ETHPortMapped.GIF" />
+				<entry key="ethPortMappedVertical" value="images/ETHPortMappedVert.GIF" />
+				<entry key="e1PortMapped" value="images/E1PortMapped.GIF" />
+				<entry key="optPortMappedOut" value="images/OPTPortMappedOut.GIF" />
+				<entry key="optPortMappedVerticalOut" value="images/OPTPortMappedVertOut.GIF" />
+				<entry key="ethPortMappedOut" value="images/ETHPortMappedOut.GIF" />
+				<entry key="ethPortMappedVerticalOut" value="images/ETHPortMappedVertOut.GIF" />
+				<entry key="e1PortMappedOut" value="images/E1PortMappedOut.GIF" />
+				<entry key="alcatelE1Port" value="images/A_E1Port.GIF" />
+				<entry key="alcatelE1PortMapped" value="images/A_E1PortMapped.GIF" />
+				<entry key="alcatelElecPort" value="images/A_ElecPort.GIF" />
+				<entry key="alcatelElecPortMapped" value="images/A_ElecPortMapped.GIF" />
+				<entry key="alcatelEthPort" value="images/A_EthPort.GIF" />
+				<entry key="alcatelEthPortMapped" value="images/A_EthPortMapped.GIF" />
+				<entry key="alcatelOptPort" value="images/A_OptPort.GIF" />
+				<entry key="alcatelOptPortOrange" value="images/A_OptPortOrange.GIF" />
+				<entry key="alcatelOptPortGreen" value="images/A_OptPortGreen.GIF" />
+				<entry key="alcatelOptPortMapped" value="images/A_OptPortMapped.GIF" />
+				<entry key="alcatelSlimOptPort" value="images/A_SlimOptPort.GIF" />
+				<entry key="alcatelSlimOptPortGreen" value="images/A_SlimOptPortGreen.GIF" />
+				<entry key="alcatelSlimOptPortOrange" value="images/A_SlimOptPortOrange.GIF" />
+				<entry key="alcatelSlimOptPortMapped" value="images/A_SlimOptPortMapped.GIF" />
+				<entry key="gsmDFDMap" value="images/dfdMap.GIF" />
+				<entry key="umtsDFDMap" value="images/umtsDfdMap.GIF" />
+				<entry key="lacLegendIcon" value="images/lacLegend.GIF" />
+				<entry key="nRA" value="images/nra.GIF" />
+				<entry key="SGSN_UMTSMap" value="images/SGSN_UMTSmap.GIF" />
+				<entry key="SGSN_GSMMap" value="images/SGSN_UMTSmap.GIF" />
+				<entry key="GGSN_UMTSMap" value="images/GGSN_UMTSmap.GIF" />
+				<entry key="MSC_UMTSMap" value="images/msc_UMTSMap.GIF" />
+				<entry key="pb" value="images/pb.GIF" />
+				<entry key="cb" value="images/cb.GIF" />
+				<entry key="calendarIcon" value="images/calendarIcon.png" />
+				<entry key="optConn" value="images/OPTConn.GIF" />
+				<entry key="optConnMapped" value="images/OPTConnMapped.GIF" />
+				<entry key="google" value="images/google-24x24.png" />
+				<!-- <entry key="collapse" value="images/collapse.png" />
+				<entry key="expand" value="images/expand.png" /> -->
+				<entry key="collapse" value="images/toggle.PNG" />
+				<entry key="expand" value="images/toggle_expand.PNG" />
+				<entry key="chevronCollapse" value="images/chevron_collapse.PNG" />
+				<entry key="chevronExpand" value="images/chevron_expand.PNG" />
+				<entry key="e1APortGreen" value="images/A_E1PortGreen.GIF" />
+				<entry key="e1APortOrange" value="images/A_E1PortOrange.GIF" />
+				<entry key="e1APortRed" value="images/A_E1PortRed.GIF" />
+				<entry key="elecAPortGreen" value="images/A_ElecPortGreen.GIF" />
+				<entry key="elecAPortOrange" value="images/A_ElecPortOrange.GIF" />
+				<entry key="elecAPortRed" value="images/A_ElecPortRed.GIF" />
+				<entry key="ethAPortGreen" value="images/A_EthPortGreen.GIF" />
+				<entry key="ethAPortOrange" value="images/A_EthPortOrange.GIF" />
+				<entry key="ethAPortRed" value="images/A_EthPortRed.GIF" />
+				<entry key="slimOptPortGreen" value="images/A_SlimOptPortGreen.GIF" />
+				<entry key="slimOptPortOrange" value="images/A_SlimOptPortOrange.GIF" />
+				<entry key="slimOptPortRed" value="images/A_SlimOptPortRed.GIF" />
+				<entry key="e1PinGreen" value="images/E1PinGreen.GIF" />
+				<entry key="e1PinOrange" value="images/E1PinOrange.GIF" />
+				<entry key="e1PinRed" value="images/E1PinRed.GIF" />
+				<entry key="e1PortGreen" value="images/E1PortGreen.GIF" />
+				<entry key="e1PortOrange" value="images/E1PortOrange.GIF" />
+				<entry key="e1PortRed" value="images/E1PortRed.GIF" />
+				<entry key="electPortGreen" value="images/electPortGreen.GIF" />
+				<entry key="electPortOrange" value="images/electPortOrange.GIF" />
+				<entry key="electPortRed" value="images/electPortRed.GIF" />
+				<entry key="electPortVerticalGreen" value="images/electPortVerticalGreen.GIF" />
+				<entry key="electPortVerticalOrange" value="images/electPortVerticalOrange.GIF" />
+				<entry key="electPortVerticalRed" value="images/electPortVerticalRed.GIF" />
+				<entry key="ethPortGreen" value="images/ETHPortGreen.GIF" />
+				<entry key="ethPortOrange" value="images/ETHPortOrange.GIF" />
+				<entry key="ethPortRed" value="images/ETHPortRed.GIF" />
+				<entry key="ethPortVertGreen" value="images/ETHPortVertGreen.GIF" />
+				<entry key="ethPortVertOrange" value="images/ETHPortVertOrange.GIF" />
+				<entry key="ethPortVertRed" value="images/ETHPortVertRed.GIF" />
+				<entry key="optConnGreen" value="images/OPTConnGreen.GIF" />
+				<entry key="optConnOrange" value="images/OPTConnOrange.GIF" />
+				<entry key="optConnRed" value="images/OPTConnRed.GIF" />
+				<entry key="optPortGreen" value="images/OPTPortGreen.GIF" />
+				<entry key="optPortOrange" value="images/OPTPortOrange.GIF" />
+				<entry key="optPortRed" value="images/OPTPortRed.GIF" />
+				<entry key="optPortVertGreen" value="images/OPTPortVertGreen.GIF" />
+				<entry key="optPortVertOrange" value="images/OPTPortVertOrange.GIF" />
+				<entry key="optPortVertRed" value="images/OPTPortVertRed.GIF" />
+				<entry key="optStmGreen" value="images/optStmGreen.GIF" />
+				<entry key="optStmOrange" value="images/optStmOrange.GIF" />
+				<entry key="optStmRed" value="images/optStmRed.GIF" />
+				<entry key="newVersion" value="images/NewVersion.png" />
+				<entry key="settings" value="images/settings-16x16.png" />
+				<entry key="refresh" value="images/refresh-16x16.png" />
+				<entry key="cancel" value="images/button_cancel.png" />
+				<entry key="delete_black_9x9" value="images/delete_black_9x9.png" />
+				<entry key="delete_red_9x9" value="images/delete_red_9x9.png" />
+				<entry key="apply_black_9x9" value="images/apply_black_9x9.gif" />
+				<entry key="apply_red_9x9" value="images/apply_red_9x9.gif" />
+				<entry key="folder_opened" value="images/folder-opened.png" />
+				<entry key="folder_closed" value="images/folder-closed.png" />
+				<entry key="PortDB25" value="images/PortDB25.GIF" />	
+				<entry key="DB9" value="images/DB9.GIF" />		
+				<entry key="DB15" value="images/DB15.GIF" />	
+				<entry key="DB9_Horiz" value="images/DB9_Horiz.GIF" />
+				<entry key="Diamond" value="images/Diamond.gif"/>
+				<entry key="Square" value="images/Square.gif"/>
+				<entry key="cross" value="images/cross.gif"/>
+				<entry key="circle" value="images/Ocircle.gif"/>
+				<entry key="Triangle" value="images/Triangle.gif"/>
+				<entry key="star" value="images/star.GIF"/>
+				<entry key="greenStar" value="images/greenStar.GIF"/>
+				<entry key="ellipse" value="images/ellipse.GIF"/>
+				<entry key="zoomIn" value="images/zoom-in-24x24.png"/>
+				<entry key="zoomOut" value="images/zoom-out-24x24.png"/>
+				<entry key="SwapIcon" value="images/SwapIcon.png"/>
+				<entry key="ddpu" value="images/ddpu.png"/>
+				<entry key="IN_port" value="images/IN_port.png"/>
+				<entry key="port_coaxial" value="images/port_coaxial.png"/>
+				<entry key="pwr" value="images/pwr.png"/>
+				<entry key="usbPorts" value="images/usbPorts.png"/>
+			</map>
+		</property>
+	</bean>
+	<bean name="IconMapping" class="com.mobinets.nep.web.api.iconmapping.IconMapping">
+		<constructor-arg name="nodeInterfaceMapping" ref="nodeInterfaceMapping"/>
+	</bean>
+</beans>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="NEP_UA_UI-0.0.0.0">
+        <wb-resource deploy-path="/" source-path="/target/m2e-wtp/web-resources"/>
+        <wb-resource deploy-path="/" source-path="/src/main/webapp" tag="defaultRootSource"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/java"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/resources"/>
+        <dependent-module archiveName="NEP_UA_BACKEND-0.0.0.0.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/NEP_UA_BACKEND/NEP_UA_BACKEND">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="NEP_UA_MODEL-0.0.0.0.jar" deploy-path="/WEB-INF/lib" handle="module:/resource/NEP_UA_MODEL/NEP_UA_MODEL">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <property name="java-output-path" value="/NEP_UA_UI/target/classes"/>
+        <property name="context-root" value="NEP_UA_UI"/>
+    </wb-module>
+</project-modules>

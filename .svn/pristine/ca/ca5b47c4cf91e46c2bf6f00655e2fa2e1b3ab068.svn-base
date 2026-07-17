@@ -1,0 +1,1734 @@
+# Contains all messages that use JOptionPane or any other pane
+# info , error and warning
+#must start with message.<level>.
+
+message.login.dialog.emptyfields=You must enter a username and password to login.
+message.login.dialog.tryAgain= Username or Password incorrect , Try again?
+message.login.dialog.selectOption=Select an option
+message.login.dialog.accessDenied=Insufficient Privilege!
+message.login.dialog.error.title=Error!
+message.login.dialog.connect.problem=Problem when trying to log to the server, please contact your Administrator.
+
+message.bscConfigurationPanel.nameAlreadyExist= is already a name for an existed BSC.\n Please rename BSC at row\: 
+message.bscConfigurationPanel.oneBscForTrauBoard=Only one BSC for a TRAU board\!\n Please reconfigure.
+message.bscConfigurationPanel.mustBeFilled= must be filled!
+message.bscConfigurationPanel.sumOfAllocatedPool=The sum of allocated pool for PS pieces must be equal to 
+message.bscConfigurationPanel.reconfigure=\!\n Please reconfigure.
+
+message.bSCPieceConfiguration.mustBeNumeric= must be a numeric value
+
+message.bscTrafficPanel.psTrafficMustBeNumerical=The PS Traffic must be a numerical value
+
+message.btsConfigurationPanel.fillBtsId= BTS Id should be filled
+message.btsConfigurationPanel.fillBtsName=BTS Name should be filled
+message.btsConfigurationPanel.emptyName=You cannot give an empty Name at rows 
+message.btsConfigurationPanel.selectBtsType=BTS Type should be selected
+message.btsConfigurationPanel.shouldBeNumerical=column 1, should have a numerical value or set 0 to delete it
+
+message.nodeBDemandsPanel.loadMustBeNumeric=The Load(Mbps) must be a numeric value
+message.nodeBDemandsPanel.loadGreaterThanZero =The Load(Mbps) must be greater than or equal zero
+message.nodeBDemandsPanel.nodeBVLanIdMustBeNumeric=The NodeB VLan Id must be a numeric value between 
+message.nodeBDemandsPanel.controlVLanIdMustBe=The Control VLan Id must be (multiple of 5) +1
+message.nodeBDemandsPanel.realTimeVLanIdMustBe=The real time VLan Id must be (multiple of 5) +2
+message.nodeBDemandsPanel.priorityVLanIdMustBe=The priority VLan Id must be (multiple of 5) +3
+message.nodeBDemandsPanel.interactiveVLanIdMustBe=The interactive VLan Id must be (multiple of 5) +4
+message.nodeBDemandsPanel.bestEffortVLanIdMustBe=The best effort VLan Id must be (multiple of 5)
+message.nodeBDemandsPanel.vlanIdMustbe=The VLan Id must be between 
+message.nodeBDemandsPanel.nodeBVLanIdMustBeUnique=The nodeB VLan Id must be unique Id .\n The vlan Id 
+message.nodeBDemandsPanel.vlanIdMustBeGreater=The VLan Id must be greater than 
+message.nodeBDemandsPanel.vlanIdMustBeNumeric=The VLan Id must be a numeric value
+message.nodeBDemandsPanel.qoSPriorityMustBeNumeric=The QoS priority % must be a numeric value
+
+message.rncConfigurationPanel.sumAllocatedPoolForCSPiecesMustBe=The sum of allocated pool for CS pieces must be equal to 
+message.rncConfigurationPanel.nameAlreadyExist=is already a name for an existed RNC.\n Please rename RNC at row\: 
+message.rncConfigurationPanel.sumAllocatedPoolForPSPiecesMustBe=The sum of allocated pool for PS pieces must be equal to 
+message.rncConfigurationPanel.mustBeFilled=must be filled
+message.rncConfigurationPanel.error=Error
+message.rncConfigurationPanel.pleaseReconfigure=\!\n Please reconfigure.
+message.rncConfigurationPanel.deleteAllSelectedRows=Delete all selected rows from the table
+message.rncConfigurationPanel.outgoingPorts=Outgoing ports
+message.rncConfigurationPanel.nbIuCSPortExceeded=Could not create new piece\:\nMax number of IuCS port exceeded.
+message.rncConfigurationPanel.nbIuPSPortExceeded=Could not create new piece\:\nMax number of IuPS port exceeded.
+message.rncConfigurationPanel.
+
+
+message.rncTrafficPanel.csTrafficMustBeNumerical=The CS Traffic must be a numerical value
+message.rncTrafficPanel.psTrafficMustBeNumerical=The PS Traffic must be a numerical value
+
+message.statusConfigurationPanel.doYouWantToExecute=Do you want to execute the selected elements?
+message.statusConfigurationPanel.executingElements=Executing elements...
+message.statusConfigurationPanel.selectedElementExecuted=Selected Element(s) are executed
+
+message.trLinksAutoLinkSelectionPanel.mustBeFilled= must be filled!
+message.trLinksAutoLinkSelectionPanel.nameAlreadyExist=is already a name for an existed RNC.\n Please rename RNC at row\: 
+message.trLinksAutoLinkSelectionPanel.sumAllocatedPoolForCSPiecesMustBe=The sum of allocated pool for CS pieces must be equal to 
+message.trLinksAutoLinkSelectionPanel.sumAllocatedPoolForPSPiecesMustBe=The sum of allocated pool for PS pieces must be equal to 
+
+message.editGrpPanel.chooseColor=Choose a color for the Group
+
+message.editGrpPanel.loading=Editing Group... Please wait
+
+message.grpDeletePanel.loading=Deleting Group... Please wait
+
+message.newGrpPanel.loading=Creating Group... Please wait
+
+message.grpSelectPanel.assignGroupElement.loading=Loading Assign Group To Elements... Please wait
+
+message.grpSelectPanel.removeGroupElement.loading=Process is Loading... Please wait
+
+message.grpSelectPanel.add.new.group=Please add a new Group
+
+message.editGrpPanel.add.new.group=Please Add new Group
+
+message.editOperatorPanel.chooseColor=Choose a color for the Group
+
+message.editOperatorPanel.loading=Editing Operator... Please wait
+
+message.operatorDeletePanel.loading=Deleting Operator... Please wait
+
+message.defineOperatorAction.loading=Loading Define Operator... Please wait
+
+message.grpDeletePanel.sureToDelete=Are you sure you want to delete group 
+message.objectCollections.sureToDelete=Are you sure you want to delete ?
+message.objectCollections.DeleteCompleted=Delete operation completed successfully
+
+message.newGrpPanel.chooseColor=Choose a color for the Group
+
+message.operatorDeletePanel.sureToDelete=Are you sure you want to delete operator 
+
+message.removeFromGroupPane.sureToRemove=Are you sure you want to remove "
+message.removeFromGroupPane.removeFromWhichGroup=remove from which group ?
+message.removeFromGroupPane.fromOneOfItsGroups=from one of its groups?
+
+message.trLinkGraphicalPortDemandsPanel.saveChanges=Do you want to save the changes?
+message.trLinkGraphicalPortDemandsPanel.noAssignedTributary=has no assigned tributary\nYou cannot save unless all traffic sources have assigned tributaries
+message.trLinkGraphicalPortDemandsPanel.trafficSource=Traffic source 
+message.trLinkGraphicalPortDemandsPanel.fileExistsReplace=File exists, replace?
+
+message.graphicalPortDemandsForRouterPanel.saveChanges=Do you want to save the changes?
+message.graphicalPortDemandsForRouterPanel.fileExistsReplace=File exists, replace?
+message.graphicalPortDemandsForRouterPanel.noAssignedPortID= has no assigned port ID\nYou cannot save unless all child BTSs have assigned port IDs
+message.graphicalPortDemandsForRouterPanel.isCrowded= is crowded\!
+message.graphicalPortDemandsForRouterPanel.noEnoughE1Ports= does not have enough E1 ports, please select another type!
+message.graphicalPortDemandsForRouterPanel.noEnoughETHPorts= does not have enough ETH ports, please select another type!
+message.graphicalPortDemandsForRouterPanel.noGETHPortsSupport= does not support GETH ports, please select another type!
+message.graphicalPortDemandsForRouterPanel.maxE1NumberIs48=is crowded: Max E1 number is 48 ports!
+message.graphicalPortDemandsForRouterPanel.maxGETHNumberIs8=is crowded: Max GETH number is 8 ports!
+message.graphicalPortDemandsForRouterPanel.maxFETHNumberIs20=is crowded: Max FETH number is 20 ports!
+message.graphicalPortDemandsForRouterPanel.neededE1Ports= is crowded: needed E1 Ports:
+message.graphicalPortDemandsForRouterPanel.neededFETHPorts=needed FETH Ports:
+message.graphicalPortDemandsForRouterPanel.selectAnotherType=is crowded!, please select another type!
+
+message.graphicalPortDemandsForIduPanel.saveChanges=Do you want to save the changes?
+message.graphicalPortDemandsForIduPanel.fileExistsReplace=File exists, replace?
+
+message.iduDemandPortButtonActionListener.selectLinkPiece=Select the Link Piece
+
+message.graphicalPortDemandsForEthernetSwitchPanel.saveChanges=Do you want to save the changes?
+message.graphicalPortDemandsForEthernetSwitchPanel.noAssignedPort= has no assigned port \nYou cannot save unless all Traffic have assigned ports
+message.graphicalPortDemandsForEthernetSwitchPanel.fileExistsReplace=File exists, replace?
+message.graphicalPortDemandsForEthernetSwitchPanel.initializeTheServiceModel=The chassis could not be displayed, please initialize the service model in catalog
+
+message.graphicalPortDemandsForBtsPanel.saveChanges=Do you want to save the changes?
+message.graphicalPortDemandsForBtsPanel.fileExistsReplace=File exists, replace?
+
+message.graphicalPortDemandsForAtmSwitchPanel.fileExistsReplace=File exists, replace?
+message.graphicalPortDemandsForAtmSwitchPanel.saveChanges=Do you want to save the changes?
+message.graphicalPortDemandsForAtmSwitchPanel.noAssignedPortID= has no assigned port ID\nYou cannot save unless all child BTSs have assigned port IDs
+message.graphicalPortDemandsForAtmSwitchPanel. has no assigned port ID\nYou cannot save unless all child BTSs have assigned port IDs
+
+message.vCTrLinkCOnfigurationPanel.saveVcChanges=Do you want to save the VC changes?
+message.vCTrLinkCOnfigurationPanel.doubleClickNodeToMap=Double Click on a node to map it with <
+message.vCTrLinkCOnfigurationPanel.enterTrafficName=Enter Traffic Name:
+message.vCTrLinkCOnfigurationPanel.isReservedFor= is reserved for 
+message.vCTrLinkCOnfigurationPanel.trafficCanOnlyBeHeldBy=The traffic can only be held by 
+message.vCTrLinkCOnfigurationPanel.nodeHoldsTraffic=This node holds traffic, you cannot configure it unless it is free!
+message.vCTrLinkCOnfigurationPanel.typeFor=The type for 
+message.vCTrLinkCOnfigurationPanel.selectTheType=Select the type
+message.vCTrLinkCOnfigurationPanel.is=is
+message.vCTrLinkCOnfigurationPanel.typeWasAlreadyVC12=type was already VC12
+message.vCTrLinkCOnfigurationPanel.typeWasAlreadyVC3=type was already VC3
+message.vCTrLinkCOnfigurationPanel.typeWasAlready=type was already 
+message.congestionThredsholdTxt.isEmpty=Congestion threshold field should be filled.
+
+
+message.admPortButtonActionListener.selectLinkPiece=Select the Link Piece
+message.cCMatrixPanel.fileExistsReplace=File exists, replace?
+
+message.ciscoCCMatrixPanel.fileExistsReplace=File exists, replace?
+message.ciscoCCMatrixPanel.ccMatrixExportedSuccessfullyToTheFile=CC Matrix Exported Successfully to The File 
+message.ciscoCCMatrixPanel.errorWhileExportingTable=Error While Exporting Table 
+message.ciscoCCMatrixPanel.doYouWantToLoad= Do you want to load \: 
+
+message.GraphicalPortDemandsForAdmPanel.initializeTheServiceModel=The chassis could not be displayed, please initialize the service model in catalog
+message.GraphicalPortDemandsForAdmPanel.emptyChassis=This chassis is empty because service model is not initialized in the catalog !
+message.GraphicalPortDemandsForAdmPanel.chassisCouldNotBeDisplayed=The chassis could not be displayed, please initialize the hardware configuration in catalog
+message.GraphicalPortDemandsForAdmPanel.doYouWantToSaveTheChanges=Do you want to save the changes?
+message.GraphicalPortDemandsForAdmPanel.saveChanges=Save Changes
+message.GraphicalPortDemandsForAdmPanel.fileExistsReplace=File exists, replace?
+
+message.addLinkToNetworkPanel.selectNodes=  Nodes should be selected
+message.addLinkToNetworkPanel.node1AndNode2ShouldBeDifferent=Node 1 and Node 2 should be different
+message.addLinkToNetworkPanel.interfaceIsAlreadyConnected=Interface 1 is already connected to another node, please choose another!
+message.addLinkToNetworkPanel.interface2IsAlreadyConnected=Interface 2 is already connected to another node, please choose another!
+message.addLinkToNetworkPanel.interface1AndInterface2ShouldBeSameType=Interface 1 and Interface 2 should be the same type
+message.addLinkToNetworkPanel.fillTheProperInterfacesForThe2Sites=Please Fill the proper interfaces for the 2 sites
+message.addLinkToNetworkPanel.missingInputData=Missing Input Data
+message.addLinkToNetworkPanel.fillId=  Id should be filled
+message.addLinkToNetworkPanel.fillLinkName=Name should be filled
+message.addLinkToNetworkPanel.frequencyGrid=  Frequency grid cannot be changed
+message.addLinkToNetworkPanel.metric_should_be_number=Metric value should be number 
+message.addLinkToNetworkPanel.missingData=Missing data
+message.addLinkToNetworkPanel.nodeInterfaceIsAlreadyUsed=Node Interface Is Already Used
+message.addLinkToNetworkPanel.error=Error
+message.addLinkToNetworkPanel.oneCommunVlanidShouldExist=Layer2 connectivity couldn''t be established due to VLAN ids problem 
+message.addLinkToNetworkPanel.confirm=Do you want to continue?
+message.addLinkToNetworkPanel.selectLinkProperties=Please choose a Link Property
+message.addLinkToNetworkPanel.selectLinkType=Link Type should be selected
+message.addLinkToNetworkPanel.interfaces.mode = The SFP mode should be compatible.
+message.addLinkToNetworkPanel.congestionThredshold.paramMustBeNumber = this parameter "{0}" should be number 
+message.addLinkToNetworkPanel.congestionThredshold.paramMustBeGreaterorEqual=this parameter should be a real greater or equal to {0}
+
+message.addODFCabinetForDwdmNetworkPanel.fillName=  Name should be filled
+message.addODFCabinetForDwdmNetworkPanel.fillType=  Type should be filled
+message.addODFCabinetForDwdmNetworkPanel.missingData=Missing data
+message.addODFCabinetForDwdmNetworkPanel.missingInputData=Missing Input Data
+
+message.addOtdrforDwdmNetworkPanel.fillName=  Name should be filled
+message.addOtdrforDwdmNetworkPanel.missingData=Missing data
+message.addOtdrforDwdmNetworkPanel.missingInputData=Missing Input Data
+
+message.cellConfiguration.3GCellNotAdded=The 3G Cell not added\! \n
+message.cellConfiguration.add3GCell=Add 3G cell
+message.cellConfiguration.sameObjectIdExits= with the same object id exists.\n
+message.cellConfiguration.GSMCellNotAdded=The GSM Cell not added\!\n 
+message.cellConfiguration.add2GCell=Add 2G cell
+message.cellConfiguration.error=Error
+
+message.batteryConfigurationPanel.fillNameIdAndSerialNumber=Battery ID, Battery Name and Serial Number should be filled
+message.generatorConfigurationPanel.fillNameIdAndSerialNumber=Generator ID, Generator Name and Serial Number should be filled
+
+message.nodeConfigurationPanel.missingData=Missing data
+message.nodeConfigurationPanel.fillNameAndId= Name and Id should be filled
+message.nodeConfigurationPanel.demandsShouldNumber=The Demands should be number!
+message.nodeConfigurationPanel.selectBTSTypeBeforeSubmitting=Select the BTS Type before submitting.
+message.nodeConfigurationPanel.selectSmartExtensionTypeBeforeSubmitting=Select the Smart Extension Type before submitting.
+message.nodeConfigurationPanel.selectBSCTypeBeforeSubmitting=Select the BSC Type before submitting.
+message.nodeConfigurationPanel.missingInputData=Missing Input Data
+message.nodeConfigurationPanel.addFailed=Add Failed
+message.nodeConfigurationPanel.nodeBTypeCantBeEmpty=The NodeB type can''t be empty!
+message.nodeConfigurationPanel.parentCantBeChanged=Parent can''t be changed\! \n You should delete the route before you change the parent
+message.nodeConfigurationPanel.selectRNCTypeBeforeSubmitting=Select the RNC Type before submitting.
+message.nodeConfigurationPanel.selectNodeBTypeBeforeSubmitting=Select the NodeB Type before submitting.
+message.nodeConfigurationPanel.selectATMTypeBeforeSubmitting=Select the ATM Type before submitting.
+message.nodeConfigurationPanel.selectDDFTypeBeforeSubmitting=Select the DDF Type before submitting.
+message.nodeConfigurationPanel.selectDXXTypeBeforeSubmitting=Select the DXX Type before submitting.
+message.nodeConfigurationPanel.selectMFSTypeBeforeSubmitting=Select the MFS Type before submitting.
+message.nodeConfigurationPanel.selectADMTypeBeforeSubmitting=Select the ADM Type before submitting.
+message.nodeConfigurationPanel.selectIDUTypeBeforeSubmitting=Select the IDU Type before submitting.
+message.nodeConfigurationPanel.selectODFTypeBeforeSubmitting=Select the ODF Type before submitting.
+message.nodeConfigurationPanel.selectRouterTypeBeforeSubmitting=Select the Router Type before submitting.
+message.nodeConfigurationPanel.selectEthernetSwitchTypeBeforeSubmitting=Select the Ethernet Switch Type before submitting.
+message.nodeConfigurationPanel.selectTrauTypeBeforeSubmitting=Select the Trau Type before submitting.
+message.nodeConfigurationPanel.selectMSCTypeBeforeSubmitting=Select the MSC Type before submitting.
+message.nodeConfigurationPanel.selectMSSTypeBeforeSubmitting=Select the MSS Type before submitting.
+message.nodeConfigurationPanel.selectMGWTypeBeforeSubmitting=Select the MGW Type before submitting.
+
+message.nodeConfigurationPanel.selectSGSNTypeBeforeSubmitting=Select the SGSN Type before submitting.
+message.nodeConfigurationPanel.selectGGSNTypeBeforeSubmitting=Select the GGSN Type before submitting.
+message.nodeConfigurationPanel.selectTRAUBoardTypeBeforeSubmitting=Select the TRAU Board Type before submitting.
+message.NodeConfigurationPanel.selectNodeType = Node Type should be selected
+
+message.routePopUpMenuOnSite.noNodeOnSite=No node on site\!\n Route can''t be continued
+message.routePopUpMenuOnSite.chooseAnotherElementOnTheSameSite=Choose another element on the same site? 
+message.routePopUpMenuOnSite.routeDoesntContainACSGAndOrMASGForTheMPLS=The route doesn''t contain a CSG and/or MASG for the MPLS .\n Route not added\!.
+message.routePopUpMenuOnSite.routeDeletedSuccessfully=Route deleted successfully.
+message.routePopUpMenuOnSite.cancelRoute=Cancel route ?
+message.routePopUpMenuOnSite.saveRoutePleaseWait=Save route ... Please wait
+message.routePopUpMenuOnSite.routingError=Routing Error
+message.routePopUpMenuOnSite.routeNotAdded=Route Not added
+
+message.siteConfigurationPanel.locationMustBeNumber=The location must be a number!
+message.siteConfigurationPanel.missingInputData=Missing Input Data
+message.siteConfigurationPanel.fillNameAndId=Name and ID should be filled
+message.siteConfigurationPanel.missingData=Missing data
+message.siteConfigurationPanel.fillDemarcationType=Fill Demarcation Type
+
+message.sitePopupForLambdaProvision.noNodeOnSite=No node on site\!\n Route can''t be continued
+message.sitePopupForLambdaProvision.addRoute=Add route
+message.sitePopupForLambdaProvision.provisionedLambdaRouteNotAdded=Provisioned Lambda Route Not added
+message.sitePopupForLambdaProvision.noCablesBetween=No Cables between 
+message.sitePopupForLambdaProvision.and= and 
+message.sitePopupForLambdaProvision.selectTheFOStrand=Select the  FO Strand to use
+message.sitePopupForLambdaProvision.routeStopped=Route Stopped\!\: Wavelength continuity constraint cannot be respected here.\n
+message.sitePopupForLambdaProvision.cannotBeUsedOn= cannot be used on 
+message.sitePopupForLambdaProvision.cannotChangeWavelengthValue=> cannot change wavelength value!
+message.sitePopupForLambdaProvision.noFreeWavelengthsCanBeFound=No Free Wavelengths can be found!
+
+message.trxConfiguration.sameObjectIdExits=with the same object id exits.\n
+message.trxConfiguration.sameNameExits=with the same name exits.\n
+message.trxConfiguration.missingData=Missing data
+
+message.routerBoardConfigActionListener.typeForBoard=The type for Board {0} on slot {1} is
+message.routerBoardConfigActionListener.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.routerBoardConfigActionListener.configuration=configuration
+message.routerBoardConfigActionListener.selectTheType=Select the type
+message.routerBoardConfigActionListener.typeForBoardM=The type for Board M
+message.routerBoardConfigActionListener.onSlot= on slot 
+message.routerBoardConfigActionListener.is= is
+
+message.iduEricssonAmm20pDemandsPanel.boardsPanelCannotBeEmpty= boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduEricssonAmm20pDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduEricssonAmm20pDemandsPanel.boardPanelIsCrowded= Board Panel is crowded!
+message.iduEricssonAmm20pDemandsPanel.mMUsCanHoldAtMaximumSTM1= MMUs can hold at maximum STM1!
+message.iduEricssonAmm20pDemandsPanel.mMUsCanHoldAtMaximumOneSTM1= MMUs can hold at maximum one STM1!
+
+message.iduEricssonAmm2pDemandsPanel.boardsPanelCannotBeEmpty=boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduEricssonAmm2pDemandsPanel.boardPanelIsCrowded= Board Panel is crowded!
+message.iduEricssonAmm2pDemandsPanel.mMUsCanHoldAtMaximumSTM1=MMUs can hold at maximum STM1!
+message.iduEricssonAmm2pDemandsPanel.mMUsCanHoldAtMaximumOneSTM1=MMUs can hold at maximum one STM1!
+message.iduEricssonAmm2pDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduEricssonAmm2pDemandsPanel.selectTheType=Select the type
+message.iduEricssonAmm2pDemandsPanel.is= is
+
+message.iduEricssonAmm6pDDemandsPanel.boardsPanelCannotBeEmpty= boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduEricssonAmm6pDDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduEricssonAmm6pDDemandsPanel.selectTheType=Select the type
+message.iduEricssonAmm6pDDemandsPanel.boardPanelIsCrowded= Board Panel is crowded!
+message.iduEricssonAmm6pDDemandsPanel.mMUsCanHoldAtMaximumSTM1=MMUs can hold at maximum STM1!
+message.iduEricssonAmm6pDDemandsPanel.mMUsCanHoldAtMaximumOneSTM1= MMUs can hold at maximum one STM1!
+
+message.iduEricssonAmm6pCDemandsPanel.boardsPanelCannotBeEmpty=boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduEricssonAmm6pCDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduEricssonAmm6pCDemandsPanel.selectTheType=Select the type
+message.iduEricssonAmm6pCDemandsPanel.boardPanelIsCrowded= Board Panel is crowded\! 
+message.iduEricssonAmm6pCDemandsPanel.mMUsCanHoldAtMaximumSTM1= MMUs can hold at maximum STM1!
+message.iduEricssonAmm6pCDemandsPanel.mMUsCanHoldAtMaximumOneSTM1= MMUs can hold at maximum one STM1!
+
+message.iduHuaweiOptiXRTN610DemandsPanel.boardsPanelCannotBeEmpty=boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduHuaweiOptiXRTN610DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduHuaweiOptiXRTN610DemandsPanel.selectTheType=Select the type
+message.iduHuaweiOptiXRTN610DemandsPanel.boardPanelIsCrowded= Board Panel is crowded!
+
+message.iduHuaweiOptiXRTN620DemandsPanel.boardsPanelCannotBeEmpty= boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduHuaweiOptiXRTN620DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduHuaweiOptiXRTN620DemandsPanel.selectTheType=Select the type
+message.iduHuaweiOptiXRTN620DemandsPanel.is= is
+message.iduHuaweiOptiXRTN620DemandsPanel.boardPanelIsCrowded= Board Panel is crowded\! 
+
+message.iduHuaweiOptiXRTN950DemandsPanel.boardsPanelCannotBeEmpty= boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduHuaweiOptiXRTN950DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduHuaweiOptiXRTN950DemandsPanel.selectTheType=Select the type
+message.iduHuaweiOptiXRTN950DemandsPanel.is= is
+message.iduHuaweiOptiXRTN950DemandsPanel.boardPanelIsCrowded= Board Panel is crowded\! 
+
+message.iduHuaweiOptiXRTN980DemandsPanel.boardsPanelCannotBeEmpty= boards panel cannot be empty\! \nIt will be refilled automatically
+message.iduHuaweiOptiXRTN980DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduHuaweiOptiXRTN980DemandsPanel.selectTheType=Select the type
+message.iduHuaweiOptiXRTN980DemandsPanel.is= is
+
+message.ethernetSwitchBoardConfigActionListener.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.ethernetSwitchBoardConfigActionListener.typeForBoard=The type for Board 
+message.ethernetSwitchBoardConfigActionListener.onSlot= on slot 
+message.ethernetSwitchBoardConfigActionListener.selectTheType=Select the type
+
+message.ethernetSwitchPortButtonActionListener.putOutgoingTraffic=This is an Incoming Port.\nYou cannot put Outgoing traffic on it\!
+message.ethernetSwitchPortButtonActionListener.putIncomingTraffic=This is an Outgoing Port.\nYou cannot put Incoming traffic on it\!
+
+message.atmBoardConfigActionListener.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.atmBoardConfigActionListener.isBoardIncoming=Is this Board incoming?
+message.atmBoardConfigActionListener.selectTheType=Select the type
+message.atmBoardConfigActionListener.configuration=configuration
+message.atmBoardConfigActionListener.boardIncoming=Board incoming?
+
+message.alcatel1660SM.admCrowded=ADM Crowded!
+message.alcatel1660SM.typeOfBoardOnSlot=the type of board on  slot 
+message.alcatel1660SM.selectTheType=Select the type
+message.alcatel1660SM.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.alcatel1660SM.couldNotInsertBoard=Could not insert the board 
+message.alcatel1660SM.selectConfigurationOfTheBoard=Select the configuration of the board 
+message.alcatel1660SM.boardConfiguration=Board Configuration
+
+message.ciscoAdmDemandsPanel.admCrowded=ADM Crowded!
+message.ciscoAdmDemandsPanel.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.ciscoAdmDemandsPanel.couldNotAssignPortFor=Could not assign a port for 
+message.ciscoAdmDemandsPanel.hasNoType=, it has no Type
+message.ciscoAdmDemandsPanel.typeForBoardOn=The type for board on  
+message.ciscoAdmDemandsPanel.selectTheType=Select the type
+
+message.emilo_X16_DemandPanel.admCrowded=ADM Crowded!
+message.emilo_X16_DemandPanel.TypeForBoardOn=The type for board on  
+message.emilo_X16_DemandPanel.mustBeUsedWith= must be used with 
+message.emilo_X16_DemandPanel.each=Each 
+message.emilo_X16_DemandPanel.youCannotRemoveThis=You cannot remove this
+message.emilo_X16_DemandPanel.weCannotFindAFreeLocationFor=We cannot find a free Location for 
+
+message.huaweiOptiX10GDemandsPanel.admCrowded=ADM Crowded!
+message.huaweiOptiX10GDemandsPanel.selectTheType=Select the type
+message.huaweiOptiX10GDemandsPanel.typeForBoardOn=The type for board on  
+message.huaweiOptiX10GDemandsPanel.is= is 
+
+message.huaweiOptiXMetro100DemandsPanel.admCrowded=ADM Crowded!
+
+message.huaweiOptiXMetro1050DemandsPanel.admCrowded=ADM Crowded!
+message.huaweiOptiXMetro1050DemandsPanel.typeForBoardOn=The type for board on
+message.huaweiOptiXMetro1050DemandsPanel.selectTheType=Select the type  
+message.huaweiOptiXMetro1050DemandsPanel.is= is 
+
+message.huaweiOptiXMetro2500DemandsPanel.admCrowded=ADM Crowded!
+
+message.huaweiOptixMetro6100OADMDemandsPanel.admCrowded=WDM Crowded!
+message.huaweiOptixMetro6100OADMDemandsPanel.typeForBoardOn=The type for board on 
+message.huaweiOptixMetro6100OADMDemandsPanel.selectTheType=Select the type
+message.huaweiOptixMetro6100OADMDemandsPanel.is= is 
+message.huaweiOptixMetro6100OADMDemandsPanel.youNeedToEmptyTheSlot=you need to empty the slot 
+message.huaweiOptixMetro6100OADMDemandsPanel.onThisSlotNumber= on this slot number  
+message.huaweiOptixMetro6100OADMDemandsPanel.canntAddBoard=Cann''t add board
+
+message.huaweiOptiXMetro6100OTMDemandsPanel.admCrowded=ADM Crowded!
+
+message.huaweiOptiXOSN3500DemandsPanel.admCrowded=ADM Crowded!
+message.huaweiOptiXOSN3500DemandsPanel.admWillBeCrowded=ADM Will be Crowded!
+message.huaweiOptiXOSN3500DemandsPanel.typeForRelatedBoardOf=The type for related board of 
+message.huaweiOptiXOSN3500DemandsPanel.selectTheType=Select the type
+message.huaweiOptiXOSN3500DemandsPanel.is= is 
+message.huaweiOptiXOSN3500DemandsPanel.wouldYouLikeToAdd2=Would you like to add 2 
+message.huaweiOptiXOSN3500DemandsPanel.boards= boards?
+message.huaweiOptiXOSN3500DemandsPanel.typeForBoardOn=The type for board on  
+message.huaweiOptiXOSN3500DemandsPanel.wouldYouLikeToAdd=Would you like to add 
+message.huaweiOptiXOSN3500DemandsPanel.boardAsOutgoingBoardFor= board as Outgoing board for 
+message.huaweiOptiXOSN3500DemandsPanel.add=add 
+
+message.huaweiOptiXOSN500DemandsPanel.admCrowded=ADM Crowded!
+message.huaweiOptiXOSN500DemandsPanel.selectTheType=Select the type
+message.huaweiOptiXOSN500DemandsPanel.typeForBoardOn=The type for board on 
+
+message.huaweiOptiXOSN7500DemandsPanel.admCrowded=ADM Crowded!
+message.huaweiOptiXOSN7500DemandsPanel.typeForBoardOn=The type for board on 
+message.huaweiOptiXOSN7500DemandsPanel.selectTheType=Select the type
+message.huaweiOptiXOSN7500DemandsPanel.admWillBeCrowded=ADM Will be Crowded!
+message.huaweiOptiXOSN7500DemandsPanel.typeForRelatedBoardOf=The type for related board of  
+message.huaweiOptiXOSN7500DemandsPanel.is= is 
+message.huaweiOptiXOSN7500DemandsPanel.wouldYouLikeToAdd=Would you like to add
+message.huaweiOptiXOSN7500DemandsPanel.boardAsOutgoingBoardFor= board as Outgoing board for 
+message.huaweiOptiXOSN7500DemandsPanel.add=add 
+
+message.PTN3900DemandsPanel.typeForRelatedBoardOf= The type for related board of
+message.PTN3900DemandsPanel.selectTheType= Select the type 
+message.PTN3900DemandsPanel.is= is
+message.PTN3900DemandsPanel.correspondence=This slot does not have a correspondence slot, or the correspondence slots are not empty 
+message.PTN3900DemandsPanel.admWillBeCrowded= ADM Will be Crowded!
+message.PTN3900DemandsPanel.addCO1=To add CO1, kindly add EG8 or EG16 First.
+message.PTN3900DemandsPanel.removeEG=To remove {0}, remove the CO1 First.
+message.PTN3900DemandsPanel.removeEGTitle=Can not remove board.
+
+message.sagemAdmDemandsPanel.admCrowded=ADM Crowded!
+message.sagemAdmDemandsPanel.needsAFunctionalBoardOn=needs a functional Board on 
+message.sagemAdmDemandsPanel.theType=The type 
+message.sagemAdmDemandsPanel.isReservedForA= is reserved for a 
+message.sagemAdmDemandsPanel.typeForBoardOn=The type for board on  
+message.sagemAdmDemandsPanel.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.sagemAdmDemandsPanel.isReservedAs= is reserved as 
+message.sagemAdmDemandsPanel.board= Board\! 
+message.sagemAdmDemandsPanel.selectTheType=Select the type
+message.sagemAdmDemandsPanel.changeThePlaceOfTheMainBoard=Board\! \n Change the place of the main Board if you want to add Boards here\!
+message.sagemAdmDemandsPanel.boardsAreAutomaticallyAdded=board\! \nFunctional Boards are automatically added/removed with their main Boards additon/removal.
+
+message.sagemAdmWithProtectionDemandsPanel.typeForBoardOn=The type for board on  
+message.sagemAdmWithProtectionDemandsPanel.selectTheType=Select the type
+message.sagemAdmWithProtectionDemandsPanel.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.sagemAdmWithProtectionDemandsPanel.isReservedAs= is reserved as 
+message.sagemAdmWithProtectionDemandsPanel.functionalBoardsAreAutomaticallyAdded= board\! \nFunctional Boards are automatically added/removed with their main Boards additon/removal.
+message.sagemAdmWithProtectionDemandsPanel.theType=The type 
+message.sagemAdmWithProtectionDemandsPanel.admCrowded=ADM Crowded!
+message.sagemAdmWithProtectionDemandsPanel.isReservedFor= is reserved for 
+message.sagemAdmWithProtectionDemandsPanel.changeThePlaceOfTheMainBoard= Board\! \n Change the place of the main Board if you want to add Boards here\!
+
+message.siemensSurpassHiT7035.admCrowded=ADM Crowded!
+message.siemensSurpassHiT7035.typeForBoardOn=The type for board on  
+message.siemensSurpassHiT7035.selectTheType=Select the type
+message.siemensSurpassHiT7035.cantRemoveBoardWhileConfiguringRoute=You can''t remove board while you configure a route!
+message.siemensSurpassHiT7035.configuration=configuration
+message.siemensSurpassHiT7035.reservedForAFunctionalBoard= is reserved for a functional Board\! \nFunctional Boards are automatically added/removed with their main Boards additon/removal.
+message.siemensSurpassHiT7035.changeThePlaceOfTheMainBoard= is reserved for a functional Board\! \n Change the place of the main Board if you want to add Boards here\!
+message.siemensSurpassHiT7035.needsFunctionalBoard=needs a functional Board on 
+message.siemensSurpassHiT7035.theType=The type 
+message.siemensSurpassHiT7035.isReserved= is reserved for a 
+
+message.applyFilterPanel2.noPrivlegesToDeleteFilter=You don''t have the privileges to delete  filter
+message.applyFilterPanel2.deleteFilterError=Delete Filter error
+message.applyFilterPanel2.errorDeletingFilters=Error while deleting filters
+
+message.applyFilterPanel2.noFiltersFounds=System should contain at least one filter
+message.applyFilterPanel2.deleteSelectedFilters=Would You Like to Delete The Selected Filters ?
+message.filteringPanel.addedFilter=New Filter {0} is Added
+message.filteringPanel.deletedFilter=Selected Items are Deleted
+message.filteringPanel.saveThisFilter=Do you want to save this filter?
+message.filteringPanel.mandatoryFilterDescrition=Filter description is mandatory
+message.filteringPanel.filterDescrition=Filter description should be less than 4000 characters.
+message.filteringPanel.filterEmpty=Criteria(s) should be created already
+message.filteringPanel.filterDescriptionIsExisted=Filter name is existed
+message.compareCalcsWithMesurmentsCsvHandler.importCalculatedValues=Import Calculated Values ... Please wait
+
+message.dWDMClientUIManager.processingRoutes=Please wait...Processing Routes
+
+message.dwdmReportTableFrame.reportIsEmpty= Report is empty!
+message.dwdmReportTableFrame.fileExists=File exists, replace? 
+message.foCableDispersionCalculationPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.foCableDispersionCalculationPanel.noType=This Cable has no Type!
+message.foCableDispersionCalculationPanel.noLambdasPass=No Lambdas pass on this Fiber!
+message.foCableDispersionCalculationPanel.typeChromaticDispersionSlopeNotSet=This Cable''s Type Chromatic Dispersion Slope have not been set Yet!
+message.foCableDispersionCalculationPanel.typeZeroDispersionWaveLengthNotSet=This Cable''s Type Zero Dispersion WaveLength have not been set Yet!
+message.foCableDispersionCalculationPanel.lengthNotValid=Excess Fo Cable roll length (Km) entered is not valid!
+
+message.foCableLambdaReport.couldNotRetrieveVersionService=Could not retrieve Version Service!
+
+message.foCablesCompleteMappingForOdfCabinetPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.foCablesCompleteMappingForOdfCabinetPanel.noCablesFound=No Cables Found!
+
+message.foCablesMappingForOdfCabinetPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.foCablesMappingForOdfCabinetPanel.noCablesFound=No Cables Found!
+
+message.foDeployDispersionCalculationPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.foDeployDispersionCalculationPanel.NoFOCablesPassByThisSite=No FO Cables pass by this site!
+message.foDeployDispersionCalculationPanel.selectTheCableStartingFrom=Select the cable starting from 
+message.foDeployDispersionCalculationPanel.hasNoType= has no Type!
+message.foDeployDispersionCalculationPanel.ChromaticDispersionSlopeNotSet=''s Chromatic Dispersion Slope have not been set Yet!
+message.foDeployDispersionCalculationPanel.zeroDispersionWaveLengthNotSet=''s Type Zero Dispersion WaveLength have not been set Yet!
+
+message.foStrandLambdaReport.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.foStrandLambdaReport.showLambdaReportProgressBar=Loading Lambdas Report.....Please Wait
+
+message.lambdaRouteDetails.noRouteForThisComponent=No route For this component!
+
+message.linkBudgetAndMarginCalculationPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.linkBudgetAndMarginCalculationPanel.noType=This Cable has no Type!
+message.linkBudgetAndMarginCalculationPanel.cableDeployHasNoFromSite=This Cable''s Deploy has no From Site!
+message.linkBudgetAndMarginCalculationPanel.cableDeployHasNoToSite=This Cable''s Deploy has no To Site!
+message.linkBudgetAndMarginCalculationPanel.lengthNotValid=Excess Fo Cable roll length (Km) entered is not valid!
+message.linkBudgetAndMarginCalculationPanel.userDesignMarginMustBeANumber=User Design Margin must be a number
+message.linkBudgetAndMarginCalculationPanel.oADMInsertionLossMustBeANumber=WDM Insertion Loss must be a number
+
+message.modulationFormatCalculationsPanel.i1MustBeNumber=I1 must be a number!
+message.modulationFormatCalculationsPanel.i0MustBeNumber=I0 must be a number!
+message.modulationFormatCalculationsPanel.u03C31MustBeNumber=\u03C31 must be a number\!
+message.modulationFormatCalculationsPanel.u03C32MustBeNumber=\u03C32 must be a number\!
+message.modulationFormatCalculationsPanel.u03C32MustBeDifferent=\u03C32 must be a different from \u03C31\!
+
+message.nonLinearPhaseShiftCalcPanel.nonLinearPhaseShiftCalculation=Non Linear Phase Shift Calculation
+message.nonLinearPhaseShiftCalcPanel.startingFrom= starting from 
+message.nonLinearPhaseShiftCalcPanel.selectedSiteNotFound=Selected Site could not be found!
+message.nonLinearPhaseShiftCalcPanel.cableHasNoType=This Cable has no Type!
+message.nonLinearPhaseShiftCalcPanel.noLambdasOnThisCable=Could not get Non Linear Phase Shift Chart,No Lambdas are on this cable!
+
+message.oAdmConfigurationPanel.usedAsNewValue= can be used as new value for 
+message.oAdmConfigurationPanel.mbpsMustBeNumber=Mbps must be a number <=100
+message.oAdmConfigurationPanel.only=Only 
+message.oAdmConfigurationPanel.mbpsMustBe=Mbps must be >=
+message.oAdmConfigurationPanel.forLambda= for Lambda 
+message.oAdmConfigurationPanel.originatingFrom= originating from 
+
+message.oDFCabinetShelvesPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.oDFCabinetShelvesPanel.noIncomingCablesFound=No Incoming Cables Found!
+message.oDFCabinetShelvesPanel.noOutgoingCablesFound=No Outgoing Cables Found!
+message.oDFCabinetShelvesPanel.fileExists=File exists, replace?
+message.oDFCabinetShelvesPanel.doYouWantToSave=Do you want to save the changes?
+message.oDFCabinetShelvesPanel.saveChanges=Save Changes 
+
+message.opticalAmplifierAddingForFoCablePanel.distanceBetweenAmplifiers=Distance Between Amplifiers :<
+message.opticalAmplifierAddingForFoCablePanel.selectedSiteNotFound=Selected Site could not be found!
+message.opticalAmplifierAddingForFoCablePanel.distanceIsGreater=The entered distance is greater than the cable''s length
+message.opticalAmplifierAddingForFoCablePanel.amplifierExists=Another amplifier exists holding the same name <
+message.opticalAmplifierAddingForFoCablePanel.opticalAmplifierName=Optical Amplifier Name should be less than 100 characters.
+message.opticalAmplifierAddingForFoCablePanel.amplifierGain=Amplifier''s gain :<
+message.opticalAmplifierAddingForFoCablePanel.mustBePositive=> must be a positive Real Number!
+message.opticalAmplifierAddingForFoCablePanel.warning=Warning: Amplifier''s gain :<
+message.opticalAmplifierAddingForFoCablePanel.mustBeGreater=> must be a greater than type minimum gain<
+message.opticalAmplifierAddingForFoCablePanel.mustBeLess=> must be a less than type maximum gain<
+
+message.opticalConfigurationPanelForNode.fileExists=File exists, replace?
+message.opticalConfigurationPanelForNode.hasAProtectionLambda=already has a protection Lambda\!\n Do you want to remove protection?
+message.opticalConfigurationPanelForNode.removeProtectionLambda=Remove protection Lambda for 
+message.opticalConfigurationPanelForNode.selectProtectionLambda=Select protection Lambda
+message.opticalConfigurationPanelForNode.protectionLambda=Protection Lambda
+message.opticalConfigurationPanelForNode.noFreeLambdasFound=No Free Lambdas can be found!
+message.opticalConfigurationPanelForNode.doYouWantToShowOnlyLambdasMappedToTrLinks=Do you want to show only Lambdas mapped to TrLinks?
+message.opticalConfigurationPanelForNode.lambdasMappedToTrLinks=Lambdas Mapped to TrLinks?
+
+message.oSNRCalculationPanel.couldNotGetOSNR=Could not get OSNR,No link is selected!
+message.oSNRCalculationPanel.noType=Could not get OSNR,This Cable has no Type!
+message.oSNRCalculationPanel.noUsedBoard=Could not get OSNR,This Cable has no Amplifier Board!
+message.oSNRCalculationPanel.selectedSiteNotFound=Could not get OSNR,Selected Site could not be found!
+message.oSNRCalculationPanel.oSNRCalculation=OSNR Calculation
+
+message.oTDRCalculationPanel.selectFOStrand=Select the FO Strand to inspect With OTDR
+message.oTDRCalculationPanel.reflectionDistanceNotValid=Reflection distance entered is not valid!
+message.oTDRCalculationPanel.reflectionDistanceValue=Reflection distance must have a poitive value less than cable Length!
+message.oTDRCalculationPanel.sharpBendingDetected=Sharp Bending detected\: Acute Angle of 
+message.oTDRCalculationPanel.noSharpBendingsDetected=No Sharp Bendings detected.
+
+message.pMDCalculationPanel.cableHasNoType=This Cable has no Type!
+message.pMDCalculationPanel.excessFoCableRollLengthNotValid=Excess Fo Cable roll length (Km) entered is not valid!
+
+message.spanLossCalculationForFoCablePanel.noType=This Cable has no Type!
+message.spanLossCalculationForFoCablePanel.noFromSite=This Cable''s Deploy has no From Site!
+message.spanLossCalculationForFoCablePanel.noToSite=This Cable''s Deploy has no To Site!
+message.spanLossCalculationForFoCablePanel.excessFoCableRollLength=Excess Fo Cable roll length(Km)
+message.spanLossCalculationForFoCablePanel.spanLossCalculation=Span Loss Calculation:
+message.spanLossCalculationForFoCablePanel.excessFoCableRollLengthEnteredNotValid=Excess Fo Cable roll length (Km) entered is not valid!
+
+message.spanLossCalculationForFoDeployPanel.noFOCables=No FO Cables pass by this site!
+message.spanLossCalculationForFoDeployPanel.selectCableStartingFrom=Select the cable starting from 
+message.spanLossCalculationForFoDeployPanel.noFromFiberInterconnectionModule=has no From Splice Module !
+message.spanLossCalculationForFoDeployPanel.noType= has no Type!
+message.spanLossCalculationForFoDeployPanel.fromFiberInterconnectionModuleHasNoType= From Splice Module has No Type!
+
+message.spliceTrayFusionManagingPanel.selectRowToDelete=Please select a row to delete!
+message.spliceTrayFusionManagingPanel.fusionSplice=At least 2 FO Cables should pass by this site in order to do a Fusion splice!
+message.spliceTrayFusionManagingPanel.fusionAlreadyExist=Fusion Already Exist!
+message.spliceTrayFusionManagingPanel.fOCableForFusion= FO Cable for fusion
+message.spliceTrayFusionManagingPanel.foStrandForFusion= FO Strand for fusion
+message.spliceTrayFusionManagingPanel.selectThe=Select the 
+
+message.subsetForUsableLambdasPanel.deselect= is used, are you sure you want to deselect it?
+message.subsetForUsableLambdasPanel.isUsed= is used!
+message.subsetForUsableLambdasPanel.warning=Warning\:  
+
+message.tubesDisplayPanel.fileExists=File exists, replace?
+
+message.demandsForTrLinkPanelWithTS.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.demandsForTrLinkPanelWithTS.doYouWantToSave=Do You Want To Save The Changes?
+message.demandsForTrLinkPanelWithTS.trafficSource=Traffic Source: <
+message.demandsForTrLinkPanelWithTS.noAssignedTributary=> has no assigned tributary\nYou Cannot Save Unless All Traffic Sources Have Assigned Tributaries.
+message.demandsForTrLinkPanelWithTS.fileExists=File exists, replace?
+message.demandsForTrLinkPanelWithTS.loadingTraffic=Loading Traffic ... Please wait
+
+message.graphicalRoutePanel.noRoute=No route For this component!
+message.graphicalRoutePanel.fileExists=File exists, replace?
+
+message.logicalLayersRoutePanel.unsufficientInformation=Unsufficient information
+message.logicalLayersRoutePanel.mplsCloudNotDetected=MPLS cloud not detected
+message.logicalLayersRoutePanel.noPWEmulationDetected=No PW emulation detected, number of PE/PW-aware nodes less than two
+message.logicalLayersRoutePanel.addRoute= Do you want to add route by :
+message.logicalLayersRoutePanel.chooseAnotherElement=Choose another element on the 
+message.logicalLayersRoutePanel.nodeOnSite=Node on site
+
+message.mapExplorerPanel.fileExists=File exists, replace?
+message.mapExplorerPanel.panelExportedSuccessfully=Panel exported successfully to file 
+message.mapExplorerPanel.error=Error\: 
+message.mapExplorerPanel.openingMapFailed=Opening Map Failed
+message.mapExplorerPanel.selectVersion=Select a version from the network tree
+message.mapExplorerPanel.alreadyHasStreetMapLayer=The Map Already has a Street Map Layer, do you want to remove it?
+message.mapExplorerPanel.removeStreetMapLayer=Remove Street Map Layer?
+message.mapExplorerPanel.alreadyHasGoogleMap=The Map Already has a Google Map Layer, do you want to remove it?
+message.mapExplorerPanel.removeGoogleMapLayer=Remove Google Map Layer?
+message.mapExplorerPanel.openingPlotLayoutFailed=Opening Plot Layout Failed
+message.mapExplorerPanel.errorLoadingGoogleMaps=Error Loading Google Maps.
+message.mapExplorerPanel.googleMapsInfo=Google Maps Info.
+message.mapExplorerPanel.networkInitializedSuccessfully=''s network initialized successfully
+
+message.multiplexingRatioConfigurationPanel.setConfiguration=Set Configuration ... Please wait
+
+message.nodeBProtocolStacks.missingTrafficConfiguration=Missing traffic demands configuration
+message.nodeBProtocolStacks.configurationProblem=Configuration problem
+
+message.portDemandsForBSCPanel.generatingPortDemands=Generating Port Demands... Please wait
+message.portDemandsForBSCPanel.unknownError=Unknown error!
+message.portDemandsForBSCPanel.error=Error
+message.portDemandsForBSCPanel.wantToSave=Do you want to save the changes?
+
+message.portDemandsForMscPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.portDemandsForMscPanel.fileExists=File exists, replace?
+
+message.portDemandsForMssPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.portDemandsForMssPanel.fileExists=File exists, replace?
+
+message.portDemandsForMgwPanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.portDemandsForMgwPanel.fileExists=File exists, replace?
+
+message.portMappingPanel.fileExists=File exists, replace?
+
+message.possibleRoutesTablePanel.couldNotRetrieveVersionService=Could not retrieve Version Service!
+message.possibleRoutesTablePanel.maxNumberOfHops16=Max Number of Hops must be(<=16)
+message.possibleRoutesTablePanel.maxNumberOfHops=Max Number of Hops
+message.possibleRoutesTablePanel.numberFormatNotValid=number format not valid!
+message.possibleRoutesTablePanel.fileExists=File exists, replace?
+
+message.printPreviewPanel.unableDetermineDefaultPageSize=Unable to determine default page size
+
+message.routerAttributPanel.subDomainShouldBeFilled=Sub domain should be filled.
+message.routerAttributPanel.nsapShouldBeFilled=NSAP should be filled.
+message.routerAttributPanel.warning=Warning
+
+message.routerConfigurationPanel.routerInterfacesPrb=Router interfaces problem
+message.routerConfigurationPanel.routerInterfacesAreNotValidated=Router interfaces are not validated
+
+message.routerQoSProfilePanel.setQosProfile=Set QOS profile ... Please wait
+
+message.routerRsvpPanel.selectAnRsvp=You need to select an rsvp, Please select.
+message.routerRsvpPanel.couldNotShowPossibleRoute=Could not show possible route\: \n
+message.routerRsvpPanel.errorMessage=Error Message
+message.routerRsvpPanel.noDestinationFound=No Destination found.
+message.routerRsvpPanel.rsvpIdentifierShouldBeFilled=Rsvp Identifier should be filled.
+message.routerRsvpPanel.rsvpDestinationChanged=The Rsvp destination is changed so the current traffic will be deleted.\nDo you want to continue ?
+message.routerRsvpPanel.warning=Warning
+message.routerRsvpPanel.noRouteFound= No route found.
+message.routerRsvpPanel.routeHaveBeenSavedSuccessfully= Route have been saved successfully.
+
+message.routingTablePanel.noRouteForThisComponent=No route For this component!
+message.routingTablePanel.fileExists=File exists, replace?
+
+message.siteComponentsPanel.fileExists=File exists, replace?
+
+message.btsAndTrLinksInspector.checkingNotWellConnectedBTS=Checking not well connected BTS(s)...
+message.btsAndTrLinksInspector.errorWhileCheckingNotWellBTS=Error while checking not well BTS(s)!
+message.btsAndTrLinksInspector.allBTSWellConnected=All BTS(s) are well connected
+message.btsAndTrLinksInspector.checkingNotWellConnectedTrlinks=Checking not well connected transmission links...
+message.btsAndTrLinksInspector.errorCheckingNotWellConnectedTrLinks=Error while checking not well connected transmission links!
+message.btsAndTrLinksInspector.AllTrLinksHavePortsOnExtremitiesSites=All transmission links have ports on their extremities sites!
+message.btsAndTrLinksInspector.processing=Processing ... Please wait
+message.btsAndTrLinksInspector.fileExists=File exists, replace?
+message.btsAndTrLinksInspector.reportExportedSuccessfully=report exported successfully to file 
+message.btsAndTrLinksInspector.noBTSWithoutRoute=There is no BTS without route!
+message.btsAndTrLinksInspector.noITMiscWithoutRoute=There is no IT/Misc without route!
+message.btsAndTrLinksInspector.noMFSWithoutRoute=There is no MFS without route!
+message.btsAndTrLinksInspector.noNodeBWithoutRoute=There is no NodeB without route!
+message.btsAndTrLinksInspector.noBSCWithoutRoute=There is no BSC without route!
+message.btsAndTrLinksInspector.noRNCWithoutRoute=There is no RNC without route!
+message.btsAndTrLinksInspector.noTrLinksWithE1s=No Transmission Links with E1s 
+message.btsAndTrLinksInspector.nodesHaveNoRoute=The following Nodes have No Route
+
+message.dfdCabinetConfigurationPanel.extensionAllowed=Only Images of extension jpg png or gif are allowed!
+message.dfdCabinetConfigurationPanel.sureToRemoveCabinetImage=Are You sure you want to remove the cabinet image?
+message.dfdCabinetConfigurationPanel.confirmCabinetImageRemoval=Confirm cabinet image removal
+message.dfdCabinetConfigurationPanel.exeedLimitsForSelectedCabinetType= will exeed the limits for the selected cabinet Type\!\n
+message.dfdCabinetConfigurationPanel.selectLargerCabinetType=Please select a larger cabinet type or change the position/size of this magazine.
+message.dfdCabinetConfigurationPanel.pathForCabinetImage=Path For Cabinet Image should be less than 255 characters.
+message.dfdCabinetConfigurationPanel.saveChanges=Save changes?
+
+message.dfdCabinetTypesControlPanel.selectCabinetConfigure=Please select the cabinet you want to configure!
+message.dfdCabinetTypesControlPanel.selectCabinetTypeDelete=Please select the Cabinet Type you want to delete!
+message.dfdCabinetTypesControlPanel.sureToDelete=Are you sure you want to delete 
+message.dfdCabinetTypesControlPanel.confirmDelete=Confirm delete
+
+message.dfdConfigurationPanel.selectCabinetConfigure=Please select the cabinet you want to configure!
+message.dfdConfigurationPanel.selectCabinetDelete=Please select the cabinet you want to delete!
+message.dfdConfigurationPanel.sureToDelete=Are you sure you want to delete 
+message.dfdConfigurationPanel.confirmDelete=Confirm delete
+message.dfdConfigurationPanel.selectMagazineConfigure=Please select the magazine you want to configure!
+message.dfdConfigurationPanel.selectMagazineDelete=Please select the magazine you want to delete!
+message.dfdConfigurationPanel.cannotDelete=cannot delete 
+message.dfdConfigurationPanel.leastPortHoldTraffic=\nAt Least one port should hold the traffic\: 
+message.dfdConfigurationPanel.leastPortForTrLink=\nAt Least one port should be for the Transmission link\: 
+
+message.dfdMagazineConfigurationPanel.saveChanges=Save changes?
+message.dfdMagazineConfigurationPanel.dfdMagazineName=DDF Magazine Name should be less than 255 characters.
+message.dfdMagazineConfigurationPanel.enterMagazineName=Please enter a name for the Magazine
+message.dfdMagazineConfigurationPanel.mustBeNumeric=must be a numeric value
+message.dfdMagazineConfigurationPanel.enterPositiveValues=Please enter positive values only!
+message.dfdMagazineConfigurationPanel.cabinetOfSize= has a cabinet of size\: 
+message.dfdMagazineConfigurationPanel.combinationOfPosition= \n The combination of position/size you entered exceeds this size\!
+message.dfdMagazineConfigurationPanel.additionalInf=Additional info must not exeed 255 Characters!
+message.dfdMagazineConfigurationPanel.nbOfPorts=The Number Of Ports of 
+message.dfdMagazineConfigurationPanel.haveChanged= have Changed, do you wish to reassign its ports automatically?
+message.dfdMagazineConfigurationPanel.reassignMagazinePorts=Reassign magazine Ports?
+message.dfdMagazineConfigurationPanel.insufficiantNumberOfPoint= has insufficiant Number Of Point\n
+message.dfdMagazineConfigurationPanel.nbOfPoint=The Number Of Point should be at least 
+message.dfdMagazineConfigurationPanel.error=Error
+message.dfdMagazineConfigurationPanel.and=And
+
+message.internalPortMappingPanel.dfdMagazineToClear=The DDF magazine you want to clear must be shown in the display!
+message.internalPortMappingPanel.magazinePortsWillBeDeleted=Magazine ports will be deleted\!\n Continue?
+message.internalPortMappingPanel.continue=Continue?
+message.internalPortMappingPanel.internalPortMapping= Internal Port Mapping... Please wait
+message.internalPortMappingPanel.onePortShouldHoldTheTraffic=Warning\: At Least one port should hold the traffic\: 
+message.internalPortMappingPanel.onePortShouldBeForTrLink=At Least one port should be for the Transmission link\: 
+message.internalPortMappingPanel.saveChanges=Do you want to save changes?
+message.internalPortMappingPanel.isReserved= is reserved!
+message.internalPortMappingPanel.internalPortDemands= Internal Port Demands... Please wait
+message.internalPortMappingPanel.insufficiantNumberOfPoint= has insufficiant Number Of Point\n
+message.internalPortMappingPanel.nbOfPoint=The Number Of Point should be at least 
+
+message.workOrdersPanel.selectFolder=Please select a folder to write to or write a name for the folder to create
+message.workOrdersPanel.folderExists=Folder exists, replace?
+message.workOrdersPanel.cancelledByUser=cancelled by user!
+message.workOrdersPanel.dearAll=Dear all,
+message.workOrdersPanel.performNecessaryJumpering=You are kindly requested to perform the necessary jumpering and soft-routing
+message.workOrdersPanel.putInService=in order to put in service 
+message.workOrdersPanel.workOrdersExportedSuccessfully=Work Orders exported successfully to file
+message.workOrdersPanel.errorWhileExportingTable=Error While Exporting Table  
+message.workOrdersPanel.error=Error\: 
+message.workOrdersPanel.noRouteForComponent=No route For this component!
+
+message.crowdnessInspector.noCrowdedADMs=No crowded ADMs in this version!
+message.crowdnessInspector.noCrowdedRouters=No crowded Routers in this version!
+message.crowdnessInspector.noCrowdedEthernetSwitchs=No crowded EthernetSwitchs in this version!
+
+message.versionComboBox.couldNotIdentifyUserVersion=Could not identify user version selection
+message.versionComboBox.couldNotIdentifyUser=Could not identify user
+
+message.addFoCableForDwdmNetworkPanel.fillName=  Name should be filled
+message.addFoCableForDwdmNetworkPanel.missingData=Missing data
+message.addFoCableForDwdmNetworkPanel.missingInputData=Missing Input Data
+message.addFoCableForDwdmNetworkPanel.warnning=Warnning
+
+message.editMfsForBscPiecePanel.parentMFSCantChanged=Parent MFS can''t be changed\! \n You should delete the route  before you change the parent
+message.editMfsForBscPiecePanel.missingInputData=Missing Input Data
+
+message.editSgsnForMfsPiece.parentCanBeChanged=Parent can''t be changed\! \n You should delete the route  before you change the parent
+message.editSgsnForMfsPiece.missingInputData=Missing Input Data
+
+message.netStatusValues.btsConfiguration=Bts configuration
+
+message.clientCsvHandler.missingData=\n Missing data at line 
+message.clientCsvHandler.noColumnAffected=\: No column is affected for the parameter 
+message.clientCsvHandler.importingInProgress=Importing in progress ... Please wait
+message.clientCsvHandler.importSuccessful=Import successful !
+message.clientCsvHandler.unknownError=Unknown error!
+message.clientCsvHandler.alreadyExists= already exists!
+message.clientCsvHandler.nodeDontHaveAllocatedPool=The following node don''t have allocated Pool \: \n 
+message.clientCsvHandler.continue=Do you want to continue?
+
+message.crossConnectionCsvHandlerIMT.importCrossConnectionMatrix=Import Cross Connection Matrix... Please wait
+message.crossConnectionCsvHandlerIMT.importedSuccessfully=Cross Connection Matrix imported successfully.
+message.crossConnectionCsvHandlerIMT.tributaryShouldBeNumeric=The tributary should be numeric.
+message.crossConnectionCsvHandlerIMT.missingData=Missing data, all parameter should be filled
+
+message.xmlImporterPanel.selectXmlPath=Please select Xml path to import.
+
+message.sdhTrailImporter.importNetwork=Import Network ... Please wait
+message.sdhTrailImporter.networkImportedFailed=Network imported failed !
+
+message.specificNetworkImporter.networkImportedSuccessfully=Network imported successfully !
+message.specificNetworkImporter.networkImportedFailed=Network imported failed \: 
+
+message.automaticRouteFrame.noSelectedTraffic=No selected traffic, please select.
+message.automaticRouteFrame.maximumNbHops=Maximum number of hops should be greater than 0.
+message.automaticRouteFrame.selectTraffic=You need to select a traffic please select.
+message.automaticRouteFrame.willBeCongested= will be congested, do you want to continue?
+message.automaticRouteFrame.congestion=Congestion
+message.automaticRouteFrame.results=Results
+
+message.nodeBRouteManager.addRouteBy= Do you want to add route by :
+message.nodeBRouteManager.chooseAnotherElement=Choose another element on the  
+
+message.possibleRouteFrame.requiresNEPIPMPLSModule=MPLS-Based routing requires NEP-IP/MPLS module\!\n
+message.possibleRouteFrame.contactMobiNetS=Please, contact Mobinets for further information.
+message.possibleRouteFrame.mPLSBasedRouting=MPLS-Based Routing
+message.possibleRouteFrame.couldNotShowPossibleRoute=Could not show possible route\: \n
+message.possibleRouteFrame.timeLimit=Time limit should be greater than 30 sec.
+message.possibleRouteFrame.calculatingPossibleRoutes=Calculating Possible Routes...
+message.possibleRouteFrame.preparingResults=Preparing results...
+
+message.possibleRouteResult.noSelection=There is no selection, please select.
+message.possibleRouteResult.sortingRoutes=Sorting routes...
+message.possibleRouteResult.noSelectedTraffic=No selected traffic, please select.
+message.possibleRouteResult.noTrafficsToSelect=There is no traffics to select.
+message.possibleRouteResult.routeNotAdded=Route(s) not added, please try again.
+message.possibleRouteResult.routeSavedSuccessfully=Route(s) have been saved successfully.
+message.possibleRouteResult.processingAffectedRoute=Processing affected route...
+message.possibleRouteResult.calculatingProtectionRoutes=Calculating Protection Routes...
+message.possibleRouteResult.calculatingPossibleRoutes=Calculating Possible Routes...
+message.possibleRouteResult.processingGroupingRoutes=Processing Grouping Routes...
+message.possibleRouteResult.costModelShouldBeConfigured=Cost model should be configured properly.
+message.possibleRouteResult.linkSwapSuccessfully = Transmission link has been swapped successfully.
+
+message.staticRoutingPanelAction.ipEnteredDoesntExist=The IP address entered doesn''t exist in the network !
+message.staticRoutingPanelAction.noRouteFoundOrRouter=No Route found!
+message.staticRoutingPanelAction.warning=Warning
+message.staticRoutingPanelAction.wrongIpAddressFormat=Wrong Ip Address Format
+
+message.getIpRoutePanel.ipSourceEnteredDoesntExist=The Source IP address entered doesn''t exist in the network..
+message.getIpRoutePanel.ipDestinationEnteredDoesntExist=The Destination IP address entered doesn''t exist in the network..
+message.getIpRoutePanel.noRouteFound=No route to destination..
+message.getIpRoutePanel.fileSuccessfullySaved=File Successfully saved..
+message.getIpRoutePanel.wrongIpAddressFormat=Wrong Ip Address Format
+
+message.switchCongestedRoutePanel.processingAffectedRoute=Processing affected route...
+message.switchCongestedRoutePanel.routeSavedSuccessfully=Route have been saved successfully.
+
+message.trafficConjestedLinkpanel.calculatingPossibleRoutes=Calculating Possible Routes...
+message.trafficConjestedLinkpanel.noAlternativeRoute=No alternative route\! Transmission link 
+message.trafficConjestedLinkpanel.shouldBeUpgraded= should be upgraded.
+
+message.bscOrRncPossibleRoutesPanel.continue= Do you want to continue ?
+
+message.possibleRoutesFinder.maxNbHops=Max Number of Hops (<=16))
+message.possibleRoutesFinder.numberFormatNotValid=number format not valid!
+message.possibleRoutesFinder.cannotCalculatePossibleRoutes=Cannot calculate possible routes for 
+message.possibleRoutesFinder.calculatingPossibleRoutes=Calculating Possible Routes...
+message.possibleRoutesFinder.maxNbOfHopsMustBe=max Nb of Hops must be <= 16
+message.possibleRoutesFinder.noParent=This node has no parent!
+
+message.splitRoutePanel.chooseTrafficName=Please choose a traffic name for route 
+message.splitRoutePanel.chooseAnotherTrafficName=Please choose another traffic name for route 
+message.splitRoutePanel.nameExists=.\n Name already exists\!
+message.splitRoutePanel.availableTrauBoard=The routes number exceeds the available trau board.\n Available TrauBoard 
+message.splitRoutePanel.trafficName=Traffic Name
+message.splitRoutePanel.noFreeTraubord=No free Traubord for possible route 
+message.splitRoutePanel.reconfigure=Do you want to reconfigure ?
+message.splitRoutePanel.configurationError=Configuration error
+message.splitRoutePanel.noFreeCapacity=No free Capacity in this route.\n The demand is greater than the free capacity
+message.splitRoutePanel.allMainBSCTrauBoardMustBeUsed=All main BSC Trau board must be used\!\n Please reconfigure\!
+message.splitRoutePanel.continue=Do you want to continue ?
+message.splitRoutePanel.maxNumberAterCSPortExceeded=Max number of AterCS port exceeded.\n Please reconfigure\!
+message.splitRoutePanel.sumAllocatedPool=The sum of allocated pool for pieces should be 
+message.splitRoutePanel.maxNbAterPSPortExceeded=Max number of AterPS port exceeded.\n Please reconfigure\!
+message.splitRoutePanel.plsReconfigure=.\n Please reconfigure\!
+message.splitRoutePanel.maxNbIuCSPortExceeded=Max number of IuCS port exceeded.\n Please reconfigure\!
+message.splitRoutePanel.maxNbIuPSPortExceeded=Max number of IuPS port exceeded.\n Please reconfigure\!
+message.splitRoutePanel.mustBeNumber= must be a number !
+message.splitRoutePanel.mustBeNbAndNotDecimal=must be a number and could not be a decimal value !
+message.splitRoutePanel.trafficOnRoute=the traffic on route 
+
+message.networkRoutingUtils.noTransmission=No Transmission Link between two sites!
+message.networkRoutingUtils.noNodeLink=No Transmission Link between two nodes!
+message.networkRoutingUtils.routeNotAdded=Route Not added
+message.networkRoutingUtils.chooseTransmissionLink=Choose Transmission Link
+message.networkRoutingUtils.noFreeETHPort= No free ETH port on the transmission link.\n NodeB can''t be connected.
+message.networkRoutingUtils.noRouteToDestination=No route to destination!
+message.networkRoutingUtils.noRoute=No route
+message.networkRoutingUtils.chooseNextSite=Choose next Site
+message.networkRoutingUtils.portTypeMismatch=Port Type Mismatch
+message.networkRoutingUtils.portTypeMismatchADM=Port type mismatch: the ADM ''
+message.networkRoutingUtils.notHavingPDHProtectionAbility='' doesn''t have the PDH protection ability!
+message.networkRoutingUtils.selectInternalLink=Select Internal Link
+
+message.nodeRingDetectionForNewRoute.chooseRoute=Choose Route
+message.nodeRingDetectionForNewRoute.routingError=Routing Error
+message.nodeRingDetectionForNewRoute.cancelRoute=Cancel route ?
+
+message.nodeTrafficProtectionInterface.noNodeToProtect=No node to protect for 
+message.nodeTrafficProtectionInterface.trafficProtection=Traffic Protection
+message.nodeTrafficProtectionInterface.selectNodeToBeProtected=Select the node to be protected by 
+message.nodeTrafficProtectionInterface.findRings=Find rings ... Please wait
+
+message.trafficProtectionByRingPanel.protectTraffic=Protect traffic ... Please wait
+message.trafficProtectionByRingPanel.trafficProtection=Traffic protection
+message.trafficProtectionByRingPanel.nodesProtectedSuccessfully=Nodes are protected successfully
+message.trafficProtectionByRingPanel.noRingDetected=No ring is detected!
+message.trafficProtectionByRingPanel.protectRoute=Protect Route
+
+message.imtTransmissionIpMplsHelper.rsvpNotFound=Rsvp not found.
+
+message.catalogReportTableFrame.selectVersion=Please select a Version in the Network Panel
+message.catalogReportTableFrame.fileExists=File exists, replace?
+
+message.costModelReportTableFrame.selectVersion=Please select a Version in the Network Panel
+message.costModelReportTableFrame.fileExists=File exists, replace?
+
+message.ipMplsReportTableFrame.fileExists=File exists, replace?
+
+message.networkPanel.selectVersion=Please select a Version in the Network Panel
+message.networkPanel.switchingToDWDM=Switching to OSP... Please wait...
+message.networkPanel.selectRegion=Please select a region in the network!
+message.networkPanel.processingIPMPLS=Please wait...Processing IP/MPLS
+message.networkPanel.switchingToNetwork=Switching to Network... Please wait...
+
+message.networkReportTableFrame.fileExists=File exists, replace?
+message.networkReportTableFrame.isEmpty={0} report is empty!
+message.networkReportTableFrame.noDataIsSelected=No data is selected
+
+message.networkSearchPanel.selectVersion=Please select a Version in the Network Panel
+message.networkSearchPanel.searchTriggered=Search can only be triggered with at least 2 characters!
+
+message.servedBscRncPanel.fileExists=File exists, replace?
+
+message.transmissionLinkSelectionPanel.notNumeric= is not Numeric \nPlease enter Numeric Values Only\!
+message.transmissionLinkSelectionPanel.queryingTransmissionLinks=Querying transmission links...
+message.transmissionLinkSelectionPanel.fileExists=File exists, replace?
+message.transmissionLinkSelectionPanel.exportedSuccessfully=table exported successfully to file 
+message.transmissionLinkSelectionPanel.errorExporting=Error While Exporting Table 
+
+message.transmissionLink.same.nameOrId=Transmission Link ({0}) with the same object id  exists.
+
+message.transmissionUnitApplicationStarter.prbRunningApp=Problem when running application.Please contact your Admisnistrator.\nApplication will exit.
+message.transmissionUnitApplicationStarter.error=Error
+
+message.actionsOnInitializedNetwork.networkInitializing=The Network is still initializing, you cannot modify it until initializing stage ends!
+message.actionsOnInitializedNetwork.error=Error
+
+message.actionsOnSelectedVersion.selectNetwork=Please select a network in the network tree
+
+message.actionsOnSelectedVersion.noActionDefined=No action defined for this menu item ... Please contact Mobinets Technical team.
+
+message.defineOperatorAction.chooseColor=Choose a color for the Group
+message.defineOperatorAction.missingInputData=Missing Input Data
+
+message.exportGISBackgroundLayerToKmlAction.noGISBackGroundLayers=No GIS BackGround Layers were found!
+message.exportGISBackgroundLayerToKmlAction.globalLinkBudgetParameters=Global Link Budget Parameters
+message.exportGISBackgroundLayerToKmlAction.selectLayer=Select Layer to export:
+
+message.exportImporterErrorsAction.noImportNetworkReports=No Import Network Reports are available!
+message.exportImporterErrorsAction.selectDateFirst=Please select a date first!
+message.exportImporterErrorsAction.gettingAddedInformationReport=Getting Added Information Report.... 
+message.exportImporterErrorsAction.fileExists=File exists, replace?
+
+message.exportProvisionedCircuitReport.generatingReport=Generating report..
+message.exportProvisionedCircuitReport.enterNbHops=Enter number of hops first!
+message.exportProvisionedCircuitReport.fileExists=File exists, replace?
+
+message.exportRouteReportAction.noTrLinkFound=No transmission link found!
+message.exportRouteReportAction.exportRoutes=Export Routes
+message.exportRouteReportAction.found= found!
+message.exportRouteReportAction.export=Export  
+message.exportRouteReportAction.routes=routes
+
+message.exportTrLinksByOperatorAction.noOperatorFound=No operator found in the network!
+message.exportTrLinksByOperatorAction.exportTrLink=Export TrLink
+message.exportTrLinksByOperatorAction.chooseNextSite=Choose next Site
+message.exportTrLinksByOperatorAction.chooseExportType=Choose export type
+message.exportTrLinksByOperatorAction.chooseOperator=Choose operator
+
+message.flashHubSitesAction.noHubSites=No Hub Sites exist in this network!
+
+message.importGroupAction.notFindColumn=Could not find any column name containing "id"
+message.importGroupAction.fileDataCorrupted=The file data is corrupted\: The objectID 
+message.importGroupAction.incorrectFormat=has incorrect format
+
+message.importNetworkFromCsvAction.noActionDefined=No action defined for this menu item ... Please contact Mobinets Technical team.
+
+message.importRouteFromCsvAction.routeType=Route Type
+message.importRouteFromCsvAction.chooseRoutesType=Choose routes type
+
+message.importXmlImporterAction.notFindingAutoImporterFile=Could not find auto importer file please check configuration path.
+
+message.linkTypeMappingAction.noRightsToModifyLinkType=You don''t have the rights to modify Link Type/Equipement mapping!
+
+message.measuredFoCablesValuesImportAction.switchToDwdmNetwork=Please Switch to OSP Manager to use this feature!
+
+message.portMismatchReportAction.checkingPortConfigurationMismatch=Checking Port Configuration Mismatch...
+
+message.invalidTrLinkReportAction.checkingInvalidTrLinkConfiguration=Checking Invalid Transmission Link Configuration...
+
+message.refreshAction.refreshing=Refreshing...
+
+message.reloadNptGisLayersAction.reloadNPTGisLayers=Reload NEP Gis Layers?
+
+message.iMTDiagramCreator.generatingDiagram=Generating Diagram ... Please wait
+
+message.abisReportPanel.fileExists=File exists, replace?
+
+message.backgroundParserToKml.fileExists=File exists, replace?
+message.backgroundParserToKml.kmlExportedSuccessfully=KML exported successfully to file 
+
+message.iMTGISFormatExporter.fileExists=File exists, replace?
+message.iMTGISFormatExporter.fileExportedSuccessfully=File exported successfully to 
+
+message.imtJxMapKit.fileExists=File exists, replace?
+message.imtJxMapKit.streetMapsExportedSuccessfully=Street Maps exported successfully to file 
+
+message.kmlExporter.fileExists=File exists, replace?
+message.kmlExporter.kMLExportedSuccessfully=KML exported successfully to file  
+message.kmlExporter.selectDWDMNetwork=Please select the OSP Manager in order to execute this command!
+
+message.chainsXMLExporter.fileExists=File exists, replace?
+
+message.chainsXMLExportUI.defineNewHubSiteCriteria=Do you want to define a new Hub Site Criteria?
+message.chainsXMLExportUI.siteDefinedAsHubSite=Site will be defined as Hub site when:
+message.chainsXMLExportUI.hubSiteCriteria=Hub Site criteria
+message.chainsXMLExportUI.minNbOfLinks=Minimum Number of Links into Site must have Positive Integer value
+message.chainsXMLExportUI.defineHubSiteCriteria=Define Hub Site Criteria?
+
+message.routeConfigurationPanel.inInterfaceAndOutInterfaceShouldBeDifferent=In interface(s) and Out interface(s) should be different.
+message.routeConfigurationPanel.sureToSkipConfiguration=Are you sure do you want to skip configuration?
+message.routeConfigurationPanel.skipConfiguration=Skip Configuration
+message.routeConfigurationPanel.portsNbAndInterfacesNbMismatch=Ports number and interfaces number mismatch.
+
+message.switchStatusAction.portHoldsTraffic=This port holds traffic '
+message.switchStatusAction.portConnectedToAnother=This port is connected to another port. Remove connection then re-try.
+message.switchStatusAction.notConfiguredUnlessFree=',it can't be configured unless it's free.
+message.configureFrequencyGridAction.opticalNetworkConfigurationWillBeLost=Optical Network Configuration will be lost!, Continue?
+message.configureFrequencyGridAction.configureFrequencyGrid=Configure Frequency Grid
+message.configureFrequencyGridAction.warning=Warning
+
+
+message.emptyVersionAction.wantToEmptyVersion=Do you want to empty this version?
+message.emptyVersionAction.couldNotEmptyVersion=Could not empty version!
+message.emptyVersionAction.emptyVersion=Empty version...
+
+message.importPortsDemandsAction.bscCantBeParentForBTSPiece=The BSC can''t be parent for BTS Piece.\n Wrong BSC data format\!
+
+message.renameAreaAction.emptyName=You cannot give an empty Name for 
+
+message.setGlobalLinkBudgetParametersAction.globalLinkBudgetParameters=Global Link Budget Parameters\:
+message.setGlobalLinkBudgetParametersAction.dispersionMargin=Dispersion Margin:<
+message.setGlobalLinkBudgetParametersAction.mustBePositiveRealNb=> must be a positive Real Number!
+message.setGlobalLinkBudgetParametersAction.opticalSafetyRepairMargin=Optical Safety & Repair Margin:<
+
+message.deleteFoCableAction.deleted= FO BufferTubes and Strands related to this FoCable will be Deleted!
+message.deleteCopperCableAction.deleted=Sub Units and Pairs related to this CopperCable will be Deleted!
+message.deleteFoDeployAction.deleted=All FO Cables,BufferTubes and Strands under this FODeploy will be Deleted!
+
+message.deleteFOLogicalDeployAction.deleted=All SubDeploys, FO Cables,BufferTubes and Strands under this FODeploy will be Deleted!
+
+message.deleteInlineAmplifiersAction.sureToDelete=Are you Sure you want to delete all Inline Optical Amplifiers for 
+message.deleteInlineAmplifiersAction.deleteAll=Delete all Inline Optical Amplifiers?
+
+message.deleteObjectAction.delete=Do you want to delete 
+message.deleteObjectAction.continue=\nDo you want to continue?
+message.deleteObjectAction.deleting=Deleting 
+message.deleteObjectAction.deletionFailed=Deletion failed\!\n
+
+message.deleteRouteAction.wantToDelete= Do you want to delete route for 
+message.deleteRouteAction.deleteSave=Delete route & Save ... Please wait
+message.deleteRouteAction.deleteRoute=Delete route
+
+message.executeObjectAction.executing=Executing 
+message.executeObjectAction.element=Element 
+message.executeObjectAction.execute=Do you want to execute 
+
+message.fOBufferTubePopup.isDefected= is Defected!
+message.fOBufferTubePopup.isReserved= is Reserved!
+
+message.fOCableRightClickPopup.isDefected= is Defected!
+message.fOCableRightClickPopup.isReserved=is Reserved\!
+
+message.fOLogicalDeployRightClickPopup.switchToOutsidePlantLayer=You have to Switch to the Outside Plant Layer in order to route the OSP Pathways!
+message.fOLogicalDeployRightClickPopup.createFOCableType=Please create a FO Cable type in the catalog!
+message.fOLogicalDeployRightClickPopup.missingInputData=Missing Input Data
+
+message.fOStrandPopup.enterValidName=You should enter a valid name!
+message.fOStrandPopup.isDefected= is Defected!
+message.fOStrandPopup.isReserved=is Reserved!
+
+message.lambdaProvisionningMenu.enterProvisioningParameters=Enter Provisioning Parameters
+message.lambdaProvisionningMenu.mbpsNumeric=Mbps should have numeric value
+message.lambdaProvisionningMenu.enterValidName=Please enter a valid name!
+message.lambdaProvisionningMenu.nameLesscharacters=Name should be less than 100 characters.
+message.lambdaProvisionningMenu.sureToDelete=Are You sure you want to delete 
+message.lambdaProvisionningMenu.delete=Delete 
+
+message.mfsPopup.newPieceAdded=has been added. \nYou can Configure it whithin ''Reconfigure Traffic'' command.\n In Order to delete it, just assign it 0 as Allocated Pool
+message.mfsPopup.outgoingPorts=Outgoing ports
+
+message.nodeBPopup.unlockNodeB=Unlock NodeB
+message.nodeBPopup.lockNodeB=Lock NodeB
+
+message.nptNEPopMenu.objectDeleted=Object deleted!
+
+message.nptNEPopupMenu.objectDeleted=Object deleted!
+message.nptNEPopupMenu.addCircuit=Add circuit
+message.sitePopup.createFODeploymentType=Please create a OSP Pathways type in the catalog!
+message.sitePopup.missingInputData=Missing Input Data
+message.nptNEPopupMenu.gisRoutingApply=GIS Site Routing
+message.nptNEPopupMenu.routingConfiguration=Routing Configuration
+message.nptNEPopupMenu.DismantleEquipement=Dismantle Equipment
+message.nptNEPopupMenu.addCircuitManually=Add circuit manually
+message.nptNEPopupMenu.addCircuitPossible=Add circuit by possible route
+
+message.trlinkPopupMenuOptical.noLambdas= has No Lambdas, Please reconfigure the Node that converts it to Optical!
+
+message.drawingOptionsPanel.colorZeroE1=Choose a color for zero E1 Left
+message.drawingOptionsPanel.colorOneE1=Choose a color for one E1 Left
+message.drawingOptionsPanel.colorTwoMoreE1s=Choose a color for two & more E1s Left
+message.drawingOptionsPanel.colorSelectedLines=Choose a color for the selected lines
+
+message.localGisService.couldNotApplyFilter=Could not apply filter
+
+message.portMismatchReportPanel.fileExists=File exists, replace?
+
+message.exportingUtilities.exportedSuccessfullyToFile= is exported successfully to file 
+message.exportingUtilities.errorWhileExporting=Error While Exporting Table 
+message.exportingUtilities.imageExportedSuccessfully=Image exported successfully to file 
+message.exportingUtilities.error=Error\: 
+
+message.nptReportingPanel.wantToSave=Do You Want To Save The Changes?
+message.nptReportingPanel.fileExists=File exists, replace?
+
+message.createVersion.versionNameEmpty=Version name is empty
+message.createVersion.versionNameLong=Version name is too long
+message.createVersion.tooManyVersions=Cannot have more than {0,number,integer} versions
+
+message.editVersion.versionNameEmpty=Version name is empty
+message.editVersion.versionNameLong=Version name is too long
+
+message.importVersionPanel.selectVersion=Select a version
+
+message.versionActionPanel.wantTo=Do you want to 
+message.versionActionPanel.thisVersion= this version?
+
+message.deleteVersionMenuItem.wantToDelete=Delete will clear all Capacity and Microwave data! Do you want to proceed and delete this version?
+message.deleteVersionMenuItem.couldNotDeleteVersion=Could not delete version!
+
+message.emptyMenuItem.wantToEmpty=Empty will clear all Capacity and Microwave data! Do you want to proceed and empty this version?
+message.emptyMenuItem.couldNotEmpty=Could not empty version!
+message.emptyMenuItem.emptyVersion=Empty version...
+
+message.createProject.projectNameEmpty=Project name is empty
+message.createProject.projectNameLong=Project name is too long
+message.createProject.tooManyProjects=Cannot have more than {0,number,integer} projects
+
+message.editProject.projectNameEmpty=Project name is empty
+message.editProject.projectNameLong=Project name is too long
+
+message.editProject.projectManagerNameLong=Project manager name is too long
+
+message.importProjectPanel.selectProject=Select a project
+
+message.projectActionPanel.wantTo=Do you want to 
+message.projectActionPanel.thisProject= this project?
+
+message.deleteProjectMenuItem.wantToDelete=Do you want to proceed and delete this project?
+message.deleteProjectMenuItem.couldNotDeleteProject=Could not delete project!
+
+
+
+message.routerRoutingTablePanel.noRouteAvailable= No route available.
+message.routerRoutingTablePanel.directlyConnected= No Route or Network directly Connected!
+
+message.VPNConfigurationPopup.updateVpn= Cannot create/update VPN: No Router exists
+message.VPNConfigurationPopup.missingData= Missing data
+message.VPNConfigurationPopup.warning= Warning
+message.VPNConfigurationPopup.nameShouldBeFilled= Name should be filled
+message.VPNConfigurationPopup.rdFieldShouldBeFilled=Rd field should be filled
+message.VPNConfigurationPopup.rtImportFieldShouldBeFilled= Rt import fields should be filled.
+message.VPNConfigurationPopup.rtExportFieldShouldBeFilled= Rt export fields should be filled.
+message.VPNConfigurationPopup.vpn.nodes=VPN must contains nodes
+message.VPNConfigurationPopup.field1.shouldBeTwoBytesInt=Field 1 should be 2 bytes integer.
+message.VPNConfigurationPopup.field2.shouldBeTwoBytesInt=Field 2 should be 2 bytes integer.
+message.VPNConfigurationPopup.field1.shouldBeFourBytesInt=Field 1 should be 4 bytes integer.
+message.VPNConfigurationPopup.field1.shouldBeIpAddress=Field 1 should be IP Address.
+message.VPNConfigurationPopup.field2.shouldBeIpAddress=Field 2 should be IP Address.
+message.VPNConfigurationPopup.subInterfaceIp.alreadyUsedByParentInterface=SubInterface IP {0} is already used by the parent interface
+message.IduAlu9500MPRMSS8DemandsPanel.fillMainBoardFirst= Main Board Should Be Filled First 
+
+message.routerConfigurationPanel.savingComlpete=Saving Completed
+message.routerConfigurationPanel.savingSuccessfully=Data have been saved successfully.
+message.routerConfigurationPanel.duplicatedIpAddress=Duplicated IP Address\: 
+message.routerConfigurationPanel.deletionComlpete=Deletion Completed
+message.routerConfigurationPanel.deletionSuccessfully=Data has been deleted successfully.
+
+message.newRouteConfigurationPanel.savingSuccessfully=Route have been saved successfully.
+message.newRouteConfigurationPanel.portNumberMismatch=Ports number and selected Cable number mismatch.
+
+message.subInterfaceInformationPanel.indexShouldBeNumber=Index value should be number.
+message.subInterfaceInformationPanel.vlanShouldBeNumber=VLan Id value should be number.
+message.subInterfaceInformationPanel.missingIndex.atRow=Missing Index on SubInterface at row {0}.
+message.subInterfaceInformationPanel.missingVLanId.atIndex=Missing VLan Id on SubInterface at index {0}.
+message.subInterfaceInformationPanel.missingIpAddress.atIndex=Missing Ip Address on SubInterface at index {0}.
+message.subInterfaceInformationPanel.missingMask.atIndex=Missing Mask on SubInterface at index {0}.
+
+message.huaweiOptiXOSN1500BDemandsPanel.admWillBeCrowded=ADM Will be Crowded!
+message.huaweiOptiXOSN1500BDemandsPanel.selectTheType=Select the type
+message.huaweiOptiXOSN1500BDemandsPanel.typeForBoardOn=The type for board on
+message.huaweiOptiXOSN1500BDemandsPanel.wouldYouLikeToAdd=Would you like to add 
+message.huaweiOptiXOSN1500BDemandsPanel.boardAsOutgoingBoardFor= board as Outgoing board for  
+message.huaweiOptiXOSN1500BDemandsPanel.add=add 
+message.huaweiOptiXOSN1500BDemandsPanel.boards= boards?
+message.huaweiOptiXOSN1500BDemandsPanel.typeForRelatedBoardOf=The type for related board of 
+message.huaweiOptiXOSN1500BDemandsPanel.is= is 
+message.huaweiOptiXOSN1500BDemandsPanel.canNotAddBoard=can not add the board .
+message.huaweiOptiXOSN1500BDemandsPanel.canNotAdd=can not add
+message.huaweiOptiXOSN1500BDemandsPanel.typeOfBoardOnSlot= the type of board on  slot 
+
+message.physicalConfigurationPanel.canNotDeleteBoardIfEltExist= Please Remove the connected ports before deleting the board:
+message.physicalConfigurationPanel.canNotDeleteBoardProtection = Please Remove the protection before deleting the board.
+message.physicalConfigurationPanel.canNotDeleteBoardMerged = Please Remove the Merging before deleting the board.
+message.alcatelLucent1696DemandsPanel.cantaddmoreshelf=You can't add more shelfs.Maximum shelfs reached
+message.alcatelLucent1696DemandsPanel.addshelf=Add Shelf
+message.alcatelLucent1696DemandsPanel.addcabinet=Add Cabinet
+message.alcatelLucent1696DemandsPanel.cantaddmorecabinet=You can't add more cabinet.Maximum cabinet reached
+message.alcatelLucent1696DemandsPanel.configure=Configure slot {0} on shelf {1} of cabinet {2}
+ 
+message.physicalConfigurationPanel.canNotAddboard= Configuring on Board {0} is not available, You can just configure on board 0.
+message.physicalConfigurationPanel.removeBoard=To add this board, please remove the board on slot {0}
+
+message.physicalConfigurationPanel.canNotConfigureBoardMatrix=no client interfaces exist to configure matrix on this board !
+message.boardMatrixPanel.canNotSaveBoardMatrix=You can't save the board matrix unless you map all client interfaces !
+message.boardMatrixPanel.SaveBoardMatrix=Save Board Matrix
+message.boardMatrixPanel.clientCapacityGreaterThanLineCapacity=Please make sure that Client Capacity for all interfaces is less than mapped line Capacity !
+message.boardMatrixPanel.clientCapacity=Line Capacity Exceeded
+
+connection.toserver.exception=Could not connect to nep server on\:
+
+message.EthernetDemandsPanel.typeForBoardOn=The type for board on: {0} is
+message.EthernetDemandsPanel.selectTheType=Select the type  
+
+message.routerCisco7206VXRDemandsPanel.typeForBoard=The type for Board 
+message.routerCisco7206VXRDemandsPanel.is= is
+message.routerCisco7206VXRDemandsPanel.selectTheType=Select the type
+
+message.OMSN_1662_SMCDemandsPanel.admCrowded=ADM Crowded!
+message.OMSN_1662_SMCDemandsPanel.typeOfBoardOn=the type of board on
+message.OMSN_1662_SMCDemandsPanel.selectTheType=Select the type
+message.OMSN_1662_SMCDemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.OMSN_1662_SMCDemandsPanel.couldNotInsertBoard=Could not insert the board 
+message.OMSN_1662_SMCDemandsPanel.selectConfigurationOfTheBoard=Select the configuration of the board 
+message.OMSN_1662_SMCDemandsPanel.boardConfiguration=Board Configuration
+
+message.Adm1642EM.AddOT1BD1Title= can''t add OT1B1.
+message.Adm1642EM.AddOT1BD1=we can have a max 2 card per 1642EM NE.
+
+message.exportPhysicalConfigurationAction.exportInProgress=Export in progress... Please wait...
+
+message.SAGE_MADR155cDemandsPanel.canNotDeleteBoardIfTrLinkExist= Please Remove the connected Transmission links before deleting the board. 
+message.SAGE_MADR155cDemandsPanel.selectTheType=Select the type
+message.SAGE_MADR155cDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.SAGE_MADR155cDemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+
+message.RouterCiscoAS5350DemandsPanel.typeForBoard=The type for Board 
+message.RouterCiscoAS5350DemandsPanel.is= is
+message.RouterCiscoAS5350DemandsPanel.selectTheType=Select the type
+
+message.RouterCiscoAS5300DemandsPanel.typeForBoard=The type for Board 
+message.RouterCiscoAS5300DemandsPanel.is= is
+message.RouterCiscoAS5300DemandsPanel.selectTheType=Select the type
+message.RouterCiscoAS5300DemandsPanel.singleSLot=Quad_E1_PRI, Octal_E1_PRI and VoIp has to be configured on a SINGLE slot, Please choose another board
+
+message.EthernetCisco6509.addBoardTitle=Can not add board
+message.EthernetCisco6509.addBoard=Can not add board {0} because: {1}
+message.EthernetCisco6509.slotNotEmpty=The slot {0} is not empty.
+message.EthernetCisco6509.anotherEngine=This equipment contain another supervisor engine type.
+message.EthernetCisco6509.workWith=This board should exist with the support of one of the following supervisor engine\: {0}.
+
+message.RouterTypeConfiguration.mplsRouteWillBeDeleted = All existing MPLS routes will be deleted.
+
+message.addRouteAction.noRoute= No route to destination
+message.addRouteAction.nodeNotUsed= Node can't be used in route!
+message.addRouteAction.noNodeSelected=No node is selected on last site\!\n Route can't be continued
+message.addRouteAction.nodeMessage=[Exist in route]
+
+exception.ipaddress.wrongentry=[IP address] wrong entry.
+exception.ipaddress.wrongFormat=IP address {0} wrong format
+exception.gateway.wrongFormat=[gateway address {0}] wrong format.
+exception.subnetMask.wrongFormat=[Subnet Mask address {0}] wrong format.
+exception.nodeId.wrongentry=[node ID] wrong entry\n
+exception.interfaceName.wrongentry=[Interface name] wrong entry\n
+exception.couldnt.beused=127.0.0.1 couldn''t be used.\n
+exception.subnetmask.wrongentry=[Subnet Mask] wrong entry.
+exception.subnetmask.available=[Subnet Mask] 0 @ available.\n
+exception.lowest.subnetmask=Lowest subnet mask is 255.0.0.0\n
+exception.subnetmask.validrange=[Subnet Mask] Valid range:{0}-{1}
+exception.gateway.validrange=[Gateway]Valid range\:{0}-{1}\n;
+exception.gateway.wrongentry=[Gateway] wrong entry.\n
+exception.ipandGateway.couldntbe.same=IP and Gateway @ couldn''t be the same\n
+exception.ipData.validrange=Valid range:{0}-{1}
+exception.ipData.invalidNetworkIp=Invalid Network IP Address\: Ip Address\={0}  Subnet Mask\={1}
+
+message.routerALU7705SAR8DemandsPanel.typeForBoard=The type for Board 
+message.routerALU7705SAR8DemandsPanel.is= is
+message.routerALU7705SAR8DemandsPanel.selectTheType=Select the type
+message.physicalConfigurationPanel.undefinedDefaultBoardType=Undefined model or default board type for this equipment.
+
+message.iduFlexiPacketHub200DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduFlexiPacketHub200DemandsPanel.selectTheType=Select the type
+message.iduFlexiPacketHub200DemandsPanel.is=is
+
+message.loopBackInterfacePanel.interfaceNameShouldBeFilled=Interface Name should be filled.
+message.loopBackInterfacePanel.savingSuccessfully=Data have been saved successfully.
+message.loopBackInterfacePanel.savingComlpete=Saving Completed
+message.loopBackInterfacePanel.interfaceNameShouldStartWithLoopback=Interface Name should start with the word {0}
+message.loopBackInterfacePanel.interfaceNameAlreadyExistForThisNode=Interface Name already exist for this node
+message.loopBackInterfacePanel.interfaceNameShouldBeFilledWithMoreThanLoopback=Interface Name should be filled with more than {0}
+
+message.physicalConfiguration.addRelativeBoard=The type for related board of {0} is
+message.physicalConfiguration.add=Select the type
+message.physicalConfiguration.cannotAdd=To add correctly this board, kindly update the board on slot {0}.
+message.physicalConfiguration.cannotAddTitle=can not add
+message.physicalConfiguration.addCrossConnect=add a cross connect on slot 8 or 10 to add this board {0}.
+message.physicalConfiguration.doubleSize=The FMEC-STM1E has double size, so to add it correctly, kindly remove the board exist in the next slot{0}.
+message.physicalConfiguration.before=the slot {0} contain a board with double size, so to add this board {1}, kindly remove board on slot {2}.
+message.physicalConfiguration.removeCrossConnect=to remove this Cross Connect, kindly remove all the boards related to it.
+message.physicalConfiguration.addBoardWithDoubleSize=To add correctly this board, kindly remove the board on slot {0} board {1}.
+
+message.staticRouteProvisioningAction.IPcannotBeEmptyPleaseinsertValidIP=IP can not be empty, please insert a valid IP
+
+message.staticRouteProvisioningPanel.missingIPAddressonRouter=Missing IP Address on Router 
+message.staticRouteProvisioningPanel.areYousureYouWantToSaveStaticRecordsProvisionned=Are You sure you want to save the static records provisioned ?
+message.staticRouteProvisioningPanel.staticRouteRecordsAreSuccessfullySaved=Static Route Records are successfully saved
+message.staticRouteProvisioningPanel.staticRouteRecordsAreNotSaved=Static Route Records are not saved
+message.staticRouteProvisioningPanel.pleaseSelectFileToWrite=Please select a file to write to or write a name for the file to create
+message.staticRouteProvisioningPanel.fileExistsReplace=File exists, replace?
+window.staticRouteProvisioningPanel.replace=Replace?
+message.staticRouteProvisioningPanel.fileSuccessfullySaved=File Successfully saved..
+message.staticRouteProvisioningPanel.noAvailableProvisionedStaticRecord=No Provisioned Static record in the route selected
+
+message.iduFlexiPacketHub800DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.iduFlexiPacketHub800DemandsPanel.selectTheType=Select the type
+message.iduFlexiPacketHub800DemandsPanel.is=is
+
+message.routerCisco7606SDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.routerCisco7606SDemandsPanel.selectTheType=Select the type
+message.routerCisco7606SDemandsPanel.is=is
+
+message.routerCisco7606DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.routerCisco7606DemandsPanel.selectTheType=Select the type
+message.routerCisco7606DemandsPanel.is=is
+
+
+message.admLambdaUniteMSSDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.admLambdaUniteMSSDemandsPanel.selectTheType=Select the type
+message.admLambdaUniteMSSDemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.admLambdaUniteMSSDemandsPanel.is= is 
+message.admLambdaUniteMSSDemandsPanel.youNeedToEmptyTheSlot=you need to empty the slot 
+message.admLambdaUniteMSSDemandsPanel.onThisSlotNumber= on this slot number  
+message.admLambdaUniteMSSDemandsPanel.canntAddBoard=Can't add board
+message.admLambdaUniteMSSDemandsPanel.toAdd= to add 
+
+message.nepEthernetDemandsPanel.selectTheType=Select the type
+message.nepEthernetDemandsPanel.is= is
+message.nepEthernetDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+
+message.routerNepBDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.routerNepBDemandsPanel.typeOfBoardOn=the type of board on 
+message.routerNepBDemandsPanel.selectTheType=Select the type
+message.routerNepBDemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.routerNepBDemandsPanel.is= is 
+
+message.admNepBDemandsPanel.typeOfBoardOn=the type of board on 
+message.admNepBDemandsPanel.selectTheType=Select the type
+message.admNepBDemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.admNepBDemandsPanel.is= is 
+
+message.nepIduDemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.nepIduDemandsPanel.selectTheType=Select the type
+message.nepIduDemandsPanel.is=is
+
+
+message.chooseTranceiverAction.portHoldsTraffic=This port holds traffic 
+message.chooseTranceiverAction.portConnectedToAnother=This port is connected to another port. Remove connection then re-try.
+message.chooseTranceiverAction.notConfiguredUnlessFree=This port is connected to another port. not Configured Unless Free.
+
+message.nodeInterfaceInformationPanel.subInterfaceIp.alreadyUsedByParentInterface=SubInterface IP {0} is already used by the parent interface
+message.nodeInterfaceInformationPanel.ip.alreadyUsedBy=IP {0} is already used by {1}
+message.nodeInterfaceInformationPanel.selectInterface=Please select an Interface.
+message.nodeInterfaceInformationPanel.enterHsrpGroup=Please enter HSRP Group.
+message.nodeInterfaceInformationPanel.enterHsrpPriority=Please enter HSRP Priority.
+message.nodeInterfaceInformationPanel.enterIpAddress=Please enter HSRP IP Address.
+message.nodeInterfaceInformationPanel.enterMask=Please enter a Mask.
+message.nodeInterfaceInformationPanel.selectOspfType=Please select Ospf Type.
+message.nodeInterfaceInformationPanel.selectVpn=Please select a VPN.
+message.nodeInterfaceInformationPanel.hsrpIp.alreadyUsedByInterface=HSRP IP {0} is already used by the current interface.
+message.nodeInterfaceInformationPanel.warning= Warning
+message.nodeInterfaceInformationPanel.cannotCreateOspf.ipDataNull=Cannot create Ospf Ip Interface Protocol: No Ip Data for the selected Interface.
+message.nodeInterfaceInformationPanel.missingVlanId=Missing VLan Id for SubInterface.
+message.nodeInterfaceInformationPanel.cannotCreateHsrp.ipDataNull=Cannot create HSRP Protocol: No Ip Data for the selected Interface.
+message.nodeInterfaceInformationPanel.hsrpPopup.inconsistentIp=IP@ {0} not in the same range of the selected interface IP@ {1}.
+message.nodeInterfaceInformationPanel.hsrpIp.notInSameRange=HSRP IP@ {0} not in the same range of the interface IP@ {1} .
+message.nodeInterfaceInformationPanel.hsrpIp.differentMask=HSRP Mask {0} different from the interface Mask {1}.
+message.nodeInterfaceInformationPanel.hsrpPopup.unavailablePriority=Same priority exists for the HSRP IP.
+message.nodeInterfaceInformationPanel.hsrpGroupLessThen4095=HSRP Group must be equal or less then 4095.
+message.nodeInterfaceInformationPanel.hsrpPriorityLessThen255=HSRP Priority must be less then 255.
+message.nodeInterfaceInformationPanel.vlan.idsTrunk.number.commas=[VLAN Ids Trunk {0}] wrong format\: \nTrunk must be a numbers and/or VLAN Id Ranges separated by commas.\nFor example\: 1, 2, 4-150, 159
+message.nodeInterfaceInformationPanel.duplicatedGroup=Duplicated Group
+message.nodeInterfaceInformationPanel.selectRouteMap=Please select a Route Map.
+message.nodeInterfaceInformationPanel.selectPortChannel = Please select a Port Channel
+
+message.alcatelLucentLM1626DemandsPanel.typeOfBoardOnSlot=the type of board on  slot 
+message.alcatelLucentLM1626DemandsPanel.selectTheType=Select the type
+message.alcatelLucentLM1626DemandsPanel.removeCurrentBoard=Remove current board / related access cards to assign a new type.
+message.alcatelLucentLM1626DemandsPanel.is=is 
+message.alcatelLucentLM1626DemandsPanel.youNeedToEmptyThe=you need to empty the 
+message.alcatelLucentLM1626DemandsPanel.onThe= on the 
+message.alcatelLucentLM1626DemandsPanel.toAdd= to add
+
+message.router12410or12416.typeOfBoardOnSlot=The type for slot {0} is
+message.router12410or12416.selectTheType=Select the type
+
+message.RouterAlu7705SAR18DemandsPanel.cannotaddBoardTitle=Can not add board
+message.RouterAlu7705SAR18DemandsPanel.cannotaddBoard=Can not add more then 4 a2_choc3 per equipment.
+
+message.AutoConnectE1PortPanel.PleaseWaitWileSaving = Please wait wile saving E1 cables
+
+message.subInterfaceInformationPanel.indexShouldBeUnique=SubInterface Index should be unique.
+message.subInterfaceInformationPanel.invalidIp=Invalid Ip data
+message.subInterfaceInformationPanel.subInterfaceIp.alreadyUsed=SubInterface Ip {0} is already used by another SubInterface.
+
+message.ipAddress.notNull=IP address must be not null.
+
+message.physicalConfigurationPanel.canNotDeleteSupervisorEngine=Please Remove all the boards that need the current supervisor engine.
+
+message.possibleSitePathPanel.sourceAndDestinationShouldBeDifferent=Source and destination should be different.
+
+message.SagemAdmWithProtectionDemandsPanel.canNotAddBoardTitle=can not add the corresponding boards.
+message.SagemAdmWithProtectionDemandsPanel.canNotAddBoard=this card is associated to a corresponding board, to add it please check that the corresponding slots \: {0} are empty.
+
+message.ipSettingsPerInterface.missingData =Missing Data.
+message.deleteCircuit.wantToDelete= Are you sure you want to delete?
+message.deleteCircuit.deleteSave=Delete Circuit & Save ... Please wait
+
+message.circuitDestinationPanel.errorMessage=Error Message
+message.circuitDestinationPanel.couldNotShowPossibleRoute=Could not show possible route\: \n
+message.circuitDestinationPanel.parentShouldBeSelected=Parent should be selected.
+
+message.circuitTrafficPanel.nameCouldNotBeEmpty=Name could not be empty.
+message.circuitTrafficPanel.capacityCouldNotBeEmpty=Capacity could not be empty.
+message.circuitTrafficPanel.transmissionModeCouldNotBeEmpty=Transmission mode could not be empty.
+
+message.routerCisco7206VXRDemandsPanel.addNPE= add the NPE before adding any boards on the front pane
+
+message.transmissionlink.byzone=Transmission Link By Zone
+message.transmissionlink.nozone.ischecked=No zone is checked! Please check a zone.
+message.exporttrlinkbyzone.listofzone=List of Zone:
+message.exporttrlinkbyzone.onesidedzone=One Sided Zone
+message.exporttrlinkbyzone.includeInternalLinks=Include Internal Links
+message.exporttrlinkbyzone.nozonefound=No zone found in the network!
+message.exporttrlinkbyzone.exporttrlink=Export TrLink
+message.exporttrlinkbyzone.checkall=Check All
+message.exporttrlinkbyzone.checkzone=Check Zone
+messafe.exporttrlinkbyzone.zones=Zones
+message.exporttrlinkbyzone.label={0} out of  {1}  Zones
+
+message.addServicePanel.missingData =  Missing data
+message.addServicePanel.fillTheLambda = The lambda must be selected!
+message.addServicePanel.fillTheName = The name must be filled!
+message.addServicePanel.fillTheClientInterfaces = The client interfaces must be selected!
+message.addServicePanel.fillTheLineInterfaces = The line interfaces must be selected!
+message.addServicePanel.chooseTheLambdaConnections = Please choose the lambda connection!
+message.addServicePanel.fillTheSameLambda = The line interfaces must have the lambda selected!
+message.addServicePanel.error = Error message
+message.addServicePanel.saveServicePleaseWait = Saving ... Please Wait
+message.physicalConfigurationPanel.havePhysicalConfiguration=This Node does not have a physical configuration.
+message.physicalConfigurationPanel.SelectBoard=Select a Board First.
+message.physicalConfigurationPanel.confirmation=Are you sure do you want to copy this board {0} to other nodes with the same type?
+message.physicalConfigurationPanel.empty=The physical configuration Should be EMPTY, to use template
+
+message.RefreshIpRoutingTableAction.error=Error
+message.RefreshIpRoutingTableAction.routingTable.updatedSuccessfully=Routing Table has been Updated Successfully
+message.RefreshIpRoutingTableAction.refreshRoutingTable=Refresh Routing Table
+message.autoConnectE1Port.nodeDoesNotHaveE1FreePort={0} doesn't have any free E1 port
+message.autoConnectE1Port.thereIsNotAnyCollocatedNodeWithFreeE1Port=There isn't any collocated node with free E1 port
+message.RefreshVPNRouteAction.error=Error
+message.RefreshVPNRouteAction.vpnRoutes.updatedSuccessfully=VPN Routes has been Updated Successfully
+
+message.customReportPanel.save.template=Save Template
+message.customReportPanel.template.doesnt.exist=This template doesn't exist
+message.customReportPanel.please.select.template=Please select a template
+message.customReportPanel.set.as.default=Set As Default
+message.customReportPanel.delete.template=Delete Template
+message.customReportPanel.delete.template.joption=Are You sure you want to delete this template
+message.customReportPanel.group.column=Group Column
+message.customReportPanel.save.as.template=Save as Template
+message.customReportPanel.template.name=Template Name
+message.customReportPanel.name.is.already.used=this name is already used.
+message.customReportPanel.name.no.default.template.defined=there is no default template defined for this report
+
+message.group.table.panel.add.group=Select Columns
+message.group.table.panel.progressBar=Panel is opening...Please Wait
+message.group.table.panel.max.selection=Max selection : 3 columns
+message.group.table.panel.all.columns=All Columns:
+message.group.table.panel.selected.columns=Selected Columns:
+message.group.table.panel.apply=Apply
+message.group.table.panel.cancel=Cancel
+
+message.deletenetworkview.deletecustomnetworkview=Delete Custom Network View
+message.deletenetworkview.selectcustomviewtodelete=Select the custom network view to delete
+message.deletenetworkview.deletenetworkview=Delete Network View
+message.deletenetworkview.thereisnonetworkviewtodelete=There is no custom network view to delete.
+
+message.deletenetworkview.editcustomnetworkview=Edit Custom Network View
+message.deletenetworkview.selectcustomviewtoedit=Select the custom network view to edit
+message.deletenetworkview.editnetworkview=Edit Network View
+message.deletenetworkview.thereisnonetworkviewtoedit=There is no custom network view to edit.
+
+message.exportnetworkview.exportcustomnetworkview=Export Custom Network View
+message.exportnetworkview.selectcustomviewtoexport=Select the custom network view to export
+message.exportnetworkview.exportnetworkview=Export Network View
+message.exportnetworkview.thereisnonetworkviewtoexport=There is no custom network view to export
+message.importnetworkview.importnetworkview=Import Network View
+message.importnetworkview.selectcustomviewtoimport=Select the custom network view to import
+message.importnetworkview.importcustomnetworkview=Import Custom Network View
+message.importnetworkview.thereisnonetworkviewtoimport=There is no custom network view to import
+
+message.nodephysicalConfiguration.showtrafficsource=Show Traffic Source
+message.nodephysicalConfiguration.trafficsource=Traffic Source
+
+message.nodephysicalConfiguration.showbtnInfo=Show Port Info
+message.nodephysicalConfiguration.btnInfo=Port Info
+message.nodephysicalConfiguration.type=Type
+message.nodephysicalConfiguration.description=Description
+
+message.nodephysicalConfiguration.addtrlink=Add TrLink
+message.nodephysicalConfiguration.sitetoconnectPanel=Site To Connect Panel
+message.nodephysicalConfiguration.choosesiteToconnect=Choose Site To Connect
+
+message.chooseTransceiverPanel.canNotSaveTitle=Can not save transceiver.
+message.chooseTransceiverPanel.totalCapacity=The Total Capacity of the board should be lower than 10G
+
+message.idudemandspanel20p.addBoard=Can not add board {0} because: {1}
+message.idudemandspanel20p.boardnpu1cexist=board NPU1C exists on slot 11
+message.idudemandspanel20p.boardltu155exists=board LTU 155 exists on slot 10 or 12 or 13
+message.idudemandspanel20p.boardmmuexists=board MMU D/E/F/H exists on slot 10 or 12 or 13
+message.idudemandspanel20p.boardexistsonslot=board {0} exists on slot 09
+
+message.idudemandspanel6pBC.addBoard=Cannot add board {0} because: {1}
+message.idudemandspanel6pBC.boardnpu1cexist=board NPU1C exists on slot 07
+message.idudemandspanel6pBC.boardltu155exists=board LTU 155 exists on slot 06
+message.idudemandspanel6pBC.boardmmuexists=board MMU D/E/F/H exists on slot 06
+message.idudemandspanel6pBC.boardexistsonslot=board {0} exists on slot 05
+
+message.affectedTrafficReport.isEmpty=No Affected Traffics upon " {0}" failure
+
+message.IPAddressManagementFrame.missingInfo=Missing Information
+message.IPAddressManagementFrame.missingInfoMsg=No data to display. Missing Information!
+message.IPAddressManagementFrame.sureDeletePermanentlyRecords=Are you sure you want to permanently delete these records?
+message.IPAddressManagementFrame.chooseMaskOrCidr=Choose mask or CIDR!
+
+message.vlanManagementPanel.missingInfo=Missing Information
+message.vlanManagementPanel.missingInfoMsg=No data to display. Missing Information!
+message.vlanManagementPanel.sureDeletePermanentlyRecords=Are you sure you want to permanently delete these records?
+message.change.vlan.status=do you want to change their status to Used?
+
+message.grpSelectPanel.removeLoading = Loading Remove Group From Elements... Please wait
+message.grpSelectPanel.pleaseAddaNewGroup = Please add a new Group
+message.grpSelectPanel.assignLoading = Loading Assign Group To Elements... Please wait
+message.grpSelectPAnel.assignGroupDone=Selected Element is Assigned Successfully to Group {0}
+message.grpSelectPAnel.removedGroupDone=Selected Element is Removed Successfully from Group {0}
+
+
+message.grpDetailsPanel.noElementsAssignedToGroup=No Data is Already Assigned to {0}
+message.grpDetailsPanel.removeFromGroup=Are you Sure you Want to Remove Selected Elements from Group {0}
+message.grpDetailsPanel.selectedElemntsIsRemovedFromGroup=Selected Element is Removed From Group {0}
+message.grpDetailsPanel.openFrame=Click to View Elements Belongs to {0}
+message.grpDetailsPanel.reportModelIsNull=Service has a Problem
+
+message.operatorDetailsPanel.openFrame=Click to View Elements Belongs to Selected Operator.
+message.operatorDetailsPanel.removeFromOperator=Are you Sure you Want to Remove Selected Elements from Operator {0}
+message.operatorDetailsPanel.selectedElemntsIsRemovedFromOperator=Selected Element is Removed From Operator {0}
+
+message.elementAdditionalInfo.emptyCellMessage=Attribute and Value should be filled
+message.elementAdditionalInfo.saveConfirmationMessage=Are you sure you want to save additional information ?
+
+message.circuitTraffic.chooseGroupToAddCircuitTo=Choose one of groups to add circuit to\: {0}
+message.circuitTraffic.addCircuitToGroup=Add Circuit To Group
+message.circuitTraffic.cannotFindAnyGroupCompatibleToThisCircuit=Cannot find any group compatible with this circuit.
+
+message.mapSelectionViewDialog.noZone=NEP shall contain at least one zone prior to adding.
+message.mapSelectionViewDialog.selectZone=Please select a Zone or select a site(s)
+message.mapSelectionViewDialog.zoneUpdated=The Zone that belongs to the selected sites is updated to {0}
+message.routeProtectionAction.protectRoute = Protect route
+
+message.miniTemplatePanel.selectOne=Please select {0}
+message.miniTemplatePanel.createOne=NEP shall contain at least one item prior to select.
+
+message.miniTemplatePanel.saveRequest=Are you sure you want to add selected elements to  {0} ?
+message.miniTemplatePanel.successfullyAddTo=Selected elements are added successfully.
+
+message.graphicalPortDemandsForIduPanel.ammsavingwarningmessage=Please make sure that a NPU board exists before saving!
+message.graphicalPortDemandsForIduPanel.910savingwarningmessage=Please make sure that one of (CSTA, CSHA, CSHB, CSHC, CSHD) boards exists before saving!
+message.graphicalPortDemandsForIduPanel.950savingwarningmessage=Please make sure that one of (CST, CSH, CXPR) boards exists before saving!
+message.graphicalPortDemandsForIduPanel.980savingwarningmessage=Please make sure that a CSHN board exists before saving!
+
+message.exportParallelLinksAction.noParallelLinksFounds=No parallel links founds
+
+
+message.CongestionThreshold.update.selectedElementsUpdate=Congestion Threshold updated successfully.
+message.CongestionThreshold.update.loadingPanel=Modify Congestion Threshold...Loading
+message.CongestionThreshold.update.confiramtionMessage=Do  you want to modify Congestion threshold for the selected transmission links.
+message.CongestionThreshold.update.required=required...
+
+
+message.mapselectionviewdialog.enterValidNameForCustomNetworkView=Enter a valid name for custom network view
+message.mapSelectionViewDialog.customViewCreated=Custom View {0} has been created successfully
+
+message.mapSelectionViewDialog.projectCreated=Project {0} has been created successfully
+message.mapSelectionViewDialog.projectUpdated=Project {0} has been updated successfully
+
+message.nodeConfigurationPanel.selectOADMTypeBeforeSubmitting=Select the WDM Type before submitting.
+
+message.lambdaDestinationPanel.errorMessage=Error Message
+message.lambdaDestinationPanel.couldNotShowPossibleRoute=Could not show possible route\: \n
+message.lambdaDestinationPanel.parentShouldBeSelected=Parent should be selected.
+
+message.demandsForTrLinkPanelWithTS.selectTribsStatus=Select Tribs Status
+message.demandsForTrLinkPanelWithTS.changeTribsStatus=Change Tribs Status
+
+message.showPossibleServicesByOadm.noMatchingData=No data is matching your choices.
+message.showPossibleServicesByOadm.noSelectedRow=Please Select a parent row to save it\n (e.g\:Possible Route Number \: 2 )
+
+message.ElementAdditionalInfoAttributeManagePanel.deleteItems=are you sure you want to delete selected Items
+message.ElementAdditionalInfoAttributeManagePanel.duplicateData=Attribute should be Unique
+message.ElementAdditionalInfoAttributeManagePanel.saveData=Saving data....Please wait
+message.ElementAdditionalInfoAttributeManagePanel.successSavingData=Data is added successfully.
+message.ElementAdditionalInfoAttributeManagePanel.noTypeSelected=Attribute " {0} " should be have one type at least.
+message.ElementAdditionalInfoAttributeManagePanel.blankAttribute=Attribute name should be filled
+message.ElementAdditionalInfoAttributeManagePanel.alreadyExists={0} are/is already exists
+
+message.showIntercoReportAction.isEmpty=Report is Empty
+message.showIntercoReportAction.title =Interco Report
+
+message.routeMap.unique=Unique
+
+message.ciscorouter2811.cannotaddboard=Cannot add the double size board {0} slot {1} already reserved.
+
+message.LinePropertiesTemplateManagePanelPlease.missingName= Name should be filled
+message.LinePropertiesTemplateManagePanelPlease.duplicateName=Name should be unique
+message.LinePropertiesTemplateManagePanel.successfullySaved=Items is successfully saved.
+message.linePropertiesTemplateManagePanel.duplicateTemplate=Template shouldn't be duplicated for same type
+message.LinePropertiesTemplateManagePanelPlease.noTemplateExists=NEP shall contain at least one template prior to assign it.
+message.LinePropertiesTemplateManagePanelPlease.panelIsOpening=Opening Panel Is Loading...Please Wait
+
+message.assignLinePropertiesTemplateManagePanel.noDataToSave=Not found data to save.
+message.assignLinePropertiesTemplateManagePanel.selectTemplate=NEP shall contain at least one template prior to adding.
+message.assignLinePropertiesTemplateManagePanel.selectElement=NEP shall contain at least one Element prior to adding belong to related {0} . 
+
+
+
+message.linePropertiesTemplateUnassignPanel.unassignTemplate=Are you want to unassign selected Templates?
+message.linePropertiesTemplateUnassignPanel.successfullyUnassign=Selected Templates are successfully unassigned from related Elements.
+message.linePropertiesTemplateUnassignPanel.noItemsSelected=Please Select at least one template.
+
+message.mdfPortConfigurationPanel.pairNotConnected=Pair is not connected
+message.mdfPortConfigurationPanel.samePair=Copper FrontEnd and BackEnd has same Copper Cable
+message.mdfConfigurationPanel.sureToDelete=Are you sure you want to delete 
+message.mdfConfigurationPanel.confirmDelete=Confirm delete
+
+message.ip.proposal.done.only.for.connected.interfaces=IP proposal is done only for Connected Interfaces
+message.ip.proposal.only.ethernet.interfaces=IP proposal is done only for Ethernet Interfaces
+
+message.selectIpPanel.select.ip.on.far.end=Select IP on the far end node to proceed
+message.ipProposalPanel.no.ip.data.on.far.end=IP proposal could not proceed. No Ip data on far end node!
+message.ipProposalPanel.select.interface=Select Interface to propose IP
+message.ipProposalPanel.select.far.end=Select Far End
+message.ipProposalPanel.full.range.on.far.end=Far end node has full range and No IDU in the network can be selected as reference
+message.ipProposalPanel.full.range.on.far.end.select=Far end node has full range, Select Idu to be considered as reference
+message.ipProposalPanel.ip.not.same.range=IP entered is not in the same range
+message.ip.proposal.for.connected.nodes=IP proposal is done only for Connected Nodes
+message.idu.has.no.management.ip=Idu has no Management IP
+message.idu.no.far.end.for.branch.id=No Far End connected to deduce Branch Id
+message.idu.no.far.end.has.branch.id=No Far End has Branch Id
+
+message.showMatrixReportAction.title=BSC Matrix Report
+
+message.FOCableTypeConfiguration.chooseFoCableType=Choose Fo Cable Type
+message.FOCableTypeConfiguration.differentBufferAndStrands=Number Of Buffers And Number Of Strands Are Differents
+message.FOCableTypeConfiguration.foCableType=Fo Cable Type
+
+message.CopperCableTypeConfiguration.chooseCopperCableType=Choose Copper Cable Type
+message.CopperCableTypeConfiguration.copperCableType= Copper Cable Type
+message.CopperCableTypeConfiguration.differentGroupsAndUnits=Number Of Groups And Number Of Units Are Differents
+
+message.cabletType.copyColors=Copy Colors
+message.cabletType.wantToCopy= Do you want to copy Strands's colors of first buffer to other strands
+message.copperCableTypeConfiguration.wantToCopy=Do you want to copy Unit's colors of first Group to other units
+
+message.exportTrLinksByTrafficPanel.selectNodeType=Please select a Node Type
+message.exportTrLinksByTrafficPanel.selectType=Please select a Type
+
+message.window.save=Save
+message.window.cancel=Cancel
+message.window.edit=Edit
+message.window.add=Add
+message.window.done=Done
+message.window.addnewitem=Add New Item
+message.window.delete=Delete
+message.window.download=Download
+message.window.print=Print
+message.window.close=Close
+message.window.yes=Yes
+message.window.no=No
+message.window.reload=Reload
+message.window.export=Export
+message.window.confirmdelete.title=Confirm Delete Item
+message.window.confirmdelete.description=Are you sure that you want to delete %s?
+message.window.deleteerror.title=Delete Error
+message.window.deleteerror.description=Error while deleting %s, delete failed.
+message.window.deletesuccess.title=Delete Success
+message.window.deletesuccess.description=%s deleted successfully.
+message.question.deleteitem.title=Delete Item
+message.question.deleteitem.description=Are you sure you want to delete this item?
+message.question.reloaddata.title=Reload Data
+message.question.reloaddata.description=Are you sure you want to reload the data? All unsaved changes will be lost.
+message.opertation.successed=Operation done successfully
+message.opertation.failed=Operation failed

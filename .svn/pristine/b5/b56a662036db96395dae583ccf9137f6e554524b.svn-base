@@ -1,0 +1,9 @@
+CREATE TABLE UA_IMAGE
+(
+	id 	VARCHAR(100) NOT NULL,
+	image_name VARCHAR(100),
+	image BLOB,
+	PRIMARY KEY (id),
+);
+
+	

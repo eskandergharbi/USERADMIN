@@ -1,0 +1,17 @@
+application.title=NEP
+footer.message = &copy; Mobinets.com. Tous droits réservés.
+activiti.ui.environment=activiti
+nep.client.gui.login.username=Nom d'utilisateur
+nep.client.gui.login.password=mot de passe
+nep.client.gui.login.login=S'identifier
+nep.client.gui.login.requiredinput=Required Input
+nep.client.gui.login.enterusernameandpassword=Please Enter Username/Password
+nep.client.gui.login.unknowcredential=Unknown Credential
+nep.client.gui.login.checkusernameandpassword=Please Check Username/Password
+nep.client.gui.login.loginfailed=Login Failed
+nep.client.gui.transmission.transportmanager=Manager de Transport
+nep.client.gui.transmission.network=Réseau
+nep.client.gui.transmission.catalog=Catalogue
+nep.client.gui.transmission.dwdm=Manager de FO
+nep.client.gui.transmission.mapexplorer=Explorateur de Cartes
+nep.client.gui.menu.logout=D\u00E9connexion

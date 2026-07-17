@@ -1,0 +1,1 @@
+ALTER TABLE UA_USER modify PASSWORD null;

@@ -1,0 +1,1424 @@
+
+# Contains all menu for MW client 
+#it must start with menu.<menu name>.<menu item>
+
+mw.menu.file=Fichier
+mw.menu.reporting=Rapport
+mw.menu.map=Carte
+mw.menu.settings=Réglages
+mw.menu.tools=Outils
+mw.menu.define=Définir
+mw.menu.help=Aider
+
+mw.menu.file.exportCSV=Exporter CSV
+mw.menu.file.import=Importer
+mw.menu.file.print=Imprimer ...
+mw.menu.file.print.description=Imprimer une ou plusieurs vues dans un rapport
+mw.menu.file.exit=Quitter
+mw.menu.file.exportPathConfReport=Paths Configuration Report
+mw.menu.file.mwPathReportTemplate=Paths Report
+mw.menu.file.mwSiteReportTemplate=Locations Report
+mw.menu.file.mwHubSiteReportTemplate=HubSites Report
+mw.menu.file.mwSectorReportTemplate=Sectors Report
+mw.menu.file.mwLosInformationReportTemplate=LOS Information
+mw.menu.file.mwPathResultReportTemplate=PathResult Report
+mw.menu.file.mwFeederReportTemplate=Feeders Report
+mw.menu.file.mwReflectorReportTemplate=Reflectors Report
+mw.menu.file.mwAntennaReportTemplate=Antenna Report
+mw.menu.file.mwChPlanReportTemplate= Channel Plans Report
+mw.menu.file.mwEquipmentReportTemplate= Equipments Report
+mw.menu.file.mwASplitterReportTemplate=Antenna Splitters
+mw.menu.settings.pathDefaultSettings=Path Default Settings
+mw.menu.settings.aditionalInfoSettings=Additional Informations Settings
+mw.menu.file.mwAdditionalInformationsReport=Additional Informations Report
+
+mw.menu.file.exportCSV.fromtableeditor=A partir du tableau de l'éditeur
+mw.menu.file.exportCSV.formatANRT=Format ANRT
+mw.menu.file.exportCSV.additionalSiteInfo=Informations complémentaire sur le site
+mw.menu.file.exportCSV.additionalLinkInfo=Informations complémentaires sur le Lien
+mw.menu.file.exportCSV.format.anrt=Exporter CSV (Format ANRT)
+
+mw.menu.file.import.networkCSV=Réseau(CSV)
+mw.menu.file.import.catalogCSV=Catalogue (CSV)
+mw.menu.file.import.special.format=Format spécial
+mw.menu.file.import.importXmlFile=Importer le fichier Xml 
+
+mw.menu.file.import.networkCSV.location=Localisation
+mw.menu.file.import.networkCSV.additionalSiteInfo=Informations complémentaires sur le site
+mw.menu.file.import.networkCSV.path=Trajet
+mw.menu.file.import.networkCSV.additionalLinkInfo=Informations complémentaires sur le Lien
+
+mw.menu.file.import.catalogCSV.antenna=Antenne
+mw.menu.file.import.catalogCSV.channelPlan=Plan des canaux
+mw.menu.file.import.catalogCSV.equipment=Equipement
+mw.menu.file.import.catalogCSV.feeder=canal d'amenée
+mw.menu.file.import.catalogCSV.reflector=Réflecteur
+mw.menu.file.import.catalogCSV.antennaSplitter=répartiteur d'antenne
+
+mw.menu.file.import.special.format.antenna=Antenne
+mw.menu.file.import.special.format.equipment=Equipement
+
+mw.menu.map.newMap=Nouvelle carte
+mw.menu.map.newMap.description=Créer un nouveau tableau de vue de carte.
+mw.menu.map.mapWindowManager=Gestionnaire de la fenêtre de la carte
+mw.menu.map.importRasterData.multiFile=Importer ds données matricielles (plusieurs fichiers)
+mw.menu.map.generateWorkareaFile=Générer un fichier Workarea
+
+mw.menu.map.importRasterData.multiFile.elevation=Hauteur(plusieurs fichiers)
+mw.menu.map.importRasterData.multiFile.clutter=clutter(plusieurs fichiers)
+
+mw.menu.settings.preferences=Préférences
+mw.menu.settings.zoneManagement=La gestion de la zone
+mw.menu.settings.areaManagement=La gestion de la région
+mw.menu.settings.layerManagement=La gestion des couches
+mw.menu.settings.catalogMappingManagement=La gestion des catalogues mappées
+mw.menu.settings.catalogMappingManagement.catalogMappingGroups=Catalog Mapping Groups
+mw.menu.settings.catalogMappingManagement.catalogMapping=Catalog Mapping
+mw.menu.settings.catalogMappingManagement.addGroup=Ajouter Group
+mw.menu.settings.catalogMappingManagement.deleteGroup=Supprimer Group(s)
+mw.menu.settings.catalogMappingManagement.deleteQuestion=Etes-vous sûr que vous voulez supprimer ?
+mw.menu.settings.catalogMappingManagement.selectRow=S'il vous plaît sélectionner une colonne au moins
+mw.menu.settings.catalogMappingManagement.alert=Alert
+mw.menu.settings.catalogMappingManagement.addEquipment=Ajouter equipment
+mw.menu.settings.catalogMappingManagement.deleteEquipment=Supprimer equipment(s)
+mw.menu.settings.catalogMappingManagement.addTrLink=Ajouter Transmission link
+mw.menu.settings.catalogMappingManagement.deleteTrLink=Supprimer Transmission link(s)
+mw.menu.settings.catalogMappingManagement.saveMapping=Sauvegarder mapping
+mw.menu.settings.catalogMappingManagement.saveQuestion=Etes-vous sûr que vous voulez enregistrer ?
+mw.menu.settings.catalogMappingManagement.mustHaveData=Les deux tables de mappage doivent contenir de données
+mw.menu.settings.catalogMappingManagement.addCatalogMappingGroup=Ajouter Catalog Mapping Group
+mw.menu.settings.catalogMappingManagement.nameExist=Ce nom existe déjà
+mw.menu.settings.catalogMappingManagement.fillName=S'il vous plaît saisir le nom
+mw.menu.settings.catalogMappingManagement.equipments=Equipments
+mw.menu.settings.catalogMappingManagement.trLinkType=Transmission Link Type
+
+
+mw.menu.tools.afpCalculation=Le  calcul de AFP
+mw.menu.tools.optimizeAntennaHeighs=Optimiser la hauteur des antennes
+mw.menu.tools.projectionCalculator=La calculatrice de la distance des projections
+mw.menu.tools.losCalculation=Le calcul de LOS 
+mw.menu.tools.parityViolationReport=Rapport de violation de la parité
+mw.menu.tools.fliterConfiguration=Configuration du filtre
+mw.menu.tools.addClutterInfo=AjouterClutter Info
+mw.menu.tools.update.ClutterInfo=Mettre à jour Clutter Info
+mw.menu.tools.deletedPathsReport=Rapport des chemins suprimés
+
+mw.menu.tools.addClutterInfo.startClutterPoint=Point de départ de clutter
+mw.menu.tools.addClutterInfo.startClutterPoint.description=Sélectionnez la distance du Site A jusqu'à le point de départ de clutter dans le chemin du profil
+mw.menu.tools.addClutterInfo.endClutterPoint=Point de fin de clutter
+mw.menu.tools.addClutterInfo.endClutterPoint.description=Sélectionnez la distance du Site A jusqu'à le point de fin de clutter dans le chemin du profil
+mw.menu.tools.addClutterInfo.clutterHeight=La hauteur de clutter
+
+mw.menu.tools.fliterConfiguration.locationFilter=Filtre de localisations
+mw.menu.tools.fliterConfiguration.linkFilter=Filtre de liens
+
+mw.menu.define.mscSet=Set MCS 
+mw.menu.define.customReport=Rapport personnalisé
+
+mw.menu.map.coordinate=Coordonner
+mw.menu.map.coordinate.description=Sélectionnez une coordination de la carte.
+
+
+mw.menu.stock=Stock
+mw.menu.stock.importStock=Import Stock
+mw.menu.stock.manageStock=Manage Stock
+mw.menu.stock.exportStock=Export Stock
+
+mw.menu.cost=Cost
+mw.menu.cost.opex=OPEX
+mw.menu.cost.capex=CAPEX
+mw.menu.cost.reduction=Reduction
+
+mw.menu.cost.opex.importLinkANRT=Import Link ANRT
+mw.menu.cost.opex.calculateLinkOPEXTotal=Calculate Link OPEX Total
+mw.menu.cost.opex.exportLinkANRT=Export Link ANRT
+mw.menu.cost.opex.importLinkCapacityCost=Import Link Capacity Cost
+mw.menu.cost.opex.exportLinkCapacityCost=Export Link Capacity Cost
+mw.menu.cost.opex.exportConfigurationReuse=Configuration Reuse Report
+
+mw.menu.cost.capex.generateAllLinkCAPEX=Generate All Link CAPEX Cost
+mw.menu.cost.capex.generateLinkCAPEXSite=Generate Link CAPEX for Site
+mw.menu.cost.capex.generateLinkCAPEXTrLink=Generate Link CAPEX for TrLink
+mw.menu.cost.capex.importLinkConfigurationCost=Import Link Configuration Cost
+mw.menu.cost.capex.exportLinkConfigurationCost=Export Link Configuration Cost
+
+mw.menu.cost.reduction.importLinkFrequencyBand=Import Link Frequency Band
+mw.menu.cost.reduction.exportLinkFrequencyBand=Export Link Frequency Band
+mw.menu.cost.reduction.importLinkFrequencyReuse=Import Link Frequency Reuse
+mw.menu.cost.reduction.exportLinkFrequencyReuse=Export Link Frequency Reuse
+
+
+
+mw.menu.export.cv=Exporter Csv ...
+mw.menu.exports.table.csvFile=Exporte un tableau à un fichier Csv
+mw.menu.exports.areyousureyouwanttoexportthepathsintheselectedPathGroup =Etes-vous sûr que vous voulez calculer et exporter les pathresults pour tous les chemins dans le groupe sélectionné
+mw.menu.exports.Confirmation = Confirmation
+mw.menu.help.help=Assistance ...
+mw.menu.help.about=Autour
+
+mw.menu.exportConfigFile=Path Configuration Report
+
+mw.menu.detailEditor=les détails de l'éditeur
+mw.menu.detailEditor.nothingSelected=rien n'est sélectionné !
+mw.menu.detailEditor.children=Enfants
+
+mw.menu.tableEditor=Le tableau de l'éditeur
+mw.menu.compareVersion=Comparer les Versions
+
+mw.afpCalculation.automaticFrequencyPlanning=Planification automatique des fréquences
+mw.afpCalculation.allocateChannel.link.group=Allouer des canaux pour les liens dans le groupe:
+mw.afpCalculation.search.interferer.link.group=rechercher des liens brouilleurs dans le groupe
+mw.afpCalculation.afpCalc=Le calcul AFP
+mw.afpCalculation.saveChannels=Enregistrer les canaux
+mw.afpCalculation.linkName=Le nom du Lien
+mw.afpCalculation.linkId=L'ID du Lien
+mw.afpCalculation.channelPlan=Le plan edes canaux
+mw.afpCalculation.actualChannel=Les canaux actueles
+mw.afpCalculation.proposedChannel=Les canaux proposés
+mw.afpCalculation.thresholdDegradation.afterSave=Dégradation du seuil après l'enregistrement
+mw.afpCalculation.selectForSave=Sélectionnez pour enregistrer
+mw.afpCalculation.noHeader=Aucun boutisse
+
+mw.optimizeAntennaHeighs.optimizeAntennaHeighs.selectedNetwork=Optimiser la hauteur de l'antenne pour le r\u00E9seau s\u00E9lectionn\u00E9 
+mw.optimizeAntennaHeighs.launchAntennaHeighsOptimization=Lancer l'optimiation de la hauteur de l'antenne
+mw.optimizeAntennaHeighs.saveAntennaHeighsOptimized=Enregistrer la hauteur optimisée  de l'antenne
+mw.optimizeAntennaHeighs.linkName=Le nom du Lien
+mw.optimizeAntennaHeighs.linkId=L'ID du Lien
+mw.optimizeAntennaHeighs.antenna1Height=La hauteur de l'antenne1
+mw.optimizeAntennaHeighs.antenna2Height=La hauteur de l'antenne2
+mw.optimizeAntennaHeighs.optimized.antenna1Height=La hauteur optimisée de l'antenne 1
+mw.optimizeAntennaHeighs.optimized.antenna2Height=La hauteur optimisée de l'antenne2
+mw.optimizeAntennaHeighs.selectForSave=Sélectionnez pour enregistrer
+mw.optimizeAntennaHeighs.noHeader=Aucun boutisse
+mw.calculation.stop=Arrêter
+
+mw.menu.LocationFilterConfigurationAction.Northing =Direction vers le nord
+mw.menu.LocationFilterConfigurationAction.Easting = Directon vers l'est
+
+mw.menu.pathgroup=Le groupe de chemins
+mw.menu.pathgroup.nogroup=<Aucun groupe>
+mw.menu.role=Rôle
+mw.menu.dataset=Fichier de données
+mw.menu.version=Version
+mw.menu.cellgroup=Groupe de cellules
+mw.menu.connecting=Connecter ...
+mw.menu.select=<sélectionner !>
+
+mw.menu.network=Réseau
+mw.menu.catalog=Catalogue
+mw.menu.results=Résultats
+
+mw.label.running.recently.terminatedTasks=les tâches courants et les tâches récemment terminées
+mw.done.building.dataFree.for=La construction de l'arbre de données a été accomplie pour: {0} {1} {2}
+mw.finished.loading.equipment.tree=Le chargement de l'arbre d'\u00E9quipements a \u00E9t\u00E9 accompli 
+mw.finished.loading.data=Le chargement de deonnées a été accompli
+
+mw.menu.dock=Ancrer
+mw.menu.dock.description=Ancrer et détacher les panneaux à onglets.
+
+mw.menu.logon=Accéder
+mw.menu.logon.description=Accéder au serveur
+
+mw.menu.test.model.maker=Tester l'architecte Ou le designer
+mw.menu.load.desktop=Charger le Bureau
+mw.menu.load.preferences=Charger les préférences...
+mw.menu.save.desktop=Enregistrer Bureau
+mw.menu.save.desktop.as=Enregistrer bureau sous..
+mw.menu.save.preferences=Enregistrer les préférences
+mw.menu.save.preferences.as=Enregistrer les préférences..
+mw.menu.workArea=Enregistrer La zone de travail
+mw.menu.workArea.as=Enregistrer la zone de traail sous...
+mw.menu.best.servers=Meilleurs serveurs
+mw.menu.fieldStrength=L'intensité du champ
+mw.menu.fieldStrength.description=Calculer l'intensité du champ pour le groupe actif des cellules via X11
+mw.menu.calculate.fieldStrength.cells=Calculer l'intensité du champ pour les cellules
+mw.menu.calculate.fieldStrength.cells.description=Calculer l'intensité pour la liste des celllules
+mw.menu.power.equilibrium=l'équilibre de puissance
+mw.menu.calculate.fieldStrength.group=Calculer l'intensité du champ pour le Groupe
+mw.menu.calculate.fieldStrength.group.description=Calculer l'intensité du champ pour le groupe actif des cellules
+mw.menu.vectorize.cellBorders=Vectoriser les bordures des cellules
+mw.menu.activate.group=Activer Groupe
+mw.menu.collapse.all=Réduire tout
+mw.menu.collapse.all.description=Réduire tous les nœuds de l'arborescence.
+mw.menu.collapse=Réduire
+mw.menu.collapse.description=Réduire un ou plusieurs noeuds.
+mw.menu.expand=Développer
+mw.menu.expand.description=Développer un ou plusieurs nœuds à la feuille la plus basse.
+mw.menu.description.select.version=S\u00E9lectionner une version 
+mw.menu.add.new.row=Ajouter un nouveau rayon
+mw.menu.save=Enregistrer
+mw.menu.delete=Supprimer
+mw.menu.delete.description=Supprimer tous les rayons sélectionnés du tableau
+mw.menu.saving.channels.warning=Save the new Channel Plan before modifying or adding channels in the diagram.
+mw.menu.saving.channels.header.warning=Modifying Channel Diagram Warning
+mw.menu.resetcapacity=Réinitialiser la capacité
+mw.menu.refresh=Actualiser
+mw.menu.refresh.description=Recharger les valeurs
+mw.menu.import=Importer
+mw.menu.import.description=Importer des canaux
+mw.menu.add.channel=Ajouter un canal
+mw.menu.export.channel=Exporter des canaux
+mw.menu.create.channel=Créer un canal
+mw.menu.create.channel.description=Créer un nouveau tableau des canaux
+mw.menu.zoom.selected.pathgroup=Zoomer sur groupe de chemins sélectionnés
+mw.menu.map.refresh.description=Actualiser les éléments du réseau
+mw.menu.map.zoom.in.description=Zoomer avant
+mw.menu.map.zoom.out.description=Zoomer arrière
+mw.menu.map.pan.description=Faire un panoramique
+mw.menu.dynamic.profile=Profile dynamique
+mw.menu.zoom.factor=Facteur de zoom
+mw.menu.zoom.factor.description=Zoomer par facteur
+mw.menu.zoom.scale=Zoom à l'échelle
+mw.menu.other.scale=Autre échelle
+mw.menu.zoom.selected.cellGroup=Zoomer sur le groupe de cellules sélectionnées
+mw.menu.zoom.all=Zoomer sur tout
+mw.menu.fit.screen.description=Adapter à l'écran
+mw.menu.undo=Annuler
+mw.menu.activate=Activer
+mw.menu.add.antenna.cfg=Ajouter l'Antenne Cfg
+mw.menu.new=Nouveau
+mw.menu.multiChannel=Multicanal
+mw.menu.multiChannel.description=Ajouter Multi Channel
+mw.menu.add.repeater=Ajouter un répétiteur
+mw.menu.create.sector=Créer un secteur
+mw.menu.create.sector.description=Nouveau secteur
+mw.menu.add.cellGroup.new=Ajouter au groupe de cellules un Nouveau...
+mw.menu.add.cellGroup.new.description=Ajouter au nouveau groupe e cellules
+mw.menu.add.group.select=Ajouter au groupe Sélectionner...
+mw.menu.add.group.select.description=Ajouter au groupe existant
+mw.menu.add.zone=Ajouter à la zone
+mw.menu.calculate.chain.reliability=Calculer la fiabilité de la chaîne
+mw.menu.calculate.field.strength=Calculer l'intensité du champ
+mw.menu.calculate.field.strength.description=Inituialiser le calcul de la cellul simple FS via X11
+mw.menu.calculate.field.strength.group=Calculer l'intensit\u00E9 du champ pour Groupe 
+mw.menu.calculate.moptis=Calculer Moptis
+mw.menu.set.executed=Initialisser l'exécution
+mw.menu.set.executed.description=Initialiser l'exécution les objets sélectionnés.
+mw.menu.copy=Copier
+mw.menu.deactivate=Désactiver
+mw.menu.define.hs=Définir comme un HS
+mw.menu.define.hs.description=Définir comme un Site HS
+mw.menu.define.normal.site=Définir comme un Site Normal
+mw.menu.delete.selected.objects.description=Supprimer les objets sélectionnés.
+mw.menu.resetcapacity.selected.objects.description=Réinitialiser la capacité des liens sélectionnés.
+mw.menu.resetcapacity.selected.equipment.description=Réinitialiser la capacité des liens utilisant les équipements sélectionnés.
+mw.menu.irename=I-Renommer
+mw.menu.rename=Renommer
+mw.menu.irenameOrRename.description=Renommer d'une manière interactive l'objet sélectionné
+mw.menu.rename.description=Renommer l'objet sélecté
+mw.menu.display.results=Afficher les résultats
+mw.menu.save.results=Enregistrer les résultats
+mw.menu.save.addtogroup=Ajouter au groupe
+mw.menu.save.addToGroupNew= new
+mw.menu.save.addToGroupSelect= select
+mw.menu.add.new.criteria=Ajouter une nouvelle critère
+mw.menu.new.directional=Nouveau Directionnel 
+mw.menu.new.location=Nouvelle localisation
+mw.menu.create.directional=Créer un Directionnel
+mw.menu.create=Créer
+mw.menu.new.curve=Nouvelle courbe
+mw.menu.new.cell=Nouvelle cellule
+mw.menu.new.path=Nouveau chemin
+mw.menu.calculatePathBudget=Calculate Path Budget
+mw.menu.create.new.path=Créer un nouveau chemin
+mw.menu.new.curve.shoGain=nouvelle courbe de gain SHO
+mw.menu.new.pmp=Nouveau PMP
+mw.menu.create.new.pmp=Créer un nouveau PMP
+mw.menu.new.sectorized=Nouveau Secteur
+mw.menu.create.sectorized.antenna=Créer une ANTENNE sectorisée
+mw.menu.print.path.budget=Imprimer le budget du chemin
+mw.menu.print.path.budget.description=Imprimer le budget du chemin pour le chemin sélectionné.
+mw.menu.remove.from.group=Supprimer u groupe
+mw.menu.remove.from.group.description=Supprimer cet élément d'un Groupe
+mw.menu.select.cell=Sélectionnez une cellule
+mw.menu.show.antenna.pattern=Indiquer le diagramme de l'antenne
+mw.menu.show.curve.diagram=Indiquer la courbe du diagramme
+mw.menu.show.fieldstrength.check=Indiquer L'intensité du champ (vérifier)
+mw.menu.show.fieldstrength=Indiquer l'intensité du champ
+mw.menu.show.properties=Afficher les propri\u00E9t\u00E9s`\t
+mw.menu.zoom.location.x11=Zoomer sur la localisation en X11
+mw.menu.zoom.selected.object.x11=Zoomer sur l'objet sélectionné en X11
+mw.menu.zoom.selection=Zoomer sur la sélection
+mw.menu.zoom.slected.objects=Zoomer sur les objets sélectionnés
+mw.menu.zoom.mbr.objects.selected=Zoomer sur la MBR de tous les objets sélectionnés
+
+mw.menu.kpi=KPI
+mw.menu.admin=Admin
+mw.menu.actions=Actions
+mw.menu.calculation=Calcul
+mw.menu.importRasterData=Importer les donn\u00E9es Raster 
+mw.menu.availability=disponibilité
+mw.menu.worstCases=Pires Cas 
+mw.menu.dueTomultipath=Grâce aux chemins multiples
+mw.menu.dueTorain=A cause de la pluie
+mw.menu.numberOfhops=Nombre de houblon
+mw.menu.hopstositesratio=Houblon au ratio des sites
+mw.menu.connectiontothenearestnode=Connexion au noeud le plus proche
+mw.menu.sitesspreadingaroundnodesration=Les sites répandant autour le ratio des noeud
+mw.menu.nboflinksatsite=Le nombre de liens sur le site
+mw.menu.startomultidropratio=STAR au Ratio MultiDrop 
+mw.menu.huwaeilinksswapanalysis=Huwaei links Swap Analysis
+mw.menu.displayinterfereson=Afficher des brouilleurs sur
+mw.menu.zoomtointerfereson=Zoomer sur brouilleurs Sur
+mw.menu.logoff=Fermer la session
+mw.menu.activaterole=Activer le Rôle
+mw.menu.activateversion=Activer la Version
+mw.menu.deactivategroup=Désactiver le Groupe
+mw.menu.deletegroup=Supprimer le Groupe
+mw.menu.rodasMessages=Rodas Messages
+mw.menu.rodasToolbar=Rodas Toolbar
+mw.menu.export=Exporter
+mw.menu.calculate=Calculer
+mw.menu.addtonewmap=Ajouter à la nouvelle carte
+mw.menu.addto.param=Ajouter à {0}
+mw.menu.undock=Détacher
+mw.menu.editdisturbedpath=Modifier le chemin instable
+mw.menu.editinterfererpath=Modifier le chemin d'interférence
+mw.menu.showinterferenceprofile=Montrer le profil d'interférences
+mw.menu.calculateinterference=Calculer l'Interférence
+mw.menu.reser.clear=Remettre/effacer
+mw.menu.saveaspathgroup=Enregistrer comme groupe de chemins
+mw.menu.activateall=Activer tout
+mw.menu.deactivateall=Désactiver tout
+mw.menu.activateprevious=Activer le précédent
+mw.menu.clearall=Effacer tout
+mw.menu.refreshdatatree=Actualiser l'arbre de données
+mw.menu.edit=Modifier
+mw.menu.properties=Propriétés
+
+mw.menu.JCheckBoxMenuItem.label=Etiquette
+mw.menu.JCheckBoxMenuItem.normalcoupledmode=Normal Mode couplé
+mw.menu.JCheckBoxMenuItem.timecoupledmode=Mode de couplage de temps
+mw.menu.JCheckBoxMenuItem.parametercoupledmode=Mode couplé de paramètre
+
+mw.menu.jlabel.CalcUMTSPowerEquilibrium.calculationName=Le nom du Calcul
+mw.menu.jlabel.CalcUMTSPowerEquilibrium.group=Groupe
+mw.menu.jlabel.CalcUMTSPowerEquilibrium.fsParameter=Paramaètre FS :
+mw.menu.jlabel.CalcUMTSPowerEquilibrium.mbr=MBR
+mw.menu.jlabel.CalcUMTSPowerEquilibrium.detailSettings=Paramètres Détaillés:
+
+mw.menu.jlabel.LOSCalculationAction.searchRadiusKm=Rechercher le Radius [km] \:
+mw.menu.jlabel.LOSCalculationAction.frequencyMinMHz=La fr\u00E9quence minimale[MHz]\: 
+mw.menu.jlabel.LOSCalculationAction.antennaHeightm=La hauteur de l'antenne [m]\: 
+mw.menu.jlabel.LOSCalculationAction.frequencyMaxMHz=la fr\u00E9quence maximale[MHz]\: 
+mw.menu.jlabel.LOSCalculationAction.losOutputFile=Fichier de sortie LOS
+mw.menu.jlabel.LOSCalculationAction.losOutputFile.clearancemore100=Fichier de sortie LOS(clearance>100%)
+mw.menu.jlabel.LOSCalculationAction.withOptimumHeight=Calcul du hauteur optimale de l'antenne
+mw.menu.jlabel.LOSCalculationAction.selectSiteToStudy=Sélectionner site(s) â étudier:
+mw.menu.jlabel.LOSCalculationAction.showOnGIS=Show on GIS
+mw.menu.jlabel.LOSCalculationAction.withLOS=Calcul de LOS 
+mw.menu.jlabel.LOSCalculationAction.OptimumHeightFile=Fichier de sortie pour hauteur optimale de l'antenne
+
+mw.menu.jlabel.AddMultiChannelAction.channel=Canal {0}
+mw.menu.jlabel.AddMultiChannelAction.polarization=Polarisation {0}
+
+mw.menu.jlabel.AFPCalculationAction.chooseFollowingParameters=choisir les param\u00E8tres suivants \: 
+mw.menu.jlabel.AFPCalculationAction.nbOfIterations=Nombre d'it\u00E9rations \: 
+mw.menu.jlabel.AFPCalculationAction.factor=Facteur(%) \: 
+
+mw.menu.jlabel.DefineMCSAction.1itemSelected=1 élément sélectionné
+mw.menu.jlabel.DefineMCSAction.mcsSets=Sets MCS\: 
+mw.menu.jlabel.DefineMCSAction.name=Nom:
+mw.menu.jlabel.DefineMCSAction.channelSpacing=Espacement des canaux:
+mw.menu.jlabel.DefineMCSAction.mhz=MHz
+mw.menu.jlabel.DefineMCSAction.mcss=Modulations
+mw.menu.jlabel.DefineMCSAction.modulation=Modulation:
+mw.menu.jlabel.DefineMCSAction.capacity=Capacité:
+mw.menu.jlabel.DefineMCSAction.spectrumeff=Spectrum eff.:
+mw.menu.jlabel.DefineMCSAction.mbits=Mbit/s
+mw.menu.jlabel.DefineMCSAction.bitshz=bit/s/Hz"
+mw.menu.jlabel.DefineMCSAction.limitUp=Limite vers le haut:
+mw.menu.jlabel.DefineMCSAction.limitDown=Limite vers le bas:
+mw.menu.jlabel.DefineMCSAction.fadingThreshold=Seuil décroissant:
+mw.menu.jlabel.DefineMCSAction.atBER10=sur BER:  10^
+mw.menu.jlabel.DefineMCSAction.dbm=dBm
+mw.menu.jlabel.DefineMCSAction.txUpperLimit=La limite supérieure de Tx :
+mw.menu.jlabel.DefineMCSAction.txLowerLimit=La limite inférieure de TX:
+
+mw.menu.jlabel.GenerateCustomizableReportAction.saveTemplate=Sauvegarder modèle de Rapport
+mw.menu.jlabel.GenerateCustomizableReportAction.newTemplate=Créer modèle de Rapport
+mw.menu.jlabel.GenerateCustomizableReportAction.deleteTemplate=Supprimer modèle de Rapport
+mw.menu.jlabel.GenerateCustomizableReportAction.reportConfiguration=Configuration du Rapport
+mw.menu.jlabel.GenerateCustomizableReportAction.templateReport=Rapport modèle
+
+mw.menu.jlabel.DeleteDOAction.selectDateOfDeletion=Sélectionnez la date de suppression
+
+mw.menu.jlabel.InteractiveRenameAction.valueParam=valeur {0}
+
+mw.menu.jlabel.KPIHopsNumberCalculateAction.availableConcentrationPoints=Les points de concentration disponibles
+mw.menu.jlabel.KPIHopsNumberCalculateAction.selectedConcentrationPoints=les points de concentration sélectionnés
+
+mw.menu.jlabel.KPIHopsNumberRatioCalculateAction.availableConcentrationPoints=Les points de concentration disponibles
+mw.menu.jlabel.KPIHopsNumberRatioCalculateAction.selectedConcentrationPoints=les points de concentration sélectionnés
+
+mw.menu.jlabel.LinkFilterConfigurationAction.results=R\u00E9sultats \: 
+mw.menu.jlabel.LocationFilterConfigurationAction.results=R\u00E9sultats \: 
+
+mw.menu.jlabel.NewAction.downlinkCurve=liaison descendante de la courbe
+mw.menu.jlabel.NewAction.uplinkCurve=Liaison ascendante de la courbe
+
+mw.menu.jlabel.ParityViolationReportAction.parityViolationFile=Fichier de violation de la parité
+
+mw.menu.jlabel.AntennaCfgEditor.latitude=Latitude
+mw.menu.jlabel.AntennaCfgEditor.longitude=Longitude
+
+mw.menu.jlabel.MainMenu.FromDate=A parir de la Date
+mw.menu.jlabel.MainMenu.toDate=A la Date
+mw.menu.jlabel.MainMenu.exportLinks=Exporter ls Liens :
+mw.menu.jlabel.MainMenu.putOnServiceFile=Faire marcher le fichier de service
+mw.menu.jlabel.MainMenu.upgradedFile=Le fichier révisé
+mw.menu.jlabel.MainMenu.deletedFile=Le fichier supprimé
+
+mw.menu.jlabel.UMTSParameterEditor.version=Version
+mw.menu.jlabel.UMTSParameterEditor.chiprate=Taux de  puce
+mw.menu.jlabel.UMTSParameterEditor.shoAlgorithm=Algorithme SHO
+mw.menu.jlabel.UMTSParameterEditor.softUplinkCurve=Courbe montante en pente douce
+mw.menu.jlabel.UMTSParameterEditor.softDownlinkCurve=Courbe descendante en pente douce
+mw.menu.jlabel.UMTSParameterEditor.softerUplinkCurve=Courbe montante en pente plus douce
+mw.menu.jlabel.UMTSParameterEditor.softerDownlinkCurve=Courbe descendante en pente plus douce
+
+mw.menu.jlabel.ChainReliabilityReportDlg.chainReliabilityReport=RAPPORT de fiabilité de la chaîne
+
+mw.menu.jlabel.CsvConfigDlg.rowDelimiter=Délimiteur du Rayon
+mw.menu.jlabel.CsvConfigDlg.colDelimiter=Délimiteur du col
+
+mw.menu.jlabel.CSVTableExportDlg.destinationFile=Le fichier de destination
+mw.menu.jlabel.CSVTableExportDlg.availableColumns=Les colomnes disponibles
+mw.menu.jlabel.CSVTableExportDlg.selectedColumns=Les colomnes sélectionnées
+
+mw.menu.jlabel.DatasetVersionChooser.role=Rôle
+mw.menu.jlabel.DatasetVersionChooser.dataset=L'ensemble de données
+mw.menu.jlabel.DatasetVersionChooser.version=Version
+mw.menu.jlabel.DatasetVersionChooser.cellgroup=Le groupe de cellules
+mw.menu.jlabel.DatasetVersionChooser.connecting=Connecter ...
+
+mw.menu.jlabel.InterferenceDialog.cellGroup=Groupe de cellules \: 
+mw.menu.jlabel.InterferenceDialog.servingCell=cellule de desserte \: 
+mw.menu.jlabel.InterferenceDialog.interfereCell=Cellule brouilleur \: 
+mw.menu.jlabel.InterferenceDialog.fieldStrengthThresholddB=Seuil de l'intensit\u00E9 du champ[dB] \: 
+mw.menu.jlabel.InterferenceDialog.maximumCIdB=Maximum C/I [dB]
+mw.menu.jlabel.InterferenceDialog.interferingCells=Les cellules interf\u00E9rentes \: 
+mw.menu.jlabel.InterferenceDialog.channelNumber=Le nombre de canaux \: 
+
+mw.menu.jlabel.LogonDialog.user=Utilisateur
+mw.menu.jlabel.LogonDialog.password=Mot de passe
+
+mw.menu.jlabel.ManageAreaDialog.freeZones=Les zones franches
+mw.menu.jlabel.ManageAreaDialog.zonesAssociatedTo=Les zones associées au {0}
+
+mw.menu.jlabel.ManageLayerDialog.pleaseSelectTypeOfLayerYouWantToImport=S'il vous plaît sélectionnez le type de couche que vous viulez importer:
+mw.menu.jlabel.ManageLayerDialog.name=Nom\: 
+mw.menu.jlabel.ManageLayerDialog.projection=Projection\: 
+mw.menu.jlabel.ManageLayerDialog.type=Type\: 
+
+mw.menu.jlabel.MoptisCalculationDialog.cellGroup1=le groupe de cellules 1 \: 
+mw.menu.jlabel.MoptisCalculationDialog.cellGroup2=Le groupe de cellules 2 \: 
+
+mw.menu.jlabel.MWXmlImporterPanel.chooseXmlToImport=Choisir un Xml \u00E0 importer      
+mw.menu.jlabel.MWXmlImporterPanel.csvSeparator=S\u00E9parateur CSV \:  
+
+mw.menu.jlabel.NewDialog.pleaseEnterTheNewNameForThe=S'il vous pla\u00EEt entrez le nouveau nom pour le 
+mw.menu.jlabel.NewDialog.new=nouveau
+
+mw.menu.jlabel.PreConfirmDialog.pleaseConfirmYourChangeRequest=S'il vous plaît confirmer votre demande de changement.
+mw.menu.jlabel.PreConfirmDialog.autoCancelWillPerformedIn=Auto annulation sera effectuée dans
+
+mw.menu.jlabel.RasdbDialog.server=Serveur
+mw.menu.jlabel.RasdbDialog.port=Port
+
+mw.menu.jlabel.CellListChooser.selectedCells=Les cellules sélectionnées:
+
+mw.menu.jlabel.FsParameterChooser.fsParameterSet=FS Parameter Set
+mw.menu.jlabel.FsParameterChooser.pleaseChooseParameterSet=<please choose a Parameter Set>
+mw.menu.jlabel.FsParameterChooser.rasterm=Raster [m]
+mw.menu.jlabel.FsParameterChooser.rangeKm=Range [km]
+
+mw.menu.jlabel.GroupChooser.group=Groupe
+
+mw.menu.jlabel.HostFileChooser.hostFile=fichier hôte
+mw.menu.jlabel.HostFileChooser.pleaseChooseHostFile=<S'il vous plaît choisissez le fichier hôte>
+mw.menu.jlabel.HostFileChooser.numberOfProcesses=le Nombre de processus
+
+mw.menu.jlabel.CellEditorFactory.noValidModel.couldntGetHoldOfEditorFor=Pas de modèle valide, ne pouvait pas se procurer de rédacteur en chef pour {0}
+
+mw.menu.jlabel.CompareVersion.activeVersion=Activer la  Version
+mw.menu.jlabel.CompareVersion.compareVersion=Comparer la Version
+mw.menu.jlabel.CompareVersion.workflow=le flux de travail :
+
+mw.menu.jlabel.DialogFrame.ungrouped=Non groupé
+mw.menu.DialogFrame.longitude = Longitude
+mw.menu.DialogFrame.Latitude=Latitude
+mw.menu.DialogFrame.Northing= Direction vers le nord
+mw.menu.DialogFrame.Easting=Directon vers l'est
+
+mw.menu.jlabel.DistributionSetDiagram.service=Service
+mw.menu.jlabel.DistributionSetDiagram.radiolinkType=Type du lien radio
+mw.menu.jlabel.DistributionSetDiagram.userEquipment=Equipement de l'utilisateur
+
+mw.menu.jlabel.JInterferenceRejectionPanel.csvSeparator=S\u00E9parateur CSV\: 
+
+mw.menu.jlabel.TxRxFiltersPanel.rxSelectivity=S\u00E9lectivit\u00E9 Rx 
+mw.menu.jlabel.TxRxFiltersPanel.txSpectrumMask=Masque de spectre TX
+mw.menu.jlabel.TxRxFiltersPanel.editableFilter=Filtre modifiable:
+
+mw.menu.jlabel.AntennaDiagramEditor.plane=Plan\: 
+mw.menu.jlabel.AntennaDiagramEditor.horizontal=Horizontal
+mw.menu.jlabel.AntennaDiagramEditor.vertical=Vertical
+mw.menu.jlabel.AntennaDiagramEditor.separator=Separateur\:  
+
+mw.menu.jlabel.ListEditor.rows0=Rayons : 0
+
+mw.menu.jlabel.MWInterferencePanel.dataset=Ensemble de données
+mw.menu.jlabel.MWInterferencePanel.version=Version
+mw.menu.jlabel.MWInterferencePanel.group=Groupe
+mw.menu.jlabel.MWInterferencePanel.disturbingPath=chemin inquiétant
+mw.menu.jlabel.MWInterferencePanel.radiusKm=Radius [km]
+mw.menu.jlabel.MWInterferencePanel.selectMode=Sélectionnez le mode
+mw.menu.jlabel.MWInterferencePanel.displayOptions=Afficher les options
+mw.menu.jlabel.MWInterferencePanel.disturbedPath=Chemin instable
+mw.menu.jlabel.MWInterferencePanel.interfererSite=Site brouilleur
+
+mw.menu.jlabel.GisPathPanel.pathname=Le nom du chemin
+mw.menu.jlabel.GisPathPanel.linkId=L'ID du Lien
+mw.menu.jlabel.GisPathPanel.status=Statut
+mw.menu.jlabel.GisPathPanel.channelPlan=Le plan des canaux
+mw.menu.jlabel.GisPathPanel.channel=Canal
+mw.menu.jlabel.GisPathPanel.halfband1=Parite1
+mw.menu.jlabel.GisPathPanel.equipment=Equipement
+mw.menu.jlabel.GisPathPanel.powerdBm=Puisance[dBm]
+mw.menu.jlabel.GisPathPanel.antenna=Antenne
+mw.menu.jlabel.GisPathPanel.antennaHeightm=La hauteur de l'antenne [m]
+
+mw.menu.jlabel.LocationPanelProperties.locname=Nom de Loc
+mw.menu.jlabel.LocationPanelProperties.siteIds=L'ID du site
+mw.menu.jlabel.LocationPanelProperties.longitude=Longitude
+
+mw.menu.jlabel.LocationPanelProperties.latitude=Latitude
+mw.menu.jlabel.LocationPanelProperties.altitude=Hauteur
+mw.menu.jlabel.LocationPanelProperties.zone=Zone
+
+mw.menu.jlabel.MWAntennaFeederPanel.node1=Noeu 1
+mw.menu.jlabel.MWAntennaFeederPanel.structureHeightm=La hauteur de la structure [m]
+mw.menu.jlabel.MWAntennaFeederPanel.antenna=Antenne
+mw.menu.jlabel.MWAntennaFeederPanel.antenna2=Antenne 2
+mw.menu.jlabel.MWAntennaFeederPanel.antenna2Heightm=La hauteur de l'antenne 2 [m]
+mw.menu.jlabel.MWAntennaFeederPanel.antenna2Tilt=Azimut de l'antenne 2
+mw.menu.jlabel.MWAntennaFeederPanel.antennaAzimuth=Azimut de l'antenne
+mw.menu.jlabel.MWAntennaFeederPanel.antennaTiltAzimut de l'antenne
+mw.menu.jlabel.MWAntennaFeederPanel.antennaSplitter=répartiteur d'antenne
+mw.menu.jlabel.MWAntennaFeederPanel.feeder1=Canal d'amenée1
+mw.menu.jlabel.MWAntennaFeederPanel.feeder1Lengthm=La longueur du canal d'amenée 1 [m]
+mw.menu.jlabel.MWAntennaFeederPanel.feeder2=Cnal d'amenée 2
+mw.menu.jlabel.MWAntennaFeederPanel.feeder2Lengthm=La longueur du canal d'amenée 2 [m]
+mw.menu.jlabel.MWAntennaFeederPanel.feeder3=Canal d'amenée 3
+mw.menu.jlabel.MWAntennaFeederPanel.feeder3Lengthm=La longueur du canal d'amenée 3 [m]
+mw.menu.jlabel.MWAntennaFeederPanel.node2=Noeud 2
+mw.menu.jlabel.MWAntennaFeederPanel.antennaHeightm=La hauteur de l'antenne [m]
+
+mw.menu.jlabel.MWAntennaFeederPanel.antennaGain1=Antenna Gain A [dBi]
+mw.menu.jlabel.MWAntennaFeederPanel.antennaGain2=Antenna Gain B [dBi]
+
+
+mw.menu.jlabel.MWAntennaFeederPanel.antennaDiameter1=Diametre Antenne 1
+mw.menu.jlabel.MWAntennaFeederPanel.antennaDiameter2=Diametre Antenne 2
+
+mw.menu.jlabel.MWChannelRankingPanel.radiuskm=Radius [km]
+
+mw.menu.jlabel.MWCommonPanel.pathname=Le nom du chemin
+mw.menu.jlabel.MWCommonPanel.linkId=L'ID du lien
+mw.menu.jlabel.MWCommonPanel.status=Statut
+mw.menu.jlabel.MWCommonPanel.pathtype=Le type du chemin
+mw.menu.jlabel.MWCommonPanel.planner=planificateur
+mw.menu.jlabel.MWCommonPanel.halfband1=Parite1
+mw.menu.jlabel.MWCommonPanel.channelPlan=Plan des canaux
+mw.menu.jlabel.MWCommonPanel.DiversityChannel=La diversité des canaux
+mw.menu.jlabel.MWCommonPanel.polarization=Polarisation
+mw.menu.jlabel.MWCommonPanel.comment=Commnentaire
+mw.menu.jlabel.MWCommonPanel.pathSettings=Path Settings
+mw.menu.jlabel.MWCommonPanel.OfcomLicense=Licence Ofcom
+mw.menu.jlabel.MWCommonPanel.changedBy=Changé Par
+
+mw.menu.jlabel.MWDiversityPanel.node1=Noeud 1
+mw.menu.jlabel.MWDiversityPanel.node2=Noeud 2
+mw.menu.jlabel.MWDiversityPanel.diversityAntenna=La diversité d'antennes
+mw.menu.jlabel.MWDiversityPanel.antennaHeightm=La hauteur de l'antenne [m]
+mw.menu.jlabel.MWDiversityPanel.diversityFeeder=La diversit\u00E9 du canal d'amen\u00E9e 
+mw.menu.jlabel.MWDiversityPanel.feederLengthm=La longueur du canal d'amenée  [m]
+mw.menu.jlabel.MWDiversityPanel.pleaseSelectOptimumHeightOfDiversityAntennaAtBothSites=S'il vous plaît sélectionnez la hauteur optimale de la diversité d'antennes sur les deux sites:
+mw.menu.jlabel.MWDiversityPanel.locname=Nom du Loc
+mw.menu.jlabel.MWDiversityPanel.reflectionPointatkmFrom=Point de réflexion à{0} km de {1}
+
+mw.menu.jlabel.MWHSBPanel.node1=Noeud 1
+mw.menu.jlabel.MWHSBPanel.node2=Noeud 2
+mw.menu.jlabel.MWHSBPanel.protectionAntenna=L'antenne de protection
+mw.menu.jlabel.MWHSBPanel.antennaHeightm=La hauteur de l'antenne m]
+mw.menu.jlabel.MWHSBPanel.protectionFeeder=canal d'amenée de protection
+mw.menu.jlabel.MWHSBPanel.feederlengthm=La longueur du canal d'amenée [m]
+
+mw.menu.jlabel.MWPathBudgetPanel.node1=Noeud 1
+mw.menu.jlabel.MWPathBudgetPanel.node2=Noeud 2
+mw.menu.jlabel.MWPathBudgetPanel.totalPathLengthkm=La longueur totale du chemin [km]
+mw.menu.jlabel.MWPathBudgetPanel.totalBeamPathLengthkm=Total Beam Path Length [km]
+mw.menu.jlabel.MWPathBudgetPanel.elevationAngle=Angle d'\u00E9l\u00E9vation[\u00B0] align\u00E9
+mw.menu.jlabel.MWPathBudgetPanel.azimuthu00B0=Azimut [\u00B0]
+mw.menu.jlabel.MWPathBudgetPanel.totalAntennaGaindN=Le total gain d'antenne  [dB]
+mw.menu.jlabel.MWPathBudgetPanel.repeaterGaindB=Gain d'antenne [dB]
+mw.menu.jlabel.MWPathBudgetPanel.totalWaveGuideLossdB=Perte totale de guide d'ondes [dB]
+mw.menu.jlabel.MWPathBudgetPanel.rxInputLevelHSBdBm=Rx Input Level (HSB) [dBm]
+mw.menu.jlabel.MWPathBudgetPanel.rxInputLevelSDdBm=Rx Input Level (SD) [dBm]
+mw.menu.jlabel.MWPathBudgetPanel.freespaseLossdB=Perte d'espace libre [dB]
+mw.menu.jlabel.MWPathBudgetPanel.atmosphericLossdB=Perte atmosphérique [dB]
+mw.menu.jlabel.MWPathBudgetPanel.netPathLossdB=Perte nette  du chemin[dB]
+mw.menu.jlabel.MWPathBudgetPanel.rxInputLeveldBm=Niveau d'entrée Rx [dBm]
+mw.menu.jlabel.MWPathBudgetPanel.fadeMarginHighBERdB=Marge de disparition (Haut BER) [dB]
+mw.menu.jlabel.MWPathBudgetPanel.fadeMarginLowBERdB=Marge de disparition (bas BER) [dB]
+mw.menu.jlabel.MWPathBudgetPanel.effectiveMArginHighBERdB=Marge efficace (Haut BER) [dB]
+mw.menu.jlabel.MWPathBudgetPanel.effectiveMArginLowBERdB=Marge efficace (bas BER) [dB]
+mw.menu.jlabel.MWPathBudgetPanel.degradationdB=Seuil Dégradation [dB]
+mw.menu.jlabel.MWPathBudgetPanel.degradationdN=( Basé sur la dernière analyse d'interférence )
+mw.menu.jlabel.MWPathBudgetPanel.generate=Générer
+mw.menu.jlabel.MWPathBudgetPanel.report=le rapport
+
+mw.menu.jlabel.MWPathOverviewPanel.radiuskm=Radius [km]
+
+mw.menu.jlabel.MWPathPanel.configured=Configured
+mw.menu.jlabel.MWPathPanel.notConfigured=Not Configured
+mw.menu.jlabel.MWPathPanel.configuredMw=Configured MW
+mw.menu.jlabel.MWPathPanel.configuredCapacity=Configured Capacity
+mw.menu.jlabel.MWPathPanel.configuration=Configuration
+mw.menu.jlabel.MWPathPanel.terraintype=Le type du terrain
+mw.menu.jlabel.MWPathPanel.rainintensitymmh=L'intensité ed la pluie[mm/h]
+mw.menu.jlabel.MWPathPanel.branchingAttenuationdb=Atténuation de branchement [dB]
+mw.menu.jlabel.MWPathPanel.capacity=Capacité [MBits/sec]
+mw.menu.jlabel.MWPathPanel.e1capacity=Capacité [E1]
+mw.menu.jlabel.MWPathPanel.maxe1capacity=Max Capacité [E1]
+mw.menu.jlabel.MWPathPanel.stm1capacity=Capacité [STM1]
+mw.menu.jlabel.MWPathPanel.technology=Technologie
+mw.menu.jlabel.MWPathPanel.obstructionLossdB=Perte de l'obstruction [dB]
+mw.menu.jlabel.MWPathPanel.planningObjectives=Les objectifs de la planification
+mw.menu.jlabel.MWPathPanel.pathPortion=Partie du trajet
+mw.menu.jlabel.MWPathPanel.status=Statut
+mw.menu.jlabel.MWPathPanel.elementID=L'ID de l'élément
+mw.menu.jlabel.MWPathPanel.elementType=Le type de l'élément
+mw.menu.jlabel.MWPathPanel.putOnService=Mettre en service sur (yyyy-MM-dd)
+mw.menu.jlabel.MWPathPanel.upgradedOn=mis à niveau sur(yyyy-MM-dd)
+mw.menu.jlabel.MWPathPanel.RBERContribution=Contribution de RBER  [%]
+mw.menu.jlabel.MWPathPanel.unavailabilityContribution=Contribution d'indisponibilité[%]
+mw.menu.jlabel.MWPathPanel.algorithm=Method De Calcule \:  
+mw.menu.jlabel.MWPathPanel.k-factor=K-Facteur \: 
+mw.menu.jlabel.MWPathPanel.rainIntensity=L'intensit\u00E9 de la pluie \: 
+mw.menu.jlabel.MWPathPanel.norm=Norme \: 
+
+mw.menu.jlabel.MWReflectionAnalysisPanel.valueMin=La valeur minimale \: 
+mw.menu.jlabel.MWReflectionAnalysisPanel.valueMax=La valeur maximale \: 
+
+mw.menu.jlabel.MWRepeaterPanel.repeaterLocation=La localisation du répéteur
+mw.menu.jlabel.MWRepeaterPanel.repeaterSiteId=L'ID du Site du Site du répéteur
+mw.menu.jlabel.MWRepeaterPanel.longitude=Longitude
+mw.menu.jlabel.MWRepeaterPanel.latitude=Latitude
+mw.menu.jlabel.MWRepeaterPanel.altitudem=Hauteur [m]
+mw.menu.jlabel.MWRepeaterPanel.antennaTowards1=Antenne envers 1
+mw.menu.jlabel.MWRepeaterPanel.antennaHeightm=La hauteur de l'antenne [m]
+mw.menu.jlabel.MWRepeaterPanel.antennaTowards2=Antenne envers 2
+mw.menu.jlabel.MWRepeaterPanel.reflectorPlane=plan réflecteur
+mw.menu.jlabel.MWRepeaterPanel.planeHeightm=La hauteur du plan [m]
+
+mw.menu.jlabel.MWSectorEquipmentEditor.equipment=Equipement
+mw.menu.jlabel.MWSectorEquipmentEditor.powerdBm=Puissance [dBm]
+
+mw.menu.jlabel.MWSectorPanel.channelPlan=Plan des canaux
+mw.menu.jlabel.MWSectorPanel.parity=Parité
+mw.menu.jlabel.MWSectorPanel.channel=canal
+mw.menu.jlabel.MWSectorPanel.polarization=Polarisation
+mw.menu.jlabel.MWSectorPanel.equipment=Equipement
+mw.menu.jlabel.MWSectorPanel.powerdBm=puissance [dBm]
+mw.menu.jlabel.MWSectorPanel.powerRangedBm=Gamme de puissance [dBm]
+mw.menu.jlabel.MWSectorPanel.antenna=Antenne
+mw.menu.jlabel.MWSectorPanel.azimuthAngle=L'Angle Azimut
+mw.menu.jlabel.MWSectorPanel.tiltAngle=L'Angle d'inclinaison
+
+mw.menu.jlabel.MWSitePanel.location1=Localisation 1
+mw.menu.jlabel.MWSitePanel.hubStation=Station de Hub
+mw.menu.jlabel.MWSitePanel.siteId1=L'ID du Site 1
+mw.menu.jlabel.MWSitePanel.sectorId=L'ID du secteur
+mw.menu.jlabel.MWSitePanel.latitude=Latitude
+mw.menu.jlabel.MWSitePanel.equipment=Equipement
+mw.menu.jlabel.MWSitePanel.minimumMCS=Minimum MCS
+mw.menu.jlabel.MWSitePanel.powerdBm=Puissance Tramsmette [dBm]
+mw.menu.jlabel.MWSitePanel.tRAnAvObjective=Target Annual Availability Objective 
+mw.menu.jlabel.MWSitePanel.powerRangedBm=Gammes de puissance [dBm]
+mw.menu.jlabel.MWSitePanel.atpcPowerRangedB=gamme  ATPC  [dB]
+mw.menu.jlabel.MWSitePanel.atpcPower=Puissance ATPC [dBm]
+mw.menu.jlabel.MWSitePanel.altitudem=Hauteur [m]
+mw.menu.jlabel.MWSitePanel.txLossdB=Perte Tx [dB]
+mw.menu.jlabel.MWSitePanel.rxLossdB=Perte Rx  [dB]
+mw.menu.jlabel.MWSitePanel.location2=Localisation 2
+mw.menu.jlabel.MWSitePanel.remoteTerminal=Remote Terminal
+mw.menu.jlabel.MWSitePanel.siteId2=L'ID du Site  2
+
+mw.menu.jlabel.PathPanelProperties.pathname=Le nom du chemin
+mw.menu.jlabel.PathPanelProperties.linkId=L'ID du lien
+mw.menu.jlabel.PathPanelProperties.pathtype=Le type du chemin
+mw.menu.jlabel.PathPanelProperties.location1=Localisation1
+mw.menu.jlabel.PathPanelProperties.location2=Localisation2
+mw.menu.jlabel.PathPanelProperties.chanplan=Le plan des canaux
+mw.menu.jlabel.PathPanelProperties.channel=Canal
+mw.menu.jlabel.PathPanelProperties.haldband=Demi-bande
+mw.menu.jlabel.PathPanelProperties.polarization=Polarisation
+mw.menu.jlabel.PathPanelProperties.equipment=Equipement
+mw.menu.jlabel.PathPanelProperties.power=Puissance
+mw.menu.jlabel.PathPanelProperties.antenna1=Antenne1
+mw.menu.jlabel.PathPanelProperties.antennaHeight1m=La hauteur de l'antenne1 [m]
+mw.menu.jlabel.PathPanelProperties.antenna2=Antenne2
+mw.menu.jlabel.PathPanelProperties.antennaHeight2m=La hauteur de l'antenne2 [m]
+
+mw.menu.jlabel.SectorPanelProperties.pathname=Le nom du chemin
+mw.menu.jlabel.SectorPanelProperties.linkId=L'ID du Lien
+mw.menu.jlabel.SectorPanelProperties.chanplan=Le plan des canaux
+mw.menu.jlabel.SectorPanelProperties.channel=Canal
+mw.menu.jlabel.SectorPanelProperties.haldband=Demi-bande
+mw.menu.jlabel.SectorPanelProperties.equipment=Equipement
+mw.menu.jlabel.SectorPanelProperties.power=Puissance
+mw.menu.jlabel.SectorPanelProperties.antenna=Antenne
+mw.menu.jlabel.SectorPanelProperties.antennaHeightm=La hauteur de l'antenne [m]
+mw.menu.jlabel.SectorPanelProperties.azimuthAngle=L'Angle Azimuth 
+mw.menu.jlabel.SectorPanelProperties.tiltAngle=L'Angle d'inclinaison
+
+mw.menu.jlabel.Renderer.noColumnDefinitionFor=Aucune définition de colomne pour: {0}
+
+mw.menu.jlabel.MWGeoFrameProjectionCalculator.source=Source \: 
+mw.menu.jlabel.MWGeoFrameProjectionCalculator.destination=Destination \: 
+
+mw.menu.jlabel.MWProfileDialogPanel.heightIntervalsm=les intervalles de la hauteur [m] \: 
+mw.menu.jlabel.MWProfileDialogPanel.distanceIntervalsm=Les intervalles de distance
+mw.menu.jlabel.MWProfileDialogPanel.freqGHz=Fr\u00E9uence[GHz]\: 
+mw.menu.jlabel.MWProfileDialogPanel.kFactor=K-Facteur\: 
+mw.menu.jlabel.MWProfileDialogPanel.fresnel=Fresnel\: 
+mw.menu.jlabel.MWProfileDialogPanel.maxAltitudem=La hauteur maximale [m]:
+mw.menu.jlabel.MWProfileDialogPanel.minAltitudem=La hauteur minimale[m]:
+mw.menu.jlabel.MWProfileDialogPanel.distancem=Distance
+mw.menu.jlabel.MWProfileDialogPanel.earthBuldge=Max Earth Bulge [m]:
+mw.menu.jlabel.MWProfileDialogPanel.altitudem=Hauteur [m]:
+mw.menu.jlabel.MWProfileDialogPanel.azimuth=Azimut:
+
+mw.menu.jlabel.CAPLayerHelper.cellGroupandResolution=Le groupe de cellules et la résolution:
+
+mw.menu.jlabel.CoverageDBLayerHelper.cellGroupandResolution=Le groupe de cellules et la résolution:
+mw.menu.jlabel.CoverageDBLayerHelper.layerMode=Le mode de couches
+
+mw.menu.jlabel.FS_BS_PropertyPanel.thresholddBm=Seuil[dBm] \: 
+
+mw.menu.jlabel.UMTSLayerHelper.resultSet=L'enemble de résultats:
+mw.menu.jlabel.UMTSLayerHelper.algorithm=Algorithme\: 
+mw.menu.jlabel.UMTSLayerHelper.ecIoThresholddB=Ec/Io Seuil [dB]:
+mw.menu.jlabel.UMTSLayerHelper.pathlossLimitdB=L limite de perte de trajet [dB]:
+mw.menu.jlabel.UMTSLayerHelper.minCoverageProb=Min. Prob de couverture. [%]:
+mw.menu.jlabel.UMTSLayerHelper.service=Service:
+mw.menu.jlabel.UMTSLayerHelper.radioLinkType=Type du lien du Radio:
+mw.menu.jlabel.UMTSLayerHelper.userEquipment=L'équipement de l'utilisateur:
+
+mw.menu.jlabelwithbutton.MWAntennaFeederPanel.antennaHeightm=La hauteur de l'antenne [m]
+mw.menu.jlabelwithbutton.MWAntennaFeederPanel.optimizeAntennaHeigh=Optimiser l'la hauteur de l'antenne
+mw.menu.jlabelwithbutton.MWCommonPanel.channel=Canal
+mw.menu.jlabelwithbutton.MWCommonPanel.addMultiChannel=Ajouter Multi-Channel
+mw.menu.jlabelwithbutton.MWDiversityPanel.antennaHeightm=La hauteur de l'antenne [m]
+mw.menu.jlabelwithbutton.MWDiversityPanel.optimizeDiversityAntennaHeight=Optimiser la hauteur d'antenne de diversité
+mw.menu.jlabelwithbutton.MWSectorPanel.antennaHeightm=La hauteur de l'antenne[m]
+mw.menu.jlabelwithbutton.MWSectorPanel.optimizeAntennaHeight=Optimiser la hauteur de l'antenne
+mw.menu.jlabelwithbutton.MWSitePanel.longitude=Longitude
+mw.menu.jlabelwithbutton.MWSitePanel.getCoordinateFromMap=Obtenir des coordonnées de la Carte
+mw.menu.jlabelwithbutton.MWSitePanel.Easting = Direction vers l'est
+mw.menu.jlabelwithbutton.MWSitePanel.Northing = Direction vers le nord
+mw.menu.jlabelwithbutton.MWSitePanel.optimizeTxPower=Optimiser la puissance de l'émetteur
+mw.menu.jlabelwithbutton.MWSitePanel.calculateAtpc=Calculer ATPC
+
+mw.menu.addItem.TransactionReportDialog.problemOccuredWith=Un problème s'est produit avec
+mw.menu.addItem.TransactionReportDialog.maybeBecause=peut être parce que
+mw.menu.addItem.TransactionReportDialog.objectsUpdated=les objets mis à jour
+mw.menu.addItem.TransactionReportDialog.objectsCouldNotBeUpdated=Objets doivent être mis à jour
+mw.menu.addItem.TransactionReportDialog.objectsDeleted=Objets supprimés
+mw.menu.addItem.TransactionReportDialog.objectsCouldnotBeDeleted=Les objets ne peuvent pas être supprimés
+mw.menu.addItem.TransactionReportDialog.objectsCreated=Les objet crées
+mw.menu.addItem.TransactionReportDialog.objectsCouldnotBeCreated=Les objets ne peuvent pas être crées
+mw.menu.addItem.TransactionReportDialog.dependentObjectsChanged=Les objets dépendants ont changé
+mw.menu.addItem.TransactionReportDialog.furtherDetails=Détails supplémentaires
+
+mw.menu.addItem.NewCellgroupDialog.nameOfTheCellGroup=Non du groupe des cellules
+mw.menu.addItem.NewCellgroupDialog.nameOfThePathGroup=Nom du groupe des chemins
+mw.menu.addItem.NewCellgroupDialog.nameOfTheGroup=Nom du groupe
+mw.menu.addItem.NewCellgroupDialog.comment=Commentaire
+
+mw.menu.addItem.DistributionSetDiagram.ErrorDialog.couldntSaveActualDistributionSet=Impossible d'enregistrer un ensemble répartition réelle
+mw.menu.addItem.RenameTask.ErrorDialog.renameFailed=l'opération de renommer n'a pas réussi
+mw.menu.addItem.ErrorDialog.autoRollbackWillPerformedIn={0}Rollback automatique sera effectué dans
+
+mw.menu.addItem.CopyAddDialog.nameOfTheNew=Nom du nouveau {0}
+mw.menu.addItem.CopyAddDialog.withObjects=Avec objets
+
+mw.menu.addItem.AddFieldStrengthRasterDialog.scaleTo=L'échelle de
+mw.menu.addItem.AddFieldStrengthRasterDialog.thresholdParam=Seuil [{0}]
+mw.menu.addItem.AddFieldStrengthRasterDialog.frequencyMHz=Fréquence [MHz]
+
+mw.menu.addItem.ConfirmDialog.problemOccuredWith=Un problème s'est produit avec
+mw.menu.addItem.ConfirmDialog.maybeBecause=peut être parce que
+mw.menu.addItem.ConfirmDialog.objectsWhichWillBeUpdated=Les objets qui seront mis à jour
+mw.menu.addItem.ConfirmDialog.objectsWhichCouldnotBeUpdated=Les objets qui n'ont pas pu être mis à jour
+mw.menu.addItem.ConfirmDialog.objectsWhichWillBeDeleted=Les objets qui seront supprimés
+mw.menu.addItem.ConfirmDialog.objectsWhichCouldnotBeDeleted=Les objets qui n'ont pas pu être supprimés
+mw.menu.addItem.ConfirmDialog.objectsWhichWillBeCreated=Les objets qui seront crées
+mw.menu.addItem.ConfirmDialog.objectsWhichCouldnotBeCreated=Les objets qui n'ont pas pu être créés
+mw.menu.addItem.ConfirmDialog.dependentObjectsWhichWillBeChanged=Les objets dépendants qui seront changés
+mw.menu.addItem.ConfirmDialog.autoRollBackWillPerformedIn=Un Rollback automatique sera effectué dans
+mw.menu.addItem.ConfirmDialog.furtherDetails=Détails supplémentaires
+
+mw.menu.addItem.TxRxFiltersPanel.rxSelectivity=s\u00E9lectivit\u00E9 Rx 
+mw.menu.addItem.TxRxFiltersPanel.txSpectrumMask=Masque de spectre Tx
+
+mw.menu.jbutton.CalcUMTSPowerEquilibrium.new=Nouveau...
+mw.menu.jbutton.CalcUMTSPowerEquilibrium.edit=Modifier...
+
+mw.menu.jbutton.LOSCalculationAction.generateLosFile=Générer le rapport LOS
+mw.menu.jbutton.LOSCalculationAction.commitLosFile=Commettre Task
+
+mw.menu.jbutton.DefineMCSAction.new=Nouveau
+mw.menu.jbutton.DefineMCSAction.save=Enregistrer 
+mw.menu.jbutton.DefineMCSAction.delete=Supprimer
+mw.menu.jbutton.DefineMCSAction.close=Fermer
+
+mw.menu.jbutton.DeletedLinksReportAction.deleteSelectedRows=Suprimer les rapports sélectionnés
+mw.menu.jbutton.DeletedLinksReportAction.saveChanges=Enregistrer les modifications
+
+mw.menu.jbutton.InteractiveRenameAction.saveRename=Sauvegarder le nouveau nom
+mw.menu.jbutton.InteractiveRenameAction.cancel=Annuler
+
+mw.menu.jbutton.ParityViolationReportAction.generateParityViolationReport=Générer le rapport de violation de la parité
+
+mw.menu.jbutton.AntennaCfgEditor.takeCoordinatesFromParent=Prendre les coordonnées du parent
+
+mw.menu.jbutton.JExceptionHandler.details=Détails...
+
+mw.menu.jbutton.WorkareaGenerator.generateWorkareaFile=Générer le fichier du zone de travail
+mw.menu.jbutton.WorkareaGenerator.addLayerGroup=Ajouter un groupe de couches
+mw.menu.jbutton.WorkareaGenerator.removeLayerGroup=Enlever un groupe de couches
+
+mw.menu.jbutton.SearchDlg.search=Rechercher
+mw.menu.jbutton.SearchDlg.cancel=Annuler
+
+mw.menu.jbutton.InterferenceDialog.select=Sélectionner
+mw.menu.jbutton.InterferenceDialog.add=Ajouter
+mw.menu.jbutton.InterferenceDialog.remove=Supprimer
+mw.menu.jbutton.InterferenceDialog.removeAll=Supprimer tout
+
+mw.menu.jbutton.ManageAreaDialog.return=Retourner
+mw.menu.jbutton.ManageAreaDialog.action.add=ajouter
+mw.menu.jbutton.ManageAreaDialog.action.update=Mettre à jour
+mw.menu.jbutton.ManageAreaDialog.delete=Supprimer
+mw.menu.jbutton.ManageAreaDialog.add=Ajouter>>
+mw.menu.jbutton.ManageAreaDialog.addAll=Ajouter tout >>
+mw.menu.jbutton.ManageAreaDialog.remove=Supprimer <<
+mw.menu.jbutton.ManageAreaDialog.removeAll=Supprimer tout <<
+
+mw.menu.jbutton.MoptisCalculationDialog.calculate=Calculer
+mw.menu.jbutton.MoptisCalculationDialog.cancel=Annuler
+
+mw.menu.jbutton.MWDatePicker.previous=<< Précédent
+mw.menu.jbutton.MWDatePicker.next=Suivant >>
+
+mw.menu.jbutton.MWXmlImporterPanel.execute=Ex\u00E9cuter 
+mw.menu.jbutton.MWXmlImporterPanel.close=Fermer
+mw.menu.jbutton.MWXmlImporterPanel.analyse=Analyser
+
+mw.menu.jbutton.NewDialog.create=Créer
+mw.menu.jbutton.NewDialog.cancel=Annuler
+
+mw.menu.jbutton.CellListChooser.addCells=Ajouter des cellules ...
+mw.menu.jbutton.CellListChooser.addRepeater=Ajouter répéteur ...
+mw.menu.jbutton.CellListChooser.remove=Supprimer
+mw.menu.jbutton.CellListChooser.removeAll=Supprimer tout
+
+mw.menu.jbutton.HostFileChooser.editFile=Modifier le fichier
+
+mw.menu.jbutton.DistributionSetDiagram.assignRootSetMember=Attribuer un Membre de Root Set
+
+mw.menu.jbutton.JInterferenceRejectionPanel.calculateIRF=Calculer IRF
+mw.menu.jbutton.JInterferenceRejectionPanel.toolTipText.calculateIRFData=Calculer les donn\u00E9es IRF 
+mw.menu.jbutton.JInterferenceRejectionPanel.calculateAllIRF=Calculer tous IRF
+mw.menu.jbutton.JInterferenceRejectionPanel.toolTipText.calculateAllIRFData=Calculer toutes les donn\u00E9es IRF 
+mw.menu.jbutton.JInterferenceRejectionPanel.selectVictim=Select victim equipment
+mw.menu.jbutton.JInterferenceRejectionPanel.alert=Alert
+mw.menu.jbutton.JInterferenceRejectionPanel.chooseMode=Please choose IRF Calculation mode
+
+mw.menu.jbutton.MWChannelRankingPanel.calculate=Calculer
+
+mw.menu.jbutton.MWInterferencePanel.calculateInterference=Calculer l'interférence
+mw.menu.jbutton.MWInterferencePanel.networkOptimization=L'optimisation du réseau
+mw.menu.jbutton.MWInterferencePanel.get=Get
+mw.menu.jbutton.MWInterferencePanel.exportHighDegradation=Exporter la haute dégradation
+mw.menu.jbutton.MWInterferencePanel.toolTipText.exportPathsWithHighDegradation=Exporter les chemins d'une haute dégradation
+mw.menu.jbutton.MWInterferencePanel.toolTipText.exportInterferenceResults=Exporter les résultats de l'interférence
+
+mw.menu.jbutton.MWPathOverviewPanel.calculate=Calculer
+
+mw.menu.jbutton.MWPathPanel.knifeEdge=Loss Calculation 
+
+mw.menu.jbutton.MWReflectionAnalysisPanel.draw=Tracer
+mw.menu.jbutton.MWReflectionAnalysisPanel.range=Ranger
+
+mw.menu.jbutton.MWGeoFrameProjectionCalculator.newPoint=Nouveau Point
+mw.menu.jbutton.MWGeoFrameProjectionCalculator.mapWindowPoint=Map Window Point
+mw.menu.jbutton.MWGeoFrameProjectionCalculator.importPoints=Importer Point(s)
+mw.menu.jbutton.MWGeoFrameProjectionCalculator.exportPoints=Exporter Point(s)
+mw.menu.jbutton.MWGeoFrameProjectionCalculator.removePoints=Supprimer Point(s)
+
+mw.menu.jbutton.CAPLayerChooser.chooseCells=Choisir des cellules
+
+mw.menu.jbutton.FS_BS_PropertyPanel.add=Ajouter
+mw.menu.jbutton.FS_BS_PropertyPanel.remove=Supprimer
+mw.menu.jbutton.FS_BS_PropertyPanel.removeAll=Supprimer tout
+
+mw.menu.jbutton.DialogButtonPane.ok=Ok
+mw.menu.jbutton.DialogButtonPane.cancel=Annuler
+mw.menu.jbutton.DialogButtonPane.apply=Appliquer
+
+mw.menu.jcheckbox.AntennaCfgEditor.manualCoordinates=Coordonnées manuelles
+
+mw.menu.jcheckbox.MainMenu.putOnServiceBetween=mis en service entre
+mw.menu.jcheckbox.MainMenu.upgradeBetween=Mis à jour entre
+mw.menu.jcheckbox.MainMenu.deletedBetween=Supprimé entre
+
+mw.menu.jcheckbox.CsvConfigDlg.useQuotes=utiliser les guillemets
+
+mw.menu.jcheckbox.FsParameterChooser.recalculateAll=Recalculer tout
+mw.menu.jcheckbox.FsParameterChooser.overwriteSpecialParameterSet=Ecraser une série spéciale de paramètres
+
+mw.menu.jcheckbox.AntennaDiagramEditor.minValue=La valeur minimale:
+mw.menu.jcheckbox.AntennaDiagramEditor.showAxisValues=Afficher les valeurs Axis
+
+mw.menu.jcheckbox.MWChannelRankingPanel.rxThresholdInterference=Seuil/Interf\u00E9rence Rx 
+
+mw.menu.jcheckbox.MWInterferencePanel.worstInterferer=Le pire brouilleur
+mw.menu.jcheckbox.MWInterferencePanel.margin=Marge <
+mw.menu.jcheckbox.MWInterferencePanel.withObstructionLoss=Avec une perte de l'obstruction
+mw.menu.jcheckbox.MWInterferencePanel.rxThresholdInterference=Seuil/Interf\u00E9rence Rx 
+mw.menu.jcheckbox.MWInterferencePanel.channel=Channel
+mw.menu.jcheckbox.MWInterferencePanel.bandwidth=Bandwidth
+mw.menu.jcheckbox.MWInterferencePanel.frequency=Frequency
+mw.menu.jcheckbox.MWInterferencePanel.polarisation=Polarisation
+mw.menu.jcheckbox.MWInterferencePanel.channelPlan=ChannelPlan
+
+mw.menu.jcheckbox.MWPathOverviewPanel.rxThresholdInterference=Rx Threshold/Interference
+
+mw.menu.jcheckbox.MWRepeaterPanel.changePolarisation=Changer la Polarisation
+
+mw.menu.jcheckbox.CurveDiagramEditor.interpolation=Interpolation \: 
+mw.menu.jcheckbox.CurveDiagramEditor.showAxisValues=Afficher les valeurs Axis
+
+mw.menu.jcheckbox.MWProfileDialogPanel.autoInterval=Intervalle automatique
+
+mw.menu.setDialogTitle.pleaseSelectFileTowriteOrWriteNameForFileToCreate=S'il vous plaît sélectionnez un fichier à écrire ou écrire un nom pour le fichier à créer
+mw.menu.setDialogTitle.MWGeoFrameProjectionCalculator.pleaseSelectFileToReadPointsFromIt= S'il vous plaît sélectionnez le fichier à partir duquel vous lisez les Points
+mw.menu.setDialogTitle.pleaseSelectFileToReadFromIt=S'il vous plaît sélectionnez un fichier duquel vous lisez
+mw.menu.setDialogTitle.ImporterReflectorCSV.pleaseSelectFileToReadReflectorsFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les réflecteurs
+mw.menu.setDialogTitle.ImporterPath.pleaseSelectFileToReadPathsFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les chemins
+mw.menu.setDialogTitle.ImporterLocation.pleaseSelectFileToReadLocationsFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les localisations
+mw.menu.setDialogTitle.ImporterFeederCSV.pleaseSelectFileToReadFeedersFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les canaux d'amenée
+mw.menu.setDialogTitle.ImporterEquipmentRAF.pleaseSelectFilesToReadEquipmentsFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les équipements
+mw.menu.setDialogTitle.ImporterEquipmentCSV.pleaseSelectFileToReadEquipmentsFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les équipements
+mw.menu.setDialogTitle.ImporterChanPlanCSV.pleaseSelectFileToReadChannelPlansFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez le plan des canaux
+mw.menu.setDialogTitle.ImporterAntennaSplitter.pleaseSelectFileToReadAntennaSplittersFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les séparteurs de l'antenne
+mw.menu.setDialogTitle.ImporterAntennaSF.pleaseSelectFilesToReadAntennasFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez l'antenne
+mw.menu.setDialogTitle.ImporterAntennaCSV.pleaseSelectFileToReadAntennasFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les antennes
+mw.menu.setDialogTitle.ImporterAddtionalSitelInfo.pleaseSelectFileToReadAdditionalSiteInfoFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les informations supplémenataires des Sites
+mw.menu.setDialogTitle.ImporterAddtionalInfo.pleaseSelectFileToReadAdditionalLinkInfoFromIt=S'il vous plaît sélectionnez un fichier duquel vous lizez les informations supplémenataires des Sites
+mw.menu.getDisplayName.LOSCalculationAction.calculatingLOS=Calculer LOS
+mw.menu.getDisplayName.AFPCalculationAction.noChannelsToSave=Pas de canaux à enregistrer
+mw.menu.getDisplayName.CommitNPSDOAction.saveToNPS=Enregistrer à NPS
+mw.menu.getDisplayName.CopyNodeAction.copyNode=Copier Noeud
+mw.menu.getDisplayName.DeleteDOAction.delete=Supprimer
+mw.menu.getDisplayName.KPIAvailabilityExporter.exportingLowAvailability=Exportation de la basse disponibilité
+mw.menu.getDisplayName.KPIExporterAction.exportingthe10worstlinks=Exporter les 10 pires liens
+mw.menu.getDisplayName.KPINearestNodeExporterAction.calculatingNearestNodeForAllSitesInNetwork=Calculer le noeud le plus proche por tous les sites dans le réseau
+mw.menu.getDisplayName.KPISwapAnalysisAction.swapAnalysisForAllHuwaeiLinksInNetwork=L'analyse Swap pour tous les liens  Huwaei dans le réseau
+mw.menu.getDisplayName.KPISwapAnalysisAction.exportingAllModifiedAndReRoutedHuwaeiLinks=Exporter tous les liens de Huwaei modifiés et acheminés
+mw.menu.getDisplayName.LinkFilterConfigurationAction.loadingPathsFiltered=Charger les chemins filtrés...
+mw.menu.getDisplayName.LocationFilterConfigurationAction.loadingLocationsFiltered=Charger les localisations filtrées...
+mw.menu.getDisplayName.OptimizeAntennasHeightsAction.antennaHeightsOptimization=L'optimisation de la hauteur de l'antenne
+mw.menu.getDisplayName.ParityViolationReportAction.generatingParityViolationReport=La production du rapport de violation de la parité
+mw.menu.getDisplayName.AdditionalLinkInfoExporterAction.exportingAdditionalLinksInfo=Exporter des informations supplémentaires des sites
+mw.menu.getDisplayName.AdditionalSiteInfoExporterAction.exportingAdditionalSitesInfo=Exporter des informations supplémentaires des sites
+mw.menu.getDisplayName.ImporterClutterMultifile.importingClutterdataformultiFile=Importer des donnéed de Clutter pour multifichier
+mw.menu.getDisplayName1.ImporterClutterMultifile.clutterDataForMultiFileSuccessfullyImported=Les données de Clutter pour multifichier importé avec succès
+mw.menu.getDisplayName.ImporterElevationMultifile.importingElevationDataForMultiFile=Importer les donnéed de la hauteur pour multifichier
+mw.menu.getDisplayName1.ImporterElevationMultifile.elevationDataForMultiFileSuccessfullyImported=Les données d'élévation pour multifichier importé avec succès
+mw.menu.getDisplayName.ImporterAddtionalInfo.importingAdditionalLinksInfo=Importer d'informations supplémentaires des Sites
+mw.menu.getDisplayName.ImporterAddtionalSitelInfo.importingAdditionalSitesInfo=Importer d'informations supplémentaires des Sites
+mw.menu.getDisplayName.ImporterAntennaCSV.importingAntennasData=Importer les données d'antennes
+mw.menu.getDisplayName.ImporterAntennaSF.importingAntennasData=Importer les données d'antennes
+mw.menu.getDisplayName.ImporterAntennaSplitter.importingAntennaSplittersData=Importer les données séparateurs de l'antenne
+mw.menu.getDisplayName.ImporterChanPlanCSV.importingChannelPlansData=Importer les données du plan de canaux
+mw.menu.getDisplayName.ImporterEquipmentCSV.importingEquipmentsData=Importer les données d'équipements
+mw.menu.getDisplayName.ImporterEquipmentRAF.importingEquipmentsData=Importer les données d'équipements
+mw.menu.getDisplayName.ImporterFeederCSV.importingFeedersData=Importer des données du canal d'amenée
+mw.menu.getDisplayName.ImporterPath.importingPathsData=Importer les données de chemins
+mw.menu.getDisplayName.ImporterReflectorCSV.importingReflectorsData=Importer de données de rélflecteurs
+mw.menu.getDisplayName.LoginOnDataproxyTask.logIntoServer=Se connecter au Serveur
+mw.menu.getDisplayName.DatasetVersionChooser.setVersion=Installer la version
+mw.menu.getDisplayName.ExpandTask.expandTree=Développer l'arborescence
+mw.menu.getDisplayName.FrontendDO.DataTreeNode.loading=Charger...
+mw.menu.getDisplayName.CSVTableExportDlg.exportingPathResultForNetworkGroupPaths=Exporter le résultat du chemin pour le réseau/Le groupe de chemins
+mw.menu.getDisplayName1.CSVTableExportDlg.exportingPathResultDone=L'ecportation ddu r?0sultat du chemin est terminée
+mw.menu.getDisplayName.ManageLayerDialog.deletingLayerData=Supprimer la couche de données
+mw.menu.getDisplayName.ManageLayerDialog.clearingLayerData=Effacer la couche de données
+mw.menu.getDisplayName.MWXmlImporterPanel.importingData=Importer des données
+mw.menu.getDisplayName.MWXmlImporterPanel.analysingDataFromXmlFile=L'analyse de donn\u00E9es du fichier Xml 
+mw.menu.getDisplayName.GKMWMouseHandler.calculateLOS=Calculer LOS
+mw.menu.getDisplayName.DataTreeNode.queryChildren=Mettre les enfants en question
+mw.menu.getDisplayName.CompareVersion.activeTable=Tableau actif
+mw.menu.getDisplayName.CompareVersion.performingCompare=Exécuter la comparaison
+mw.menu.getDisplayName.BaseEditor.loadWorkflow=Charger le flux de travail
+mw.menu.getDisplayName.GetInterferersTask.fetchInterferers=Allerm chercher les émetteurs brouilleurs
+mw.menu.getDisplayName.JInterferenceRejectionPanel.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.TxRxFiltersPanel.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.AdditionalSiteInfoPanel.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.DetailEditor.loadingDetails=Charger les détails
+mw.menu.getDisplayName.AntennaDiagramEditor.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.ChannelDiagramEditor.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.MWAdditionalLinkInfoPanel.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.MWChannelRankingPanel.calculateChannelRanking=Calculer le classement du canal
+mw.menu.getDisplayName.MWInterferencePanel.calculateMWInterference=Calculer l'interférence MW
+mw.menu.getDisplayName.MWMainPanel.savingChanges=Enregistrer les modifications..........
+mw.menu.getDisplayName.MWPathBudgetPanel.calculatePathBudget=Calculer le budget du chemin
+mw.menu.getDisplayName.MWPathOverviewPanel.calculateMWInterference=Calculer l'Interference MW
+mw.menu.getDisplayName.BuildDataTreeTask.BuildingDataTree=Construire l'arbre de données
+mw.menu.getDisplayName.BuildEquipmentTreeTask.loadEquipmentTree=Charger l'arbre d'équipements
+mw.menu.getDisplayName.BuildParameterTreeTask.buildingParameterTree=Construire l'arbre des paramètres
+mw.menu.getDisplayName.RenameTask.rename=Renommer
+
+mw.menu.signalCancelled.LOSCalculationAction.calculatingLOSCancelled=Annuler le calcul de LOS
+mw.menu.signalCancelled.AFPCalculationAction.automaticFrequencyPlanningCancelled=La planification automatique eds fréquences a été annulée
+mw.menu.signalCancelled.AFPCalculationAction.degradationCalculationCancelled=Le calcul ed dégradation a été annulé
+mw.menu.signalCancelled.CopyNodeAction.failureCopying=L'opération de copier n'a pas réussi
+mw.menu.signalCancelled.CopyNodeAction.finishedWithServerCommunicationError=Terminé avec une erreur de communication du serveur
+mw.menu.signalCancelled.OptimizeAntennasHeightsAction.antennaHeightsOptimizationCancelled=L'optimisation de la hauteur de l'antenne a été  annulée
+mw.menu.signalCancelled.ParityViolationReportAction.generatingParityViolationReportCancelled=La génération du rapport de violation ed la parité a été annulée
+mw.menu.signalCancelled.ParityViolationReportAction.generatingParityViolationReportDoneWithError=La génération du rapport de violation ed la parité est terminée avec des erreurs
+mw.menu.signalCancelled.MWXmlImporterPanel.importingDataCancelled=L'importation des données a été annulée
+mw.menu.signalCancelled.MWInterferencePanel.calculatingPathOverviewCancelled=le calcul de l'aperçu du chemin a été annulé
+mw.menu.signalCancelled.BuildEquipmentTreeTask.equipmentTreeLoadingError=Erreur dans le chargement de l'arbre des équipements {0}
+mw.menu.signalCancelled.BuildParameterTreeTask.errorWhileLoadingParameterTree=Erreur lors du chargement de l'arbre des paramètres{0}
+mw.menu.signalCancelled.RenameTask.couldnotBeRenamed={0} n'a pas pu être renommé
+mw.menu.signalCancelled.RenameTask.renameDidntWork=L'opération de changer le nom n'a pas fonctionné {0}
+
+mw.menu.signalStart.AFPCalculationAction.automaticFrequencyPlanning=Planification automatique des fréquences
+mw.menu.signalStart.AFPCalculationAction.saveNewChannels=Enregistrer de nouveaux canaux
+
+mw.menu.signalStart.CommitNPSDOAction.saving=Enregistrer{0}
+mw.menu.signalStart.CopyNodeAction.startingCopying=Initialiser l'opération de copier {0}
+mw.menu.signalStart.DeleteDOAction.deletingNumber=Supprimer {0} nombre: {1}
+mw.menu.signalStart.KPISwapAnalysisAction.calculatingHopNbforEntireNetwork=	Calculer le nombre de sauts pour tout le réseau
+mw.menu.signalStart.OptimizeAntennasHeightsAction.antennaHeightsOptimization=L'optimisation de la hauteur de l'antenne
+mw.menu.signalStart.OptimizeAntennasHeightsAction.savingAntennaHeights=Enregistrer la hauteur de l'antenne
+mw.menu.signalStart.OptimizeAntennasHeightsAction.NoAntennawasselected=Aucune antenne n'est sélectionnée
+mw.menu.signalStart.LoginOnDataproxyTask.loggingIn=se connecter
+mw.menu.signalStart.ExpandTask.starting=Commencement {0}
+mw.menu.signalStart.CompareVersion.starting=Commencement {0}
+mw.menu.signalStart.GetInterferersTask.starting=Commencement{0}
+mw.menu.signalStart.JInterferenceRejectionPanel.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.TxRxFiltersPanel.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.AdditionalSiteInfoPanel.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.DetailEditor.loadingData=charger les données
+mw.menu.signalStart.AntennaDiagramEditor.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.MWAdditionalLinkInfoPanel.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.MWChannelRankingPanel.calculateChannelRanking=Calculer le classement du canal
+mw.menu.signalStart.MWInterferencePanel.calculateMWIterference=Calculer l'Interférence MW
+mw.menu.signalStart.MWMainPanel.savingChanges=Enregistrer les modifications............
+mw.menu.signalStart.MWPathBudgetPanel.calculatePathBudget=Calculer le Budget du chemin
+mw.menu.signalStart.MWPathOverviewPanel.calculateMWInterference=Calculer l'Interférence MW
+mw.menu.signalStart.BaseEditor.loadingData=Charger les données
+mw.menu.signalStart.GKMWMouseHandler.calculatingLOS=Calculer LOS
+mw.menu.signalStart.GKMWMouseHandler.LOS=LOS
+mw.menu.signalStart.DataTreeNode.starting=Commencement{0}
+mw.menu.signalStart.BuildDataTreeTask.buildingTreeFor=Construire un arbre pour: {0}
+mw.menu.signalStart.BuildEquipmentTreeTask.start=Commencer
+mw.menu.signalStart.BuildParameterTreeTask.buildParameterTree=Construire un arbre de paramètres
+mw.menu.signalStart.RenameTask.rename=Renommer {0} {1}
+mw.menu.signalStart.MWMainPanel.equipmentAntennaChanges=Equipment / Antenna could be changed, are you sure you want to save ?
+
+mw.menu.signalProgress.LOSCalculationAction.calculatingLOS=Calculer LOS
+mw.menu.signalProgress.LOSCalculationAction.losGeneratingFilesInProgress=La Génération LOS des fichiers est en cours: {0}%
+mw.menu.signalProgress.LOSCalculationAction.losGeneratingFilesInProgress100=La Génération LOS des fichiers est en cours: 100%
+mw.menu.signalProgress.AdditionalLinkInfoExporterAction.exportingAdditionalLinksInfo=L'exportation des informations supplémentaires des Sites
+mw.menu.signalProgress.AdditionalSiteInfoExporterAction.exportingAdditionalSitesInfo=L'exportation des informations supplémentaires des Sites
+mw.menu.signalProgress.AFPCalculationAction.automaticFrequencyPlanning=Planification automatique des fréquences
+mw.menu.signalProgress.AFPCalculationAction.degradationCalculationForNewChannels=le calcul de dégradation pour les nouveaux canaux
+mw.menu.signalProgress.CommitNPSDOAction.deletingNb=Supprimer {0} nombre: {1}
+mw.menu.signalProgress.CopyNodeAction.copying=copier {0}
+mw.menu.signalProgress.CopyNodeAction.copyDone=l'opération de copier est terminée{0}
+mw.menu.signalProgress.DeleteDOAction.deletingNb=Supprimer{0} nombre: {1}
+mw.menu.signalProgress.KPIAvailabilityExporter.exportingLowAvailability=L'exportation de la basse disponibilité
+mw.menu.signalProgress.KPIExporterAction.exporting10worstLink=L'exportations des 10 sites les plus pires
+mw.menu.signalProgress.KPIExporterAction.calculatingAvailabilityForThe=calculer la disponibilité pour le
+mw.menu.signalProgress.KPIExporterAction.groupOfPathsSelected=Le groupe de chemins sélectionnés
+mw.menu.signalProgress.KPIExporterAction.wholeNetwork=Tout le réseau
+mw.menu.signalProgress.KPISwapAnalysisAction.calculatingHopNbforEntireNetwork=Calculer le nomre de sauts pou tout le réseau
+mw.menu.signalProgress.KPISwapAnalysisAction.calculatingRatioOfHuwaeiLinks=Calculer le ratio pou les liens de Huwaei 
+mw.menu.signalProgress.LinkFilterConfigurationAction.loadingLinksFiltered=Le chargement des liens filtrés...
+mw.menu.signalProgress.LocationFilterConfigurationAction.loadingLocationsFiltered=Le chargement des localisations filtrées...
+mw.menu.signalProgress.OptimizeAntennasHeightsAction.antennaHeightsOptimization=L'optimisation de la hauteur de l'antenne
+mw.menu.signalProgress.ParityViolationReportAction.generatingParityViolationReport=La génération du rapport de violation de la parité
+mw.menu.signalProgress.ParityViolationReportAction.generatingParityViolationReportInProgress=La génération du rapport de violation de la parité est en cours
+mw.menu.signalProgress.ParityViolationReportAction.generatingParityViolationReportRatio=La génération du rapport de violation de la parité: {0}%
+mw.menu.signalProgress.ParityViolationReportAction.generatingParityViolationReport100=La génération du rapport de violation de la parité: 100%
+mw.menu.signalProgress.ImporterClutterMultifile.importingClutterData=L'importation de données de clutter
+mw.menu.signalProgress.ImporterElevationMultifile.importingElevationData=L'importation des données de la hauteur
+mw.menu.signalProgress.ImporterAddtionalInfo.importingAdditionalLinksInfo=L'importation des informations supplémentaires des Sites
+mw.menu.signalProgress.ImporterAddtionalInfo.importingAdditionalLinksInfoRatio=L'importation des informations supplémentaires des Sites: {0}%
+mw.menu.signalProgress.ImporterAddtionalSitelInfo.importingAdditionalSitesInfo=L'importation des informations supplémentaires des Sites
+mw.menu.signalProgress.ImporterAddtionalSitelInfo.importingAdditionalSitessInfoRatio=L'importation des informations supplémentaires des Sites: {0}%
+mw.menu.signalProgress.ImporterAntennaCSV.importingAntennasData=L'importation des données de l'antenne
+mw.menu.signalProgress.ImporterAntennaCSV.importingAntennaDataRatio=L'importation des données de l'antenne : {0}%
+mw.menu.signalProgress.ImporterAntennaSF.importingAntennasData=L'importation des données de l'antenne
+mw.menu.signalProgress.ImporterAntennaSF.importingAntennaData.parameters=L'importation des données de l'antenne: {0} of {1}
+mw.menu.signalProgress.ImporterAntennaSplitter.importingAntennaSplittersData=L'importation des données séparateurs de l'antenne
+mw.menu.signalProgress.ImporterAntennaSplitter.importingAntennaSplittersDataRatio=L'importation des données séparateurs de l'antenne : {0}%
+mw.menu.signalProgress.ImporterChanPlanCSV.importingChannelPlansData=L'importation des donn\u00E9es du plan des canaux 
+mw.menu.signalProgress.ImporterChanPlanCSV.importingChannelPlanDataRatio=L'importation des données du plan des canaux : {0}%
+mw.menu.signalProgress.ImporterEquipmentCSV.importingEquipmentsData=L'importation des données de l'équipement
+mw.menu.signalProgress.ImporterEquipmentCSV.importingEquipmentsDataRatio=L'importation des données de l'équipement: {0}%
+mw.menu.signalProgress.ImporterEquipmentRAF.importingEquipmentsData=L'importation des données d'équipements
+mw.menu.signalProgress.ImporterEquipmentRAF.analysingEquipmentsData=L'analyse des données d'équipements
+mw.menu.signalProgress.ImporterEquipmentRAF.importingEquipmentsData.parameter=L'importation des données d'équipements : {0} of {1}
+mw.menu.signalProgress.ImporterFeederCSV.importingFeedersData=L'importation des données des canaux d'amenée
+mw.menu.signalProgress.ImporterFeederCSV.importingFeederDataRatio=L'importation des données du canal d'amenée: {0}%
+mw.menu.signalProgress.ImporterLocation.importingLocationsData=L'importation des données de localisations
+mw.menu.signalProgress.ImporterLocation.importingLocationsDataRatio=L'importation des données de localisations: {0}%
+mw.menu.signalProgress.ImporterPath.importingPathsData=L'importation des données des chemins
+mw.menu.signalProgress.ImporterPath.importingPathsDataRatio=L'importation des données des chemins: {0}%
+mw.menu.signalProgress.ImporterReflectorCSV.importingReflectorsData=L'importation des données des réflecteurs
+mw.menu.signalProgress.ImporterReflectorCSV.importingReflectorDataRatio=L'importation des données des réflecteurs: {0}%
+mw.menu.signalProgress.CSVTableExportDlg.exportingPathResultForTheNetworkGroupPaths=l'exportation du résultat du chemin pour le réseau/groupe de chemins
+mw.menu.signalProgress.CSVTableExportDlg.runningPathBudgetCalculationRatio=L'exécution du calcul du budget du chemin: {0}%
+mw.menu.signalProgress.CSVTableExportDlg.runningPathBudgetCalculation100=L'exécution du calcul du budget du chemin: 100%
+mw.menu.signalProgress.ManageLayerDialogDeletingLayerData=Suppression de la couche Données
+mw.menu.signalProgress.ManageLayerDialog.clearingClutterHeightLayerData=Effacer la couche Données de la hauteur de Clutter
+mw.menu.signalProgress.JInterferenceRejectionPanel.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.TxRxFiltersPanel.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.AdditionalSiteInfoPanel.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.DetailEditor.loadingData=Charger les données
+mw.menu.signalProgress.AntennaDiagramEditor.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.ChannelDiagramEditor.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.MWAdditionalLinkInfoPanel.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.MWChannelRankingPanel.calculateChannelRanking=Calculer le classement du canal
+mw.menu.signalProgress.MWInterferencePanel.calculateMWInterference=Calculer l'Interférence MW
+mw.menu.signalProgress.MWMainPanel.savingInProgress=La sauvegarde est en cours.............
+mw.menu.signalProgress.MWPathBudgetPanel.calculatePathBudget=Calculer le Budget du chemin
+mw.menu.signalProgress.MWPathOverviewPanel.calculateMWInterference=Calculer l'Interférence MW
+mw.menu.signalProgress.BuildDataTreeTask.loaded=chargé{0}
+mw.menu.signalProgress.BuildEquipmentTreeTask.queryEquipmentFromServer=Les paramètres de requête du serveur ...
+mw.menu.signalProgress.BuildParameterTreeTask.queryParametersFromServer=Les paramètres de requête du serveur ...
+mw.menu.signalProgress.BuildParameterTreeTask.fillParameterTreeWith=Remplir l'arbre de paramètres avec {0} {1} ...
+mw.menu.signalProgress.BuildParameterTreeTask.finished=terminé
+
+mw.menu.signalFinished.LOSCalculationAction.losCalculationFinished=le calcul de LOS a été accompli
+mw.menu.signalFinished.AFPCalculationAction.automaticFrequencyPlanningDone=La Planification automatique des fréquences est effectuée
+mw.menu.signalFinished.AFPCalculationAction.degradationCalculationForNewChannelsDone=le calcul de dégradation pour les nouveaux canaus est terminé
+mw.menu.signalFinished.CommitNPSDOAction.selectedElemetsCannotBeSetToExecute=L'élément sélectionné(s) ne peut pas être réglé à exécuter!
+mw.menu.signalFinished.CommitNPSDOAction.someItemsCannotBeExecuted=Certains éléments ne peuvent pas être exécutés
+mw.menu.signalFinished.CommitNPSDOAction.0ItemSuccessfullySaved=0 élément sauvegardé avec succès
+mw.menu.signalFinished.CommitNPSDOAction.successfullySavedAllItems=Sauvegarder avec succès tous les éléments
+mw.menu.signalFinished.CommitNPSDOAction.itemSuccessfullySavedToNPS={0} élément{1} enregistré avec succès à NPS
+mw.menu.signalFinished.CopyNodeAction.successfullyCopiedInto=copi\u00E9 avec succ\u00E8s{0} en{1} 
+mw.menu.signalFinished.CopyNodeAction.successfullyCopiedObjectsInto=copi\u00E9 avec succ\u00E8s{0} les objets en {1} 
+mw.menu.signalFinished.DeleteDOAction.0itemSuccessfullyDeleted=0 élément est supprimé avec succès
+mw.menu.signalFinished.DeleteDOAction.itemSuccessfullyDeleted={0} élément{1} est supprimé avec succès"
+mw.menu.signalFinished.KPIAvailabilityExporter.exportingLowAvailabilityValuesDone=L'Exportation des valeurs de faible disponibilité est terminée
+mw.menu.signalFinished.KPIAvailabilityExporter.exportingLowAvailabilityValuesDoneWithErrors=L'Exportation des valeurs de faible disponibilité est effectuée avec des erreurs
+mw.menu.signalFinished.KPIExporterAction.exportDone=L'op\u00E9ration d'exportation est termin\u00E9e 
+mw.menu.signalFinished.KPIExporterAction.exportDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.KPIExporterAction.exportingDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.KPINearestNodeExporterAction.exportDone=L'opération d'exportation est terminée
+mw.menu.signalFinished.KPINearestNodeExporterAction.exportDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.KPINearestNodeExporterAction.exportingDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.KPISwapAnalysisAction.swapAnalysisFinished=L'analyse Swap est terminé
+mw.menu.signalFinished.KPISwapAnalysisAction.exportDone=L'opération d'exportation est terminée
+mw.menu.signalFinished.KPISwapAnalysisAction.exportDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.KPISwapAnalysisAction.exportingDoneWithErrors=L'opération d'exportation est terminée avec des erreurs
+mw.menu.signalFinished.LinkFilterConfigurationAction.errorWhenLoadingLinks=Erreur lors du chargement des liens
+mw.menu.signalFinished.LinkFilterConfigurationAction.loadingLinksIsFinished=Le chargement des liens est terminé
+mw.menu.signalFinished.LocationFilterConfigurationAction.errorWhenLoadingLocations=Erreur lors du chargement des localisations
+mw.menu.signalFinished.LocationFilterConfigurationAction.loadingLocationsIsFinished=Le chargement des localisatons est terminé
+mw.menu.signalFinished.OptimizeAntennasHeightsAction.antennaHeightsOptimizationDone=L'optimisation de la hauteur de l'antenne est terminée
+mw.menu.signalFinished.OptimizeAntennasHeightsAction.savingAntennaHeightsDone=La sauvegarde de la hauteur de l'antenne est terminée
+mw.menu.signalFinished.ParityViolationReportAction.generatingParityViolationReportFinished=La génération du rapport de violation de la parité est terminée
+mw.menu.signalFinished.AdditionalLinkInfoExporterAction.exportingAdditionalLinksInfoDone=L'exportation des informations supplémentaires des Sites est terminée
+mw.menu.signalFinished.AdditionalLinkInfoExporterAction.exportingAdditionalLinksInfoDoneWithErrors=L'exportation des informations supplémentaires des Sites est terminée mais avec des erreurs
+mw.menu.signalFinished.AdditionalSiteInfoExporterAction.exportingAdditionalSitesInfoDone=L'exportation des informations supplémentaires des Sites est terminée
+mw.menu.signalFinished.AdditionalSiteInfoExporterAction.exportingAdditionalSitesInfoDoneWithErrors=L'exportation des informations supplémentaires des Sites est terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterClutterMultifile.clutterImporterDataForMultiFileDoneWithErrors=Les données des importateurs Clutter pour plusieurs fichiers sont terminées avec des erreurs
+mw.menu.signalFinished.ImporterElevationMultifile.elevationImporterDataForMultiFileDoneWithErrors=Les données des importateurs de la hauteur pour plusieursn fichiers sont terminées avec des erreurs
+mw.menu.signalFinished.ImporterAddtionalInfo.errorInDBCouldnotImportAdditionalLinksInfo=Erreur dans la base de données: Impossible d'importer des informations supplémentaires des Sites
+mw.menu.signalFinished.ImporterAddtionalInfo.importingAdditionalLinksInfoDoneWithErrors=L'importation des informations supplémentaires des Sites est terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterAddtionalInfo.importingAdditionalLinksInfoDone=L'importation des informations supplémentaires des Sites est terminée
+mw.menu.signalFinished.ImporterAddtionalInfo.couldnotReadAdditionlaLinksInfoFromFile=Impossible de lire des informations supplémentaires des Sites à partir du fichier
+mw.menu.signalFinished.ImporterAddtionalSiteInfo.errorInDBCouldnotImportAdditionalSitesInfo=Erreur dans la base e données: Impossible d'importer des informations supplémentaires des Sites
+mw.menu.signalFinished.ImporterAddtionalSiteInfo.importingAdditionalSitesInfoDoneWithErrors=L'importation des informations supplémentaires des Sites est terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterAddtionalSiteInfo.importingAdditionalSitesInfoDone=L'importation des informations supplémentaires des Sites est terminée
+mw.menu.signalFinished.ImporterAddtionalSiteInfo.couldnotReadAdditionlaSitesInfoFromFile=Impossible de lire les Informations supplémentaires des Sites à partir d'un fichier
+mw.menu.signalFinished.ImporterAntennaCSV.errorInDBCouldnotImportAntennasData=Erreur dans la base de donn\u00E9es\: Impossible d'importer les donn\u00E9es d'antennes 
+mw.menu.signalFinished.ImporterAntennaCSV.importingAntennasDoneWithErrors=L'importation des données d'antennes est terminée mais avec des ereurs
+mw.menu.signalFinished.ImporterAntennaCSV.importingAntennasDone=L'importation des données d'antennes est terminée
+mw.menu.signalFinished.ImporterAntennaCSV.couldnotReadAntennasFromFile=Impossible de lire les Antennes à partir du fichier
+mw.menu.signalFinished.ImporterAntennaSF.errorInDBCouldnotImportAntennasData=Erreur dans la base de données:Impossible d'importer les données d'antennes
+mw.menu.signalFinished.ImporterAntennaSF.errorInReport=Erreur dans le rapport
+mw.menu.signalFinished.ImporterAntennaSF.couldnotReadAntennasFromFile=Impossible de lire les Antennes à partir du fichier
+mw.menu.signalFinished.ImporterAntennaSF.importingAntennasDoneWithErrors=L'importation des données d'antennes est terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterAntennaSF.importingAntennasDone=L'importation des données d'antennes est terminée
+mw.menu.signalFinished.ImporterAntennaSplitter.errorInDBCouldnotImportAntennaSplittersData=Erreur dans la base de donn\u00E9es\: Impossible d'importer  donn\u00E9es s\u00E9parateurs de l'antenne
+mw.menu.signalFinished.ImporterAntennaSplitter.importingAntennaSplittersDataDoneWithErrors=L'importation des données séparateurs de l'antenne est terminé mais avec des erreurs
+mw.menu.signalFinished.ImporterAntennaSplitter.importingAntennaSplittersDataDone=L'importation des données séparateurs de l'antenne est terminée
+mw.menu.signalFinished.ImporterAntennaSplitter.couldnotReadPathsFromFile=Impossible de lire Les chemins à partir du fichier
+mw.menu.signalFinished.ImporterChanPlanCSV.errorInDBCouldnotImportChannelPlansData=Erreurs dans la base de donn\u00E9es\: Impossible d'importer les donn\u00E9es du plan des canaux
+mw.menu.signalFinished.ImporterChanPlanCSV.importingChannelPlansDataDoneWithErrors=L'importation des données du plan des canaux est terminée mais aves des erreurs
+mw.menu.signalFinished.ImporterChanPlanCSV.importingChannelPlansDataDone=L'importation des données du plan des canaux est terminée
+mw.menu.signalFinished.ImporterChanPlanCSV.couldnotReadChannelPlansFromFile=Impossble de lire le plan des canaux à partir du fichier
+mw.menu.signalFinished.ImporterEquipmentCSV.errorInDBCouldnotImportEquipmentsData=Erreur dans la base de donn\u00E9es\: Impossble d'importer les donn\u00E9es d'\u00E9quipements
+mw.menu.signalFinished.ImporterEquipmentCSV.importingEquipmentsDataDoneWithErrors=L'importation des données d'équipements est terminé mais avec des erreurs
+mw.menu.signalFinished.ImporterEquipmentCSV.importingEquipmentsDataDone=L'importation des données d'équipements a été accomplie
+mw.menu.signalFinished.ImporterEquipmentCSV.couldnotReadEquipmentsFromFile=Impossible de lire les équipements à partir du fichier
+mw.menu.signalFinished.ImporterEquipmentRAF.importingEquipmentsDataDoneWithErrors=L'importation des données d'équipements est terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterEquipmentRAF.importingEquipmentsDataDone=L'importation des données d'équipementsest terminé
+mw.menu.signalFinished.ImporterFeederCSV.errorInDBCouldnotImportFeedersData=Erreur dans la base de donn\u00E9es\:Impossible d'importer les donn\u00E9es des canaux d'amen\u00E9e
+mw.menu.signalFinished.ImporterFeederCSV.importingFeedersDataDoneWithErrors=L'importation des données des canaux d'amenéeest terminée mais avec des erreurs
+mw.menu.signalFinished.ImporterFeederCSV.importingFeedersDataDone=L'importation des données des canaux d'amenée est terminée
+mw.menu.signalFinished.ImporterFeederCSV.couldnotReadFeedersFromFile=Impossible de lire les canaux d'amenée à partir du fichier
+mw.menu.signalFinished.ImporterLocation.errorInDBCouldnotImportLocationsData=Erreur dans la base de donn\u00E9es\: Impossble d'importer les donn\u00E9es de localisation
+mw.menu.signalFinished.ImporterLocation.importingLocationsDataDoneWithErrors=L'Importation des données de localisation a été faite mais avec des ereurs
+mw.menu.signalFinished.ImporterLocation.importingLocationsDataDone=L'Importation des données de localisation a été faite
+mw.menu.signalFinished.ImporterLocation.couldnotReadLocationsFromFile=Impossible de lire les localisations à partir du fichier
+mw.menu.signalFinished.ImporterPath.errorInDBCouldnotImportPathsData=Erreur dans la base de donn\u00E9es\: Impossible d'importer les donn\u00E9es des chemins
+mw.menu.signalFinished.ImporterPath.importingPathsDataDoneWithErrors=L'importation des données des chemins a été faite mais avec des erreurs
+mw.menu.signalFinished.ImporterPath.importingPathsDataDone=L'importation des données des chemins a été faite
+mw.menu.signalFinished.ImporterPath.couldnotReadPathsFromFile=Impossible de lire les chemins à partir du fichier
+mw.menu.signalFinished.ImporterReflectorCSV.errorInDBCouldnotImportReflectorsData=Une erreur dans la base de données:Impossible d'importer les données des réflecteurs
+mw.menu.signalFinished.ImporterReflectorCSV.importingReflectorsDataDoneWithErrors=L'importation des données des réflecteurs est faite mais avec ereurs
+mw.menu.signalFinished.ImporterReflectorCSV.importingReflectorsDataDone=L'importation des données des réflecteurs est faite
+mw.menu.signalFinished.ImporterReflectorCSV.couldnotReadReflectorsFromFile=Impossible de lire les réflecteurs à partir du fichier
+mw.menu.signalFinished.LoginOnDataproxyTask.loggedIn=Se connecter
+mw.menu.signalFinished.DatasetVersionChooser.finished=Fini {0}
+mw.menu.signalFinished.ExpandTask.finished=Fini{0}
+mw.menu.signalFinished.ManageLayerDialog.layerDataSuccessfullyDeleted=L suppression de la couche Données a été accomplie
+mw.menu.signalFinished.ManageLayerDialog.errorInDeletingLayerData=Erreur lors de la suppression de la couche Données
+mw.menu.signalFinished.ManageLayerDialog.clutterHeightLayerDataSuccessfullyCleared=l'effacement de la couche Données de la hauteur de Clutter a été accompli
+mw.menu.signalFinished.ManageLayerDialog.errorInClearingClutterHeightLayerData=Erreurs lors ed l'effacement de la couche Donn\u00E9es de la hauteur de Clutter 
+mw.menu.signalFinished.MWXmlImporterPanel.importingDataFinished=L'importation de données est terminée
+mw.menu.signalFinished.MWXmlImporterPanel.analysingDataFromXmlFileCancelled=L'analyse de données du fichier Xml a été annulé
+mw.menu.signalFinished.MWXmlImporterPanel.analysingDataFromXmlFileFinished=L'analyse de données du fichier Xml a été fini
+mw.menu.signalFinished.CompareVersion.finished=fini {0}
+mw.menu.signalFinished.GetInterferersTask.finished=fini {0}
+mw.menu.signalFinished.JInterferenceRejectionPanel.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.JInterferenceRejectionPanel.errorsInSavingChanges=Erreurs lors de la sauvegarde des modifications
+mw.menu.signalFinished.TxRxFiltersPanel.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.TxRxFiltersPanel.errorsInSavingChanges=Errors in Saving changes
+mw.menu.signalFinished.AdditionalSiteInfoPanel.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.AdditionalSiteInfoPanel.errorsInSavingChanges=Erreurs lors de la sauvegarde des modifications
+mw.menu.signalFinished.AntennaDiagramEditor.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.AntennaDiagramEditor.errorsInSavingChanges=Errors in Saving changes
+mw.menu.signalFinished.ChannelDiagramEditor.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.ChannelDiagramEditor.errorsInSavingChanges=Erreurs lors de la sauvegarde des modifications
+mw.menu.signalFinished.MWAdditionalLinkInfoPanel.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.MWAdditionalLinkInfoPanel.errorsInSavingChanges=Erreurs lors de la sauvegarde des modifications
+mw.menu.signalFinished.MWChannelRankingPanel.calculateChannelRanking=Calculer le classement des canaux
+mw.menu.signalFinished.MWInterferencePanel.calculateMWInterference=Calculer l'Intreférence MW
+mw.menu.signalFinished.MWInterferencePanel.calculatePathOverview=Calculer l'aperçu du chemin
+mw.menu.signalFinished.MWMainPanel.savingDone=la sauvegarde est faite
+mw.menu.signalFinished.MWMainPanel.errorsInSavingChanges=Erreurs lors de la sauvegarde des modifications
+mw.menu.signalFinished.MWPathBudgetPanel.calculatePathBudget=Calculer le budget du chemin
+mw.menu.signalFinished.MWPathOverviewPanel.done= Le Calcul est Fini
+mw.menu.signalFinished.GKMWMouseHandler.finishedCalculatingLOS=Le calcul de LOS est fai
+mw.menu.signalFinished.DataTreeNode.finished=Fini{0}
+mw.menu.signalFinished.BuildParameterTreeTask.paramerterTreeFinishedLoading=Le chargement de l'arbre de paramètres  est fait
+mw.menu.signalFinished.RenameTask.renameDone=Le changement de nom est fait
+
+mw.menu.setToolTipText.AFPCalculationAction.exportResults=Exporter les Résultats
+mw.menu.setToolTipText.AFPCalculationAction.defaultValueIsNbOfActiveLinksInStudiedGr=la Valeur par défaut est le nombre de liens actifs dans le Gr étudié
+mw.menu.setToolTipText.AFPCalculationAction.percentageOfCalculatedChannelRankingFactorIn2ndIterationForSamePath=Pourcentage pour le facteur du classement des canaux dans la deuxième interaction pour le même chemin
+mw.menu.setToolTipText.ProcMonPanel.removeAllElapsedProcesses=Retirer tous les processus passés
+mw.menu.setToolTipText.ProcMonTable.logfileOnServer=Fichier journal sur serveur: {0}
+mw.menu.setToolTipText.CommonTreePanel.refreshTreeFromDatabase=Actualiser l'arbre de la base des données
+mw.menu.setToolTipText.CommonTreePanel.rootViewLevel=Voir le niveau de la racine
+mw.menu.setToolTipText.CommonTreePanel.selectChildTypes=Sélectinner les types d'enfant
+mw.menu.setToolTipText.CommonTreePanel.filterCellsUnderLocation=Filtrer les cellules sous l'emplacement
+mw.menu.setToolTipText.AboutDialog.clickToVisitMobinetsHomepage=cliquez pour visiter la page d'accueil de Mobinets
+mw.menu.setToolTipText.DatasetVersionChooser.versionUsesBasestations=La version n'utilise pas des stations de base
+mw.menu.setToolTipText.DatasetVersionChooser.vesionDoesNotUseBasestations=La Version n'utilise pas des stations de base
+mw.menu.setToolTipText.DatasetVersionChooser.paramAndIsCoupled={0} et couplé.
+mw.menu.setToolTipText.DatasetVersionChooser.paramAndIsNotCoupled={0} et non couplé.
+mw.menu.setToolTipText.MWXmlImporterPanel.export=Exporter
+mw.menu.setToolTipText.CompareVersion.showPreviousDifferentRecord=Voir le différent précédent dossier
+mw.menu.setToolTipText.CompareVersion.showNextDifferentRecord=Voir le différent dossier suivant
+mw.menu.setToolTipText.CompareVersion.undoLastChange=Annuler la dernière modification
+mw.menu.setToolTipText.CompareVersion.showOnlyDifferences=Montrer seulement les différences
+mw.menu.setToolTipText.CompareVersion.synchronizeVerticalScrollbars=Synchroniser les barres de défilement verticales
+mw.menu.setToolTipText.CompareVersion.synchronizeHorizontalScrollbars=Synchroniser les barres de défilement horizontales
+mw.menu.setToolTipText.CompareVersion.acceptChange=Accepter les Changements
+mw.menu.setToolTipText.CompareVersion.compareVersions=Comparer les Versions
+mw.menu.setToolTipText.JInterferenceRejectionPanel.save=Enregistrer
+mw.menu.setToolTipText.JInterferenceRejectionPanel.import=Importer
+mw.menu.setToolTipText.JInterferenceRejectionPanel.export=Exporter
+mw.menu.setToolTipText.JInterferenceRejectionPanel.deleteAllSelectedRowsFromTable=supprimer tous les rayons séléctionnés du tableau
+mw.menu.setToolTipText.TxRxFiltersPanel.reloadValues=Recharger les valeurs
+mw.menu.setToolTipText.TxRxFiltersPanel.save=Enregistrer
+mw.menu.setToolTipText.TxRxFiltersPanel.import=Importer
+mw.menu.setToolTipText.TxRxFiltersPanel.export=Exporter
+mw.menu.setToolTipText.TxRxFiltersPanel.deleteRows=Supprimer des rayons
+mw.menu.setToolTipText.TxRxFiltersPanel.addRow=Ajouter un rayon
+mw.menu.setToolTipText.AdditionalSiteInfoPanel.save=Enregistrer
+mw.menu.setToolTipText.AdditionalSiteInfoPanel.import=Importer
+mw.menu.setToolTipText.AdditionalSiteInfoPanel.export=Exporter
+mw.menu.setToolTipText.DialogFrame.thisFieldIsMandatory=Ce champ est obligatoire
+mw.menu.setToolTipText.AntennaDiagramEditor.reloadValues=Recharger les valeurs
+mw.menu.setToolTipText.AntennaDiagramEditor.save=Enregistrer
+mw.menu.setToolTipText.AntennaDiagramEditor.import=Importer
+mw.menu.setToolTipText.AntennaDiagramEditor.export=Exporter
+mw.menu.setToolTipText.AntennaDiagramEditor.copy=Copier
+mw.menu.setToolTipText.AntennaDiagramEditor.crossPolarisation=Polarisation croisée
+mw.menu.setToolTipText.AntennaDiagramEditor.horizontal=Horizontal
+mw.menu.setToolTipText.AntennaDiagramEditor.vertical=Vertical
+mw.menu.setToolTipText.AntennaDiagramEditor.colorOfHorizontalDiagram=Couleur du diagramme horizontal
+mw.menu.setToolTipText.AntennaDiagramEditor.colorOfVerticalDiagram=Couleur du diagramme vertical
+mw.menu.setToolTipText.MWAdditionalLinkInfoPanel.save=Enregistrer
+mw.menu.setToolTipText.MWAdditionalLinkInfoPanel.import=Importer
+mw.menu.setToolTipText.MWAdditionalLinkInfoPanel.export=Exporter
+mw.menu.setToolTipText.MWInterferencePanel.pressShiftForDescendingSort=Appuyez sur "Shift" pour un tri décroissant
+mw.menu.setToolTipText.MWMainPanel.newPath=Nouveau chemin
+mw.menu.setToolTipText.MWMainPanel.refresh=Actualiser
+mw.menu.setToolTipText.MWMainPanel.save=Enregistrer
+mw.menu.setToolTipText.MWMainPanel.pathInterference=L'interférence du chemin
+mw.menu.setToolTipText.MWMainPanel.pathBudgetReport=Rapport du budget du chemin
+mw.menu.setToolTipText.MWPathBudgetPanel.exportToFile=Exporter vers le fichier
+mw.menu.setToolTipText.MWPathOverviewPanel.export=Exporter
+mw.menu.setToolTipText.MWPathPanel.insertDateToPutPathOnService=Insérer la Date pour mettre le chemin en service
+mw.menu.setToolTipText.MWPathPanel.insertDateToupgradePath=Insérer une Date pour mettre à jour le chemin
+mw.menu.setToolTipText.CurveDiagramEditor.reloadValues=Recharger les valeurs
+mw.menu.setToolTipText.CurveDiagramEditor.commitChangesToDatabase=Valider des modifications à la base de données
+mw.menu.setToolTipText.Render.thisFieldIsMandatory=Ce champ est pbligatoire
+mw.menu.setToolTipText.BaseEditor.refreshDataFromDataBase=Actualiser les données de la base de données
+mw.menu.setToolTipText.BaseEditor.saveChangesToDataBase=Enregistrer les modifications dans la base de données
+mw.menu.setToolTipText.BaseEditor.synchronizeWorkflowWithTreeLevel=Synchroniser Workflowavec le niveau de l'arbre
+mw.menu.setToolTipText.MWProfileDialogPanel.redraw=Redessiner
+mw.menu.setToolTipText.MWProfileDialogPanel.gridOnOff=Grille On/Off
+mw.menu.setToolTipText.MWProfileDialogPanel.antennasOnOff=Antennes On/Off
+mw.menu.setToolTipText.MWProfileDialogPanel.clutterOnOff=Clutter On/Off
+mw.menu.setToolTipText.MWProfileDialogPanel.clutterHeightOnOff=La hauteur de clutter On/Off
+mw.menu.setToolTipText.MWProfileDialogPanel.profileInfoOnOff= Info du profile On/Off
+mw.menu.setToolTipText.MWProfileDialogPanel.enhanceProfile=Améliorer le profil
+mw.menu.setToolTipText.MWProfileDialogPanel.selectHeightInterval=Sélectionner l'intervalle de la hauteur
+mw.menu.setToolTipText.MWProfileDialogPanel.selectDistanceInterval=Sélectionnez l'intervalle de la distance
+mw.menu.setToolTipText.BOChildTypePanel.setVisibility=Fixer la visibilité
+
+mw.menu.select.all=Select All
+mw.menu.select.sites=Select sites
+mw.menu.select.paths=Select paths
+mw.menu.select.sectors=Select sectors
+		
+

@@ -1,0 +1,4 @@
+#Restricting Import file types
+nepw.config.import.allowedmimetypesnames=Csv File;Plain Text File;dat File;raf File
+nepw.config.import.allowedmimetypes=application/vnd.ms-excel;text/plain;text/csv;todo/todo
+nepw.config.import.prohibitedmimetypes=application/octet-stream;application/x-msdownload
